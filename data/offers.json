@@ -1,6 +1,35 @@
 {
-  "updated": "2026-11-28T20:11:20.974321+00:00",
+  "updated": "2026-11-29T01:20:25.724791+00:00",
   "offers": [
+    {
+      "title": "Well-rated 4🌟 Eurostars Wall Street in Manhattan, New York🗽 for €90/double",
+      "summary": "Looking for an affordable 4-star stay in the heart of Manhattan? The well-rated Eurostars Wall Street is available from just €90 per double room, making it an attractive option for a New York City getaway.",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-new-york-e90-3/",
+      "source": "Fly4free.com",
+      "date": "2026-11-28T21:00:48+00:00",
+      "dateLabel": "28. 11. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-new-york-e90-3/",
+      "firstSeen": "2026-11-29T01:20:25.724791+00:00",
+      "priceOrig": {
+        "amount": 90,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Poland gets its first flights to Algeria, with a Budapest twist",
+      "summary": "Algeria’s flag carrier Air Algérie is planning to enter the Polish market next spring. From 28 March 2027, the airline will operate two weekly flights between Warsaw and the Algerian capital, with a stop in Budapest on one of the two days o",
+      "url": "https://www.fly4free.com/news/air-algerie-to-launch-warsaw-algiers-flights/",
+      "source": "Fly4free.com",
+      "date": "2026-11-28T20:07:02+00:00",
+      "dateLabel": "28. 11. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/news/air-algerie-to-launch-warsaw-algiers-flights/",
+      "firstSeen": "2026-11-29T01:20:25.724791+00:00",
+      "priceOrig": null
+    },
     {
       "title": "GREAT DEAL 🤩 Cheap first minute flights from Dusseldorf to San Francisco for €375",
       "summary": "Dreaming of California? Now’s your chance to make it happen with this flight deal starting at only €375 return. This limited-time Aer Lingus offer opens the door to one of the most iconic destinations in the United States, known for its bre",
@@ -4044,35 +4073,6 @@
       "image": "",
       "id": "https://zaletsi.cz/magazin/zaletnik-243/",
       "firstSeen": "2026-11-24T11:08:09.011610+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Excellent deal! 😉 Cheap open-jaw full-service flights from Brussels to Hong Kong, returning from Vietnam or Thailand from €362",
-      "summary": "Explore two incredible Asian destinations with these cheap open-jaw Juneyao Airlines flights to Hong Kong, returning from Bangkok, Phuket, Hanoi, or Ho Chi Minh starting at only €362 return! Discover the vibrant streets of Hong Kong before",
-      "url": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-brussels-to-asia-e362/",
-      "source": "Fly4free.com",
-      "date": "2026-11-21T21:00:35+00:00",
-      "dateLabel": "21. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-brussels-to-asia-e362/",
-      "firstSeen": "2026-11-21T22:55:12.272150+00:00",
-      "priceOrig": {
-        "amount": 362,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "7 nocí na Madeiře s All Inclusive a písečnou pláží hned u hotelu za 14 740 Kč",
-      "summary": "4* resort u písečné pláže, bazény s výhledem na Atlantik i nádherná příroda. Objevte Madeiru s Čedokem a ubytujte se v Savoy Calheta Beach. Mrkněte na zájezd.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/7-noci-na-madeire-s-all-inclusive-a-pisecnou-plazi-hned-u-hotelu-za-14-740-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-11-21T20:51:40+00:00",
-      "dateLabel": "21. 11. 2026",
-      "price": 14740,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/7-noci-na-madeire-s-all-inclusive-a-pisecnou-plazi-hned-u-hotelu-za-14-740-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-11-21T20:55:58.549046+00:00",
       "priceOrig": null
     }
   ]
