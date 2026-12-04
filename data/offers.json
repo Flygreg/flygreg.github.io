@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:46:09.390676+00:00",
+  "updated": "2026-12-04T14:59:28.821737+00:00",
   "offers": [
     {
       "title": "Prices down! 💥 High-season full-service flights from many European cities to Malaysia from €459",
@@ -378,7 +378,7 @@
     },
     {
       "title": "Německo: Dusseldorf – letenky za 3265 Kč",
-      "summary": "Düsseldorf má pověst módního města s jednou z nejelegantnějších nákupních tříd v Německu – Königsallee – ale kdo přijede a zůstane jen u výloh, ochudí se. Stará čtvrť Altstadt přímo u Rýna, přezdívaná „nejdelší bar světa\", je večer živá způ",
+      "summary": "Düsseldorf má pověst módního města s jednou z nejelegantnějších nákupních tříd v Německu – Königsallee – ale kdo přijede a zůstane jen u výloh, ochudí se. Stará čtvrť Altstadt přímo u Rýna, přezdívaná „nejdelší bar světa\\\", je večer živá zp",
       "url": "https://www.levneletenkyzprahy.cz/2778_nemecko:-dusseldorf-–-letenky-za-3265-kc",
       "source": "Levné letenky z Prahy",
       "date": "2026-12-04T07:29:12+00:00",
@@ -1386,7 +1386,7 @@
     },
     {
       "title": "Letenky Nantes, Francie z Prahy za 2098 Kč",
-      "summary": "Nantes je město, které si lidé pamatují dlouho – a většinou kvůli dvanáctimetrovému mechanickému slonovi, který se skutečně prochází po ostrově uprostřed Loiry. Les Machines de l'Île jsou projekt, který jinde ve Francii nenajdete. Nantes al",
+      "summary": "Nantes je město, které si lidé pamatují dlouho – a většinou kvůli dvanáctimetrovému mechanickému slonovi, který se skutečně prochází po ostrově uprostřed Loiry. Les Machines de l\\'Île jsou projekt, který jinde ve Francii nenajdete. Nantes a",
       "url": "https://www.levneletenkyzprahy.cz/2776_letenky-nantes,-francie-z-prahy-za-2098-kc",
       "source": "Levné letenky z Prahy",
       "date": "2026-12-02T10:07:12+00:00",
@@ -3925,19 +3925,6 @@
         "amount": 491,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Za památkami a italskou gastronomií na prodloužené víkendy do Říma z Prahy. Letenky od 1 381 Kč",
-      "summary": "Wizz Air má v aktuální akci hned několik povedených termínů na prodloužené víkendy v Římě. Zpáteční letenky z Prahy pořídíte od 1 381 Kč, členové WDC pak od 1 110 Kč.",
-      "url": "https://www.cestujlevne.com/akcni-letenky/za-pamatkami-a-italskou-gastronomii-na-prodlouzene-vikendy-do-rima-z-prahy",
-      "source": "CestujLevne.com",
-      "date": "2026-11-27T14:52:10+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 1381,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/za-pamatkami-a-italskou-gastronomii-na-prodlouzene-vikendy-do-rima-z-prahy",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": null
     }
   ]
 }

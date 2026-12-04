@@ -14,7 +14,7 @@
       "ok": true,
       "items": 20,
       "attempts": [
-        "FlightTipsFeedReader: HTTP 200, 15727 B"
+        "FlightTipsFeedReader: HTTP 200, 15730 B"
       ],
       "error": ""
     },
