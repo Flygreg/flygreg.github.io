@@ -1,6 +1,381 @@
 {
-  "updated": "2026-12-04T06:51:04.958198+00:00",
+  "updated": "2026-12-04T14:46:09.390676+00:00",
   "offers": [
+    {
+      "title": "Prices down! 💥 High-season full-service flights from many European cities to Malaysia from €459",
+      "summary": "Whether you crave the bustling streets of Kuala Lumpur, the beaches of Langkawi, or the rainforests of Borneo – your Southeast Asian adventure begins now. Oman Air is offering discounted flights to Kuala Lumpur starting at €459 for a round",
+      "url": "https://www.fly4free.com/flight-deals/europe/oman-air-flights-from-europe-to-malaysia-e459/",
+      "source": "Fly4free.com",
+      "date": "2026-12-04T14:00:44+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/oman-air-flights-from-europe-to-malaysia-e459/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": {
+        "amount": 459,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Nová várka akčních letenek z Prahy do mexického San José del Cabo od 11 249 Kč",
+      "summary": "Rezervuj: přes náš vyhledávač Zavazadla: příruční zavazadlo do 40 × 30 × 15 cm Dostupnost: leden – březen 2027 Termíny od 11 249 Kč: 15. 1. – 25. 1. → Zobrazit let 18. 1. – 25. 1. → Zobrazit let 18. 1. – 1. 2. → Zobrazit let 22. 1. – 1. 2.",
+      "url": "https://zaletsi.cz/akce/nova-varka-akcnich-letenek-z-prahy-do-mexickeho-san-jose-del-cabo/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-04T13:44:37+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 11249,
+      "image": "",
+      "id": "https://zaletsi.cz/akce/nova-varka-akcnich-letenek-z-prahy-do-mexickeho-san-jose-del-cabo/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Egypt pod 10 tisíc: Týden v 5* resortu u Rudého moře s All Inclusive z Prahy za 9 690 Kč",
+      "summary": "Zaleťte si na týden do slunné Hurghady jen za 9 690 Kč! Čeká vás 5* resort přímo u písečné pláže s all inclusive, bazény a přímým letem z Prahy.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/egypt-pod-10-tisic-tyden-v-5-resortu-u-rudeho-more-s-all-inclusive-z-prahy-za-9-690-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-04T13:37:26+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 9690,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/egypt-pod-10-tisic-tyden-v-5-resortu-u-rudeho-more-s-all-inclusive-z-prahy-za-9-690-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "ZANZIBAR s Etihad - 13 393 Kč",
+      "summary": "Letenky na Zanzibar v sezóně koupíme levně u Etihad. U aerolinky Etihad najdeme levné letenky z Prahy na Zanzibar. Za nejlevnější letenky zaplatíme 13 393 Kč. Po cestě máme jeden přestup v Abú Dhabí. Letenky za tuto nebo podobnou cenu najde",
+      "url": "https://honzovyletenky.cz/zanzibar-s-etihad/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-04T13:31:05+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 13393,
+      "image": "",
+      "id": "https://honzovyletenky.cz/zanzibar-s-etihad/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Týdenní zájezdy na Zanzibar z Prahy: 4* a 5* resorty s all inclusive od 20 990 Kč",
+      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 6. – 14. prosinec 2026 Hotely: 4* Hotel Nest Style Beach Hotel Zanzibar – all inclusive | 21 990 Kč 22 990 Kč 4* Jaz Adonia Beach Resort – all inclusiv",
+      "url": "https://zaletsi.cz/zajezdy/tydenni-zajezdy-na-zanzibar-z-prahy-4-a-5-resorty-s-all-inclusive/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-04T13:15:12+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 20990,
+      "image": "",
+      "id": "https://zaletsi.cz/zajezdy/tydenni-zajezdy-na-zanzibar-z-prahy-4-a-5-resorty-s-all-inclusive/",
+      "firstSeen": "2026-12-02T05:50:37.161008+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Týden pod palmami na Kapverdách ve čtyřhvězdičkovém resortu s all-inclusive. Zájezd od 18 990 Kč",
+      "summary": "Zájezdy na Kapverdy jsou teď ještě o něco levnější. U CK Blue Style pořídíte týdenní dovolenou v hotelu Halos Casa Resort **** s all-inclusive v termínu 10.–17.12. za 18 990 Kč na osobu.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/tyden-pod-palmami-na-kapverdach-v-plazovych-bungalovech-s-all-inclusive",
+      "source": "CestujLevne.com",
+      "date": "2026-12-04T13:01:42+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 18990,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/tyden-pod-palmami-na-kapverdach-v-plazovych-bungalovech-s-all-inclusive",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Full-service flights from London to Perth, Australia 🐨 for £577",
+      "summary": "Adventure Awaits Down Under! Snag this excellent China Southern Airlines deal and fly to Perth starting at only £577 for a round trip. Unbeatable price, unforgettable journey - don't miss out!",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-perth-p577/",
+      "source": "Fly4free.com",
+      "date": "2026-12-04T13:00:07+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-perth-p577/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": {
+        "amount": 577,
+        "cur": "GBP"
+      }
+    },
+    {
+      "title": "Týdenní zájezdy do Thajska z Prahy: 4* hotely se snídaní od 22 990 Kč",
+      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 7. – 15. prosinec 2026 Hotely: 4* Hotel Maikhao Palm Beach Resort – snídaně | 22 990 Kč (rezervace pouze e-mailem nebo telefonicky či přes WhatsApp) 4*",
+      "url": "https://zaletsi.cz/zajezdy/tydenni-zajezdy-do-thajska-z-prahy-4-hotely-se-snidani/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-04T12:22:25+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 22990,
+      "image": "",
+      "id": "https://zaletsi.cz/zajezdy/tydenni-zajezdy-do-thajska-z-prahy-4-hotely-se-snidani/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Well-rated 4🌟 Radisson Blu Ridzene Hotel in the heart of Riga, Latvia for €51/double",
+      "summary": "Looking for an affordable European city break? The Radisson Blu Ridzene Hotel is an appealing choice for discovering Riga, a captivating Baltic capital known for its stunning architecture, rich history and vibrant cultural scene.",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-riga-e51/",
+      "source": "Fly4free.com",
+      "date": "2026-12-04T12:00:19+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-riga-e51/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": {
+        "amount": 51,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Bez přestupu na TAHITI - 25 700 Kč",
+      "summary": "Na Tahiti se dostaneme bez přestupu s odletem z Paříže. V nabídce aerolinky French Bee najdeme levné letenky z Paříže na Tahiti bez přestupu. Za zpáteční letenky zaplatíme 1 028 EUR, což je v přepočtu asi 25 700 Kč. Za tuto cenu najdeme spo",
+      "url": "https://honzovyletenky.cz/bez-prestupu-na-tahiti/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-04T11:37:11+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 25700,
+      "image": "",
+      "id": "https://honzovyletenky.cz/bez-prestupu-na-tahiti/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Prosincová Keňa z Prahy: zájezdy do 4* hotelů s all inclusive od 18 490 Kč",
+      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 8. – 15. prosinec 2026 Hotely: 4* Hotel AHG Lion Beach Resort – all inclusive | 18 490 Kč 3* Papillon Lagoon Reef – all inclusive | 20 990 Kč 4* Hotel",
+      "url": "https://zaletsi.cz/zajezdy/prosincova-kena-z-prahy-zajezdy-do-4-hotelu-s-all-inclusive/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-04T11:31:06+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 18490,
+      "image": "",
+      "id": "https://zaletsi.cz/zajezdy/prosincova-kena-z-prahy-zajezdy-do-4-hotelu-s-all-inclusive/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Zájezd do Thajska: Týden na ostrově Phuket ve 4* hotelu s polopenzí z Prahy za 26 290 Kč",
+      "summary": "Zájezd do Thajska na ostrov Phuket jen za 26 290 Kč! Čeká vás týden ve 4* resortu Maikhao Palm Beach s polopenzí, prostornými pokoji a odletem z Prahy.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/zajezd-do-thajska-tyden-na-ostrove-phuket-ve-4-hotelu-s-polopenzi-z-prahy-za-26-290-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-04T11:28:30+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 26290,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/zajezd-do-thajska-tyden-na-ostrove-phuket-ve-4-hotelu-s-polopenzi-z-prahy-za-26-290-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "HIGH SEASON ☀️ Cheap full-service flights from Dublin to Thailand & Vietnam from €490. Open-jaw from €538",
+      "summary": "Discover two of Southeast Asia’s most fascinating destinations with full-service flights to Bangkok, Ho Chi Minh, or Hanoi from just €490 return. This incredible travel deal gives you the opportunity to experience vibrant cities, tropical b",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-thailand-vietnam-e490/",
+      "source": "Fly4free.com",
+      "date": "2026-12-04T11:00:18+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-thailand-vietnam-e490/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": {
+        "amount": 490,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Od rušných tržnic Palerma až po malebné pobřeží Sicílie. Zimní letenky z Prahy. Letenky od 1 266 Kč",
+      "summary": "Wizz Air spustil promo akci, díky které pořídíte zpáteční letenky z Prahy na Sicílii za skvělých 1 266 Kč. S členstvím ve WDC vás letenky do Palerma vyjdou dokonce jen na 1 048 Kč.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/od-rusnych-trznic-palerma-az-po-malebne-pobrezi-sicilie-zimni-letenky-z-prahy",
+      "source": "CestujLevne.com",
+      "date": "2026-12-04T10:55:54+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 1266,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/od-rusnych-trznic-palerma-az-po-malebne-pobrezi-sicilie-zimni-letenky-z-prahy",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Jarní letenky na Filipíny: z Mnichova do Manily za 13 318 Kč",
+      "summary": "Rezervuj: přes náš vyhledávač Zavazadla: odbavené i příruční zavazadlo v ceně Dostupnost: květen – červenec 2027 Termíny za 13 318 Kč: 4. 5. – 18. 5. → Zobrazit let 6. 5. – 20. 5. → Zobrazit let 11. 5. – 25. 5. → Zobrazit let 20. 5. – 3. 6.",
+      "url": "https://zaletsi.cz/akce/jarni-letenky-na-filipiny-z-mnichova-do-manily/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-04T10:46:36+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 13318,
+      "image": "",
+      "id": "https://zaletsi.cz/akce/jarni-letenky-na-filipiny-z-mnichova-do-manily/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Za exotikou na Zanzibar z Prahy či Bratislavy do menšího 4* resortu přímo u pláže s All Inclusive za 20 490 Kč",
+      "summary": "Vyrazte na Zanzibar z Prahy či Bratislavy za 20 490 Kč. Užijte si týden v komorním 4* resortu přímo u pláže s all inclusive a pravou exotickou atmosférou.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/za-exotikou-na-zanzibar-z-prahy-ci-bratislavy-do-mensiho-4-resortu-primo-u-plaze-s-all-inclusive-za-20-490-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-04T10:31:51+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 20490,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/za-exotikou-na-zanzibar-z-prahy-ci-bratislavy-do-mensiho-4-resortu-primo-u-plaze-s-all-inclusive-za-20-490-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Na týden na Madeiru za 7 990 Kč. V ceně letenky, 4* hotel i snídaně",
+      "summary": "Dovolená na Madeiře za cenu letenek? Čedok nabízí odlet z Prahy, 4* Jardins d'Ajuda se snídaní a adventní Funchal na dosah. Podívejte se na zájezd.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/na-tyden-na-madeiru-za-7-990-kc-v-cene-letenky-4-hotel-i-snidane?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-04T10:03:07+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 7990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/na-tyden-na-madeiru-za-7-990-kc-v-cene-letenky-4-hotel-i-snidane?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "BEST SEASON ☀️ 🌴 Etihad Airways flights from many European cities to the Seychelles from €518",
+      "summary": "Dreaming of white-sand beaches, turquoise waters, and lush island escapes? Now’s the perfect time to turn that dream into reality with this amazing flight deal! Fly Etihad Airways to Mahe for just €518 round-trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-seychelles-e518/",
+      "source": "Fly4free.com",
+      "date": "2026-12-04T10:00:37+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-seychelles-e518/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": {
+        "amount": 518,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Na Havaj s odbaveným kufrem v ceně! Letenky na ostrov Kauai z Prahy i Vídně. Letenky od 15 800 Kč",
+      "summary": "Letecká společnost Condor ve spolupráci s Alaska Airlines nabízí výhodné zpáteční letenky na Havaj. Tentokrát se můžete vydat z Prahy i Vídně na ostrov Kauai, kam poletíte na letiště v Lihue.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/na-havaj-s-kufrem-v-cene-letenky-na-ostrov-kauai-z-prahy-i-vidne",
+      "source": "CestujLevne.com",
+      "date": "2026-12-04T09:46:41+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 15800,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/na-havaj-s-kufrem-v-cene-letenky-na-ostrov-kauai-z-prahy-i-vidne",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Ostrov sopek a krásných pláží – Lanzarote ve 4* resortu s polopenzí za 12 990 Kč",
+      "summary": "Objevte sopečnou krajinu Lanzarote a užijte si týdenní pobyt ve 4* resortu THB Tropical Island s bazény, wellness a polopenzí. Mrkněte na zájezd od Čedoku.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/ostrov-sopek-a-krasnych-plazi-lanzarote-ve-4-resortu-s-polopenzi-za-12-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-04T09:40:27+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 12990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/ostrov-sopek-a-krasnych-plazi-lanzarote-ve-4-resortu-s-polopenzi-za-12-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "New AirAsia surcharge: Here’s how much you’ll pay from 2027",
+      "summary": "Malaysian low-cost airline AirAsia will introduce a mandatory carbon surcharge on international flights from 15 January 2027. Economy class passengers will pay between 2 and 15 Malaysian ringgit (approximately €0.44–€3.32).",
+      "url": "https://www.fly4free.com/news/new-airasia-surcharge-heres-how-much-youll-pay-from-2027/",
+      "source": "Fly4free.com",
+      "date": "2026-12-04T09:39:26+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/news/new-airasia-surcharge-heres-how-much-youll-pay-from-2027/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": {
+        "amount": 0,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "5* all inclusive DOMINIKÁNA přímým letem z Prahy - 24 990 Kč",
+      "summary": "Levný zájezd do Dominikánské republiky nabízí CK Fischer. U cestovní kanceláře Fischer najdeme levný zájezd do Dominikánské republiky za super cenu. Last minute zájezd z Prahy do Dominikánské republiky do 5* hotelu s all inclusive, transfer",
+      "url": "https://honzovyletenky.cz/5-all-inclusive-dominikana-primym-letem-z-prahy/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-04T09:35:52+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 24990,
+      "image": "",
+      "id": "https://honzovyletenky.cz/5-all-inclusive-dominikana-primym-letem-z-prahy/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Winter escape to the UAE 🌴 Turkish Airlines flights from Czechia & Romania to Dubai from €301",
+      "summary": "Don't miss out on this fantastic opportunity to explore the United Arab Emirates! Turkish Airlines are offering discounted flights to vibrant Dubai starting at only €301 for a round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-czechia-romania-to-dubai-e301/",
+      "source": "Fly4free.com",
+      "date": "2026-12-04T09:00:34+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-czechia-romania-to-dubai-e301/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": {
+        "amount": 301,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Madeira přímým letem z Prahy za super cenu. Nebo je výhodnější zájezd?. Balíček od 5 278 Kč",
+      "summary": "Smartwings v aktuální akci na 3 prosincové termíny nabízí zvýhodněné zpáteční letenky z Prahy na Madeiru za 5 278 Kč, což je na přímý let obecně super cena.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/madeira-primym-letem-z-prahy-za-super-cenu-nebo-je-vyhodnejsi-zajezd",
+      "source": "CestujLevne.com",
+      "date": "2026-12-04T08:08:19+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 5278,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/madeira-primym-letem-z-prahy-za-super-cenu-nebo-je-vyhodnejsi-zajezd",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "HIGH SEASON ☀️ Full-service flights from Amsterdam to Bangkok, Thailand for €519",
+      "summary": "Escape to the tropical wonders of Thailand with these discounted Xiamen Airlines flights from €519 for a round trip!",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-bangkok-e519/",
+      "source": "Fly4free.com",
+      "date": "2026-12-04T08:00:31+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-bangkok-e519/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": {
+        "amount": 519,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Víkendovky do LONDÝNA - 1 067 Kč",
+      "summary": "Za výhodnou cenu pořídím letenky do Londýna. Zpáteční letenky z Prahy do Londýna (letiště Gatwick) jsou dostupné už za 1 067 Kč. Nejlevnější letenky jsou dostupné na lednové termíny 2027 a to klidně na prodloužené víkendy. V ceně nejvýhodně",
+      "url": "https://honzovyletenky.cz/vikendovky-do-londyna-3/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-04T07:53:40+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 1067,
+      "image": "",
+      "id": "https://honzovyletenky.cz/vikendovky-do-londyna-3/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Nádherné Porto z Norimberku přímým letem od 1 379 Kč",
+      "summary": "Rezervuj: přes náš vyhledávač Zavazadla: příruční zavazadlo 40 × 30 × 20 cm Dostupnost: leden & únor 2027 Termíny od 1 379 Kč: 15. 1. – 17. 1. → Zobrazit let 22. 1. – 24. 1. → Zobrazit let 29. 1. – 31. 1. → Zobrazit let 19. 2. – 21. 2. → Zo",
+      "url": "https://zaletsi.cz/akce/nadherne-porto-z-norimberku-primym-letem/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-04T07:38:23+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 1379,
+      "image": "",
+      "id": "https://zaletsi.cz/akce/nadherne-porto-z-norimberku-primym-letem/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Německo: Dusseldorf – letenky za 3265 Kč",
       "summary": "Düsseldorf má pověst módního města s jednou z nejelegantnějších nákupních tříd v Německu – Königsallee – ale kdo přijede a zůstane jen u výloh, ochudí se. Stará čtvrť Altstadt přímo u Rýna, přezdívaná „nejdelší bar světa\", je večer živá způ",
@@ -13,6 +388,22 @@
       "id": "https://www.levneletenkyzprahy.cz/2778_nemecko:-dusseldorf-–-letenky-za-3265-kc",
       "firstSeen": "2026-12-04T06:51:04.958198+00:00",
       "priceOrig": null
+    },
+    {
+      "title": "Turkish Airlines flights from Prague to South Korea & China 🍜 from €563. Open-jaw from €577",
+      "summary": "Discounted Turkish Airlines flights to Seoul, Beijing, and Shanghai starting at only €563 round-trip! This deal gets you there in comfort-meals, checked baggage, and onboard service included.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-south-korea-china-e563/",
+      "source": "Fly4free.com",
+      "date": "2026-12-04T07:00:04+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-south-korea-china-e563/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": {
+        "amount": 563,
+        "cur": "EUR"
+      }
     },
     {
       "title": "GREAT DEAL 💥 Cheap full-service flights from London to Macau for £329",
@@ -412,6 +803,32 @@
       "priceOrig": null
     },
     {
+      "title": "Týdenní zájezd do Vietnamu přímým letem z Prahy: 5* resort se snídaní od 21 790 Kč",
+      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 6. – 14. prosinec 2026 Hotely: 5* Melia Vinpearl Phu Quoc snídaně | 25 190 Kč polopenze | 26 940 Kč all inclusive | 21 790 Kč O akci EDIT 3. 12. 2026 v",
+      "url": "https://zaletsi.cz/zajezdy/tydenni-zajezd-do-vietnamu-primym-letem-z-prahy-5-resort-se-snidani/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-03T10:15:32+00:00",
+      "dateLabel": "3. 12. 2026",
+      "price": 21790,
+      "image": "",
+      "id": "https://zaletsi.cz/zajezdy/tydenni-zajezd-do-vietnamu-primym-letem-z-prahy-5-resort-se-snidani/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Prosincové zájezdy na Lanzarote z Prahy: 4* hotely s polopenzí od 10 990 Kč",
+      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 8. – 15. prosinec 2026 Hotely: 4* Hotel Plaza Palmeras – polopenze | 10 990 Kč 4* THB Tropical Island – polopenze | 13 590 Kč 4* Hotel Pocillos Playa –",
+      "url": "https://zaletsi.cz/zajezdy/prosincove-zajezdy-na-lanzarote-z-prahy-4-hotely-s-polopenzi/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-03T10:09:12+00:00",
+      "dateLabel": "3. 12. 2026",
+      "price": 10990,
+      "image": "",
+      "id": "https://zaletsi.cz/zajezdy/prosincove-zajezdy-na-lanzarote-z-prahy-4-hotely-s-polopenzi/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
+      "priceOrig": null
+    },
+    {
       "title": "Levný zájezd na MADEIRU z Prahy - 8 590 Kč",
       "summary": "Levný zájezd na Madeiru koupíme u Čedoku. CK Čedok nabízí levný last minute zájezd z Prahy na Madeiru. Za týdenní zájezd do 4* hotelu se snídaní zaplatíme 8 590 Kč. V ceně zájezdu je také odbavené zavazadlo, transfery v cíli zájezdu a deleg",
       "url": "https://honzovyletenky.cz/levny-zajezd-na-madeiru-z-prahy-3/",
@@ -464,6 +881,19 @@
       "image": "",
       "id": "795",
       "firstSeen": "2026-12-03T12:50:43.981587+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Akční letenky z Prahy na Zanzibar s Etihadem za super cenu 13 517 Kč",
+      "summary": "Rezervuj: přes náš vyhledávač Zavazadla: příruční bágl o rozměrech do 56 × 36 × 23 cm Dostupnost: leden & únor 2027 Termíny od 13 517 Kč: 29. 1. – 5. 2. → Zobrazit let 29. 1. – 9. 2. → Zobrazit let 29. 1. – 11. 2. → Zobrazit let 5. 2. – 11.",
+      "url": "https://zaletsi.cz/akce/akcni-letenky-z-prahy-na-zanzibar-s-etihadem-za-super-cenu/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-03T09:32:15+00:00",
+      "dateLabel": "3. 12. 2026",
+      "price": 13517,
+      "image": "",
+      "id": "https://zaletsi.cz/akce/akcni-letenky-z-prahy-na-zanzibar-s-etihadem-za-super-cenu/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
       "priceOrig": null
     },
     {
@@ -532,6 +962,19 @@
       "image": "",
       "id": "https://levnocestovani.cz/akcni-zajezdy/egypt-za-super-cenu-tyden-ve-4-resortu-s-aquaparkem-a-all-inclusive-z-bratislavy-za-7-590-kc?utm_source=rss&utm_medium=feed",
       "firstSeen": "2026-12-03T12:50:43.981587+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Letní letenky z Prahy na řeckou Krétu za 4 571 Kč",
+      "summary": "Rezervuj: přes náš vyhledávač Zavazadla: příruční bágl o rozměrech do 55 × 40 × 20 cm Dostupnost: červen – září 2027 Termíny za 4 571 Kč → Zobrazit kalendář Uvedená cena platí při použití kódu „ZALETSI“ v posledním kroku rezervace. O akci S",
+      "url": "https://zaletsi.cz/akce/letni-letenky-z-prahy-na-reckou-kretu/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-03T08:24:12+00:00",
+      "dateLabel": "3. 12. 2026",
+      "price": 4571,
+      "image": "",
+      "id": "https://zaletsi.cz/akce/letni-letenky-z-prahy-na-reckou-kretu/",
+      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
       "priceOrig": null
     },
     {
@@ -1974,19 +2417,6 @@
         "amount": 464,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Týdenní zájezdy na Zanzibar z Prahy: 4* a 5* resorty s all inclusive od 21 990 Kč",
-      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 6. – 14. prosinec 2026 Hotely: 4* Hotel Nest Style Beach Hotel Zanzibar – all inclusive | 21 990 Kč 4* Jaz Adonia Beach Resort – all inclusive | 23 990",
-      "url": "https://zaletsi.cz/zajezdy/tydenni-zajezdy-na-zanzibar-z-prahy-4-a-5-resorty-s-all-inclusive/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-11-30T15:07:12+00:00",
-      "dateLabel": "30. 11. 2026",
-      "price": 21990,
-      "image": "",
-      "id": "https://zaletsi.cz/zajezdy/tydenni-zajezdy-na-zanzibar-z-prahy-4-a-5-resorty-s-all-inclusive/",
-      "firstSeen": "2026-12-02T05:50:37.161008+00:00",
-      "priceOrig": null
     },
     {
       "title": "Akční letenky do PORTA - 915 Kč",
@@ -3507,433 +3937,6 @@
       "image": "",
       "id": "https://www.cestujlevne.com/akcni-letenky/za-pamatkami-a-italskou-gastronomii-na-prodlouzene-vikendy-do-rima-z-prahy",
       "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Týden mezi horami a oceánem: Madeira ve 4* hotelu s polopenzí za 8 740 Kč",
-      "summary": "Objevte ostrov věčného jara za parádní cenu. Týdenní zájezd na Madeiru z Prahy do 4* hotelu s polopenzí pořídíte jen za 8 740 Kč. Rezervujte včas!",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-mezi-horami-a-oceanem-madeira-ve-4-hotelu-s-polopenzi-za-8-740-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-11-27T14:38:05+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 8740,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-mezi-horami-a-oceanem-madeira-ve-4-hotelu-s-polopenzi-za-8-740-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "🇵🇪 Peru adventure starts here! KLM flights from Madrid to Lima from €579",
-      "summary": "If you’re looking for a long-haul trip that feels genuinely different, Peru is one of the most rewarding options in South America. KLM is offering return flights from Madrid to Lima from €579, opening the door to a trip filled with ancient",
-      "url": "https://www.fly4free.com/flight-deals/europe/klm-flights-from-madrid-to-lima/",
-      "source": "Fly4free.com",
-      "date": "2026-11-27T14:00:47+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/klm-flights-from-madrid-to-lima/",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": {
-        "amount": 579,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Aegean Airlines: Praha - Káhira - 5 490 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-11-27T14:00:00+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 5490,
-      "image": "",
-      "id": "775",
-      "firstSeen": "2026-11-28T01:28:28.102114+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Prosincové zájezdy na Tenerife do 4* hotelu s all inclusive a odletem z Prahy od 12 490 Kč",
-      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 10. – 17. prosinec 2026 Hotely: 4* Hotel Las Piramides – all inclusive | 12 490 Kč 4* Hotel Blue Sea Puerto Resort – all inclusive | 12 690 Kč 4* Hotel",
-      "url": "https://zaletsi.cz/zajezdy/prosincove-zajezdy-na-tenerife-do-4-hotelu-s-all-inclusive-a-odletem-z-prahy/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-11-27T13:52:57+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 12490,
-      "image": "",
-      "id": "https://zaletsi.cz/zajezdy/prosincove-zajezdy-na-tenerife-do-4-hotelu-s-all-inclusive-a-odletem-z-prahy/",
-      "firstSeen": "2026-11-29T20:37:03.021775+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "LM zájezd do Egypta v 5-ti hvězdičkovém hotelu. Od 11 140 Kč.",
-      "summary": "LM zájezd do Egypta v 5-ti hvězdičkovém hotelu za 11 140 Kč.",
-      "url": "https://www.obletsvet.cz/akcni-letenka/lm-zajezd-do-egypta-v-5-ti-hvezdickovem-hotelu",
-      "source": "Obletsvet.cz",
-      "date": "2026-11-27T13:34:09+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 11140,
-      "image": "",
-      "id": "https://www.obletsvet.cz/akcni-letenka/lm-zajezd-do-egypta-v-5-ti-hvezdickovem-hotelu",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Exotické Thajsko v 5* resortu přímo u pláže s All Inclusive a přímým letem z Prahy za 24 240 Kč",
-      "summary": "Exotická dovolená v Thajsku: 5* Graceland Khaolak Resort & Spa přímo u písečné pláže, All Inclusive a přímý let z Prahy za 24 240 Kč. Užijte si ráj!",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/exoticke-thajsko-v-5-resortu-primo-u-plaze-s-all-inclusive-a-primym-letem-z-prahy-za-24-240-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-11-27T13:33:50+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 24240,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/exoticke-thajsko-v-5-resortu-primo-u-plaze-s-all-inclusive-a-primym-letem-z-prahy-za-24-240-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Jarní výlet 2v1 z Prahy: Londýn + Dublin. Od 2 351 Kč.",
-      "summary": "Jarní výlet 2v1 z Prahy: Londýn + Dublin od 2 351 Kč.",
-      "url": "https://www.obletsvet.cz/akcni-letenka/jarni-vylet-2v1-z-prahy-londyn-dublin",
-      "source": "Obletsvet.cz",
-      "date": "2026-11-27T13:29:39+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 2351,
-      "image": "",
-      "id": "https://www.obletsvet.cz/akcni-letenka/jarni-vylet-2v1-z-prahy-londyn-dublin",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "4* MALEDIVY v resortu s plnou penzí - 30 740 Kč",
-      "summary": "Levný zájezd na Maledivy koupíme u Čedoku. U cestovní kanceláře Čedok najdeme levný zájezd z Prahy na Maledivy. Díky Black Friday slevě 2 500 Kč na zájezdy objednané od 20.11.2026 do 29.11.2026 po zadání kódu BLACKFRIDAY2026CZ při rezervaci",
-      "url": "https://honzovyletenky.cz/4-maledivy-v-resortu-s-plnou-penzi-2/",
-      "source": "Honzovy letenky",
-      "date": "2026-11-27T13:06:52+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 30740,
-      "image": "",
-      "id": "https://honzovyletenky.cz/4-maledivy-v-resortu-s-plnou-penzi-2/",
-      "firstSeen": "2026-11-28T20:11:20.974321+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Jarní letenky z Bratislavy na Sardinii od 1 646 Kč",
-      "summary": "Rezervuj: přes náš vyhledávač Zavazadla: příruční bágl o rozměrech do 40 × 30 × 20 cm Dostupnost: duben – červen 2027 Termíny od 1 646 Kč: 29. 3. – 5. 4. → Zobrazit let 2. 4. – 8. 4. → Zobrazit let 10. 4. – 15. 4. → Zobrazit let 14. 4. – 22",
-      "url": "https://zaletsi.cz/akce/jarni-letenky-z-bratislavy-na-sardinii/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-11-27T12:40:01+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 1646,
-      "image": "",
-      "id": "https://zaletsi.cz/akce/jarni-letenky-z-bratislavy-na-sardinii/",
-      "firstSeen": "2026-11-29T20:37:03.021775+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Maledivy za 30 740 Kč s plnou penzí a pokojem s přímým přístupem na pláž",
-      "summary": "Vyrazte na Maledivy s Čedokem! Čeká vás výborně hodnocený 4* resort, soukromá pláž u korálového útesu, plná penze a přímý let z Prahy. Prohlédněte si zájezd.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/maledivy-za-30-740-kc-s-plnou-penzi-a-pokojem-s-primym-pristupem-na-plaz?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-11-27T12:37:51+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 30740,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/maledivy-za-30-740-kc-s-plnou-penzi-a-pokojem-s-primym-pristupem-na-plaz?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "🚢✨ 7-night Mediterranean cruise! Italy, France, and Spain aboard Costa Toscana for just €379 p.p.",
-      "summary": "This is a classic Western Mediterranean itinerary with very little wasted time: start near Rome, visit Italy, France and Spain over several consecutive port days, enjoy one full day at sea, and finish with Sicily before returning to Civitav",
-      "url": "https://www.fly4free.com/flight-deals/europe/8-day-cruise-costa-toscana/",
-      "source": "Fly4free.com",
-      "date": "2026-11-27T12:30:40+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/8-day-cruise-costa-toscana/",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": {
-        "amount": 379,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Za krásami Chorvatska přímo z Prahy s Black Friday akcí Croatia Airlines. Letenky od 3 348 Kč",
-      "summary": "Do Black Friday akce se zapojila i chorvatská aerolinka Croatia Airlines. Až do 30.11. můžete na webu croatiaairlines.com využít slevový kód BLACK30 na letenky v období od 8.1. do 30.6.",
-      "url": "https://www.cestujlevne.com/akcni-letenky/za-krasami-chorvatska-primo-z-prahy-s-black-friday-akci-croatia-airlines",
-      "source": "CestujLevne.com",
-      "date": "2026-11-27T12:23:14+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 3348,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/za-krasami-chorvatska-primo-z-prahy-s-black-friday-akci-croatia-airlines",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Zimní ISLAND za super cenu - 1 650 Kč",
-      "summary": "Akce od Wizz Air se dotýká i letenek na Island. V aktuální akci Wizz Air najdeme levné letenky z Wroclawi na Island. Za zpáteční letenky zaplatíme 294 PLN, což je v přepočtu asi 1 650 Kč. Na nejnižší cenu dosáhnou členové klubu WDC, ostatní",
-      "url": "https://honzovyletenky.cz/zimni-island-za-super-cenu/",
-      "source": "Honzovy letenky",
-      "date": "2026-11-27T12:02:11+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 1650,
-      "image": "",
-      "id": "https://honzovyletenky.cz/zimni-island-za-super-cenu/",
-      "firstSeen": "2026-11-28T20:11:20.974321+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "✨ 5-star Regent Warsaw Hotel with indoor pool for €83/double",
-      "summary": "If you want a touch of luxury in Warsaw without paying typical 5-star prices, this is a very attractive option. Expect spacious rooms, elegant interiors, a calm atmosphere and polished service, all in a quieter part of the city close to gre",
-      "url": "https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-warsaw-e83/",
-      "source": "Fly4free.com",
-      "date": "2026-11-27T11:00:58+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-warsaw-e83/",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": {
-        "amount": 83,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Přímým letem z Prahy do tropického ráje na Maledivách s all-inclusive soft. Zájezd od 32 240 Kč",
-      "summary": "Díky probíhající Black Friday akci Čedoku si můžete už začátkem prosince dopřát týden na Maledivách za super cenu 32 240 Kč na osobu.",
-      "url": "https://www.cestujlevne.com/akcni-letenky/primym-letem-z-prahy-do-tropickeho-raje-na-maledivach-s-all-inclusive-soft",
-      "source": "CestujLevne.com",
-      "date": "2026-11-27T10:59:06+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 32240,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/primym-letem-z-prahy-do-tropickeho-raje-na-maledivach-s-all-inclusive-soft",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Ostrov věčného jara za 15 240 Kč – týdenní pobyt na Madeiře v 5* hotelu s All Inclusive a letem z Prahy",
-      "summary": "Dopřejte si týden na ostrově věčného jara za 15 240 Kč! Zaleťte si z Prahy na Madeiru do luxusního 5* hotelu Pestana Royal s All Inclusive a výhledem na oceán.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/ostrov-vecneho-jara-za-15-240-kc-tydenni-pobyt-na-madeire-v-5-hotelu-s-all-inclusive-a-letem-z-prahy?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-11-27T10:38:16+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 15240,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/ostrov-vecneho-jara-za-15-240-kc-tydenni-pobyt-na-madeire-v-5-hotelu-s-all-inclusive-a-letem-z-prahy?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Black Friday výprodej od Aegean Airlines z Prahy do celého Řecka od 4 119 Kč",
-      "summary": "Rezervuj: přes náš vyhledávač Zavazadla: příruční bágl o rozměrech do 56 × 45 × 25 cm Dostupnost: duben – červen 2027 Termíny a destinace: Athény za 4 119 Kč 8. 4. – 12. 4. → Zobrazit let 13. 5. – 17. 5. → Zobrazit let 15. 5. – 18. 5. → Zob",
-      "url": "https://zaletsi.cz/akce/black-friday-vyprodej-od-aegean-airlines-z-prahy-do-celeho-recka/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-11-27T10:27:17+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 4119,
-      "image": "",
-      "id": "https://zaletsi.cz/akce/black-friday-vyprodej-od-aegean-airlines-z-prahy-do-celeho-recka/",
-      "firstSeen": "2026-11-29T20:37:03.021775+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Malaga (Španělsko) – letenky z Prahy za 2269 Kč, z Brna za 1237 Kč",
-      "summary": "Málaga je jedno z těch andaluských měst, která vás překvapí – čekáte přímořské letovisko, ale dostanete historické centrum s maurskou pevností Alcazaba, katedrálu La Manquita s věčně nedostavěnou druhou věží a dům, kde se narodil Pablo Pica",
-      "url": "https://www.levneletenkyzprahy.cz/2771_malaga-spanelsko-–-letenky-z-prahy-za-2269-kc,-z-brna-za-1237-kc",
-      "source": "Levné letenky z Prahy",
-      "date": "2026-11-27T10:23:16+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 2269,
-      "image": "",
-      "id": "https://www.levneletenkyzprahy.cz/2771_malaga-spanelsko-–-letenky-z-prahy-za-2269-kc,-z-brna-za-1237-kc",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Svatý Tomáš extra levně z Lisabonu: na ostrov kakaa, rovníku a džungle. Letenky od 7 594 Kč",
-      "summary": "Tohle je možná akce, která nezaujme masy, ale malinký ostrovní státeček Svatý Tomáš a Princův ostrov je mým dlouhodobým cestovatelským snem. A i díky naprosto skvělé \"Black Friday\" akci angolské aerolinky TAAG si zaslouží místo u nás na web",
-      "url": "https://www.cestujlevne.com/akcni-letenky/svaty-tomas-extra-levne-z-lisabonu-na-ostrov-kakaa-rovniku-a-dzungle",
-      "source": "CestujLevne.com",
-      "date": "2026-11-27T10:20:44+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 7594,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/svaty-tomas-extra-levne-z-lisabonu-na-ostrov-kakaa-rovniku-a-dzungle",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "4* MADEIRA s polopenzí - 8 740 Kč",
-      "summary": "Levný zájezd na Madeiru koupíme u Čedoku. CK Čedok nabízí levný last minute zájezd z Prahy na Madeiru. Díky Black Friday slevě 2 500 Kč na zájezdy objednané od 20.11.2026 do 29.11.2026 po zadání kódu BLACKFRIDAY2026CZ při rezervaci, pořídím",
-      "url": "https://honzovyletenky.cz/4-madeira-s-polopenzi-3/",
-      "source": "Honzovy letenky",
-      "date": "2026-11-27T10:10:35+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 8740,
-      "image": "",
-      "id": "https://honzovyletenky.cz/4-madeira-s-polopenzi-3/",
-      "firstSeen": "2026-11-28T20:11:20.974321+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Holiday in Mauritius from €846 p.p. 😎 🏝️ Cheap flights from Prague & Vienna + car hire + 7-night stay at well-rated hotel",
-      "summary": "Discover one of the Indian Ocean's most beautiful islands with this great-value 7-night holiday from just €846 per person (based on 2 people sharing). The package includes cheap return flights from Prague or Vienna, car hire and accommodati",
-      "url": "https://www.fly4free.com/flight-deals/europe/holiday-in-mauritius-from-prague-vienna-e846/",
-      "source": "Fly4free.com",
-      "date": "2026-11-27T10:00:20+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-mauritius-from-prague-vienna-e846/",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": {
-        "amount": 846,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Buzz: Praha - Benátky - 977 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-11-27T10:00:00+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 977,
-      "image": "",
-      "id": "774",
-      "firstSeen": "2026-11-28T01:28:28.102114+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Last minute Egypt z Prahy za 9 240 Kč: Týdenní pobyt u písečné pláže s All Inclusive ve 4* resortu",
-      "summary": "Vyměňte zimu za egyptské slunce pod deset tisíc! Zaleťte si z Prahy na týden do 4* hotelu Palm Beach Resort u pláže v Hurghadě s All Inclusive jen za 9 240 Kč.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/last-minute-egypt-z-prahy-za-9-240-kc-tydenni-pobyt-u-pisecne-plaze-s-all-inclusive-ve-4-resortu?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-11-27T09:20:11+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 9240,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/last-minute-egypt-z-prahy-za-9-240-kc-tydenni-pobyt-u-pisecne-plaze-s-all-inclusive-ve-4-resortu?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Madeira se vším všudy: nádherné vyhlídky, levády a 5* hotel s all-inclusive. Zájezd od 15 240 Kč",
-      "summary": "Madeira se vším všudy a za super cenu. Čedok teď nabízí týdenní dovolenou v pětihvězdičkovém hotelu Pestana Royal All Inclusive Ocean & SPA Resort, která vás po uplatnění promo kódu BLACKFRIDAY2026CZ vyjde na 15 240 Kč za osobu, a to včetně",
-      "url": "https://www.cestujlevne.com/akcni-letenky/madeira-se-vsim-vsudy-nadherne-vyhlidky-levady-a-5-hotel-s-all-inclusive",
-      "source": "CestujLevne.com",
-      "date": "2026-11-27T09:11:09+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 15240,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/madeira-se-vsim-vsudy-nadherne-vyhlidky-levady-a-5-hotel-s-all-inclusive",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "LOT flights from the Baltic countries to Bangkok, Thailand from €561",
-      "summary": "If you’ve been dreaming of palm-lined beaches, bustling night markets, and golden temples, this is your chance to go for less. Book now discounted LOT flights to Bangkok starting at €561 return — your dream getaway awaits!",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-the-baltic-countries-to-bangkok-e561/",
-      "source": "Fly4free.com",
-      "date": "2026-11-27T09:00:32+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-the-baltic-countries-to-bangkok-e561/",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": {
-        "amount": 561,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Dubnové letenky do Indie: Dillí a Bombaj z Prahy za super cenu 9 606 Kč",
-      "summary": "Rezervuj: přes náš vyhledávač Zavazadla: příruční bágl o rozměrech do 55 × 40 × 23 cm + osobní věc Dostupnost: duben 2027 Termíny Dillí za 9 606 Kč → Zobrazit kalendář Bombaj za 9 784 Kč → Zobrazit kalendář Uvedená cena platí při použití kó",
-      "url": "https://zaletsi.cz/akce/dubnove-letenky-do-indie-dilli-a-bombaj-z-prahy-za-super-cenu/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-11-27T08:24:03+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 9606,
-      "image": "",
-      "id": "https://zaletsi.cz/akce/dubnove-letenky-do-indie-dilli-a-bombaj-z-prahy-za-super-cenu/",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Cheap full-service flights from Frankfurt & London to Bali, Indonesia 🌸 for €505",
-      "summary": "Escape to paradise without breaking the bank — discover stunning Bali with discounted China Southern Airlines flights to Denpasar starting at only €505 return. Your tropical adventure awaits!",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-london-to-bali-e505/",
-      "source": "Fly4free.com",
-      "date": "2026-11-27T08:00:50+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-london-to-bali-e505/",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": {
-        "amount": 505,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "SICÍLIE za pár stovek - 884 Kč",
-      "summary": "Letenky na Sicílii pod tisícovku koupíme u Wizz Air. Zpáteční letenky z Prahy do Katánie pořídíme už za 884 Kč. Nejvýhodnější letenky jsou dostupné na termíny v lednu a únoru 2027 na týdenní pobyt. Na nejnižší cenu dosáhnou členové klubu WD",
-      "url": "https://honzovyletenky.cz/sicilie-za-par-stovek-2/",
-      "source": "Honzovy letenky",
-      "date": "2026-11-27T07:57:51+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 884,
-      "image": "",
-      "id": "https://honzovyletenky.cz/sicilie-za-par-stovek-2/",
-      "firstSeen": "2026-11-28T20:11:20.974321+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "HOT 🔥 Full-service flights from Lisbon to exotic Sao Tome and Principe 🌴 from €270",
-      "summary": "Visit one of the most unique destinations in Africa - all with comfort included. Jet off to Sao Tome and Principe with TAAG Angola Airlines flights starting at just €270! Adventure’s calling. Will you answer?",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-lisbon-to-sao-tome-2/",
-      "source": "Fly4free.com",
-      "date": "2026-11-27T07:29:59+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-lisbon-to-sao-tome-2/",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": {
-        "amount": 270,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Cheap last-minute full-service direct flights from Poland to Vietnam for €485",
-      "summary": "Take advantage of an incredible long-haul deal with LOT and fly to Ho Chi Minh City from just €485 return. This full-service fare is a rare find, combining comfort, value, and convenience for travelers looking to explore Southeast Asia with",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-katowice-to-vietnam-e485/",
-      "source": "Fly4free.com",
-      "date": "2026-11-27T07:00:30+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-katowice-to-vietnam-e485/",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
-      "priceOrig": {
-        "amount": 485,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Buzz: Vídeň - Bari - 980 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-11-27T07:00:00+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 980,
-      "image": "",
-      "id": "773",
-      "firstSeen": "2026-11-28T01:28:28.102114+00:00",
       "priceOrig": null
     }
   ]
