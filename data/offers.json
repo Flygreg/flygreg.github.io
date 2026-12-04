@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-04T17:03:08.575067+00:00",
+  "updated": "2026-12-04T18:00:28.788783+00:00",
   "offers": [
+    {
+      "title": "Dominikánská republika před Vánoci: Týden na plážích Punta Cany s All Inclusive a přímým letem za 25 990 Kč",
+      "summary": "Užijte si prosincový týden v Dominikánské republice. Přímý let z Prahy, ubytování v 5* resortu u pláže a neomezené all inclusive nyní vyjde na 25 990 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/dominikanska-republika-pred-vanoci-tyden-na-plazich-punta-cany-s-all-inclusive-a-primym-letem-za-25-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-04T17:46:55+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": 25990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/dominikanska-republika-pred-vanoci-tyden-na-plazich-punta-cany-s-all-inclusive-a-primym-letem-za-25-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-04T18:00:28.788783+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "LOT will launch flights from Warsaw to Ibiza",
+      "summary": "LOT Polish Airlines has opened ticket sales for a new summer route from Warsaw to Ibiza. In 2027, direct flights to the Spanish island will operate twice a week, on Wednesdays and Saturdays.",
+      "url": "https://www.fly4free.com/flight-deals/europe/lot-to-launch-flights-from-warsaw-to-ibiza/",
+      "source": "Fly4free.com",
+      "date": "2026-12-04T17:35:18+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/lot-to-launch-flights-from-warsaw-to-ibiza/",
+      "firstSeen": "2026-12-04T18:00:28.788783+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "4* Hotel Casual Inca in central Porto 💕 🇵🇹 for €59/double",
+      "summary": "Enjoy your city break in Porto staying at this very well-rated 4* hotel from only €59/night (based on 2 people sharing).",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-porto-e59/",
+      "source": "Fly4free.com",
+      "date": "2026-12-04T17:06:51+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-porto-e59/",
+      "firstSeen": "2026-12-04T18:00:28.788783+00:00",
+      "priceOrig": {
+        "amount": 59,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Jarní letenky do ZADARU - 1 385 Kč",
       "summary": "Jarní letenky k Jadranu koupíme levně u Ryanair. Levné letenky z Prahy do Zadaru koupíme od Ryanair na jaro. Za nejlevnější zpáteční letenky zaplatíme 1 385 Kč. Za tuto nebo podobnou cenu najdeme letenky na dubnové termíny. V ceně základníh",
@@ -70,7 +112,7 @@
       "priceOrig": null
     },
     {
-      "title": "Well-rated 4🌟 hotel in lovely Krakow for €56/double",
+      "title": "Well-rated 4🌟 hotel in lovely Krakow for €47/double",
       "summary": "Visit the beautiful city of Krakow! Book a double room at the highly rated 4* hotel for only €56/night.",
       "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krakow-e56-5/",
       "source": "Fly4free.com",
@@ -81,7 +123,7 @@
       "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krakow-e56-5/",
       "firstSeen": "2026-12-04T15:00:43.048189+00:00",
       "priceOrig": {
-        "amount": 56,
+        "amount": 47,
         "cur": "EUR"
       }
     },
@@ -3928,19 +3970,6 @@
         "amount": 508,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Keňa za 16 740 Kč na týden. All Inclusive, krásné pláže a možnost safari",
-      "summary": "Bílé pláže Watamu, průzračný Indický oceán a možnost safari mezi slony a lvy. Objevte krásy Keni během týdne ve 4* resortu s All Inclusive – mrkněte na zájezd.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/kena-za-16-740-kc-na-tyden-all-inclusive-krasne-plaze-a-moznost-safari?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-11-27T17:51:00+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 16740,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/kena-za-16-740-kc-na-tyden-all-inclusive-krasne-plaze-a-moznost-safari?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-11-28T01:28:28.102114+00:00",
-      "priceOrig": null
     }
   ]
 }
