@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:00:29.793932+00:00",
+  "updated": "2026-12-04T17:03:08.575067+00:00",
   "offers": [
     {
       "title": "Jarní letenky do ZADARU - 1 385 Kč",
@@ -13,6 +13,22 @@
       "id": "https://honzovyletenky.cz/jarni-letenky-do-zadaru-2/",
       "firstSeen": "2026-12-04T16:00:29.793932+00:00",
       "priceOrig": null
+    },
+    {
+      "title": "Good deal 😎 ✌️ Cheap non-stop flights from Madrid to New York 🗽 for €361",
+      "summary": "Iberia is offering discounted non-stop flights from Madrid, Spain to New York, USA! Tickets available from €361 for a round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-new-york-e361/",
+      "source": "Fly4free.com",
+      "date": "2026-12-04T16:08:39+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-new-york-e361/",
+      "firstSeen": "2026-12-04T17:03:08.575067+00:00",
+      "priceOrig": {
+        "amount": 361,
+        "cur": "EUR"
+      }
     },
     {
       "title": "Prosincová Keňa z Prahy: zájezdy do 4* hotelů s all inclusive od 16 990 Kč",
@@ -433,7 +449,7 @@
     },
     {
       "title": "Německo: Dusseldorf – letenky za 3265 Kč",
-      "summary": "Düsseldorf má pověst módního města s jednou z nejelegantnějších nákupních tříd v Německu – Königsallee – ale kdo přijede a zůstane jen u výloh, ochudí se. Stará čtvrť Altstadt přímo u Rýna, přezdívaná „nejdelší bar světa\\\", je večer živá zp",
+      "summary": "Düsseldorf má pověst módního města s jednou z nejelegantnějších nákupních tříd v Německu – Königsallee – ale kdo přijede a zůstane jen u výloh, ochudí se. Stará čtvrť Altstadt přímo u Rýna, přezdívaná „nejdelší bar světa\", je večer živá způ",
       "url": "https://www.levneletenkyzprahy.cz/2778_nemecko:-dusseldorf-–-letenky-za-3265-kc",
       "source": "Levné letenky z Prahy",
       "date": "2026-12-04T07:29:12+00:00",
@@ -1441,7 +1457,7 @@
     },
     {
       "title": "Letenky Nantes, Francie z Prahy za 2098 Kč",
-      "summary": "Nantes je město, které si lidé pamatují dlouho – a většinou kvůli dvanáctimetrovému mechanickému slonovi, který se skutečně prochází po ostrově uprostřed Loiry. Les Machines de l\\'Île jsou projekt, který jinde ve Francii nenajdete. Nantes a",
+      "summary": "Nantes je město, které si lidé pamatují dlouho – a většinou kvůli dvanáctimetrovému mechanickému slonovi, který se skutečně prochází po ostrově uprostřed Loiry. Les Machines de l'Île jsou projekt, který jinde ve Francii nenajdete. Nantes al",
       "url": "https://www.levneletenkyzprahy.cz/2776_letenky-nantes,-francie-z-prahy-za-2098-kc",
       "source": "Levné letenky z Prahy",
       "date": "2026-12-02T10:07:12+00:00",
@@ -3924,32 +3940,6 @@
       "image": "",
       "id": "https://levnocestovani.cz/akcni-zajezdy/kena-za-16-740-kc-na-tyden-all-inclusive-krasne-plaze-a-moznost-safari?utm_source=rss&utm_medium=feed",
       "firstSeen": "2026-11-28T01:28:28.102114+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Červnové first minute zájezdy na Lesbos z Prahy s polopenzí od 11 629 Kč",
-      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 1. – 8. června 2027 Hotely: 3* Hotel Panselinos – polopenze | 11 629 Kč 3* Apartmány Sappho Beach – polopenze | 11 879 Kč 3* Apartmány Kalamakia – polo",
-      "url": "https://zaletsi.cz/zajezdy/cervnove-first-minute-zajezdy-na-lesbos-z-prahy-s-polopenzi/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-11-27T16:44:40+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 11629,
-      "image": "",
-      "id": "https://zaletsi.cz/zajezdy/cervnove-first-minute-zajezdy-na-lesbos-z-prahy-s-polopenzi/",
-      "firstSeen": "2026-11-29T20:37:03.021775+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Egypt na týden za 8 740 Kč ve 4* resortu s All Inclusive (odlet z Prahy již zítra)",
-      "summary": "Vyrazte do Soma Bay s Čedokem. Čeká vás týden ve 4* resortu přímo u soukromé pláže, aquapark, bazény a All Inclusive. Odlet z Prahy – mrkněte na zájezd.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/egypt-na-tyden-za-8-740-kc-ve-4-resortu-s-all-inclusive-odlet-z-prahy-jiz-zitra?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-11-27T16:04:00+00:00",
-      "dateLabel": "27. 11. 2026",
-      "price": 8740,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/egypt-na-tyden-za-8-740-kc-ve-4-resortu-s-all-inclusive-odlet-z-prahy-jiz-zitra?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-11-27T16:44:10.038719+00:00",
       "priceOrig": null
     }
   ]
