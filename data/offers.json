@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-04T14:59:28.821737+00:00",
+  "updated": "2026-12-04T15:00:43.048189+00:00",
   "offers": [
+    {
+      "title": "Well-rated 4🌟 hotel in lovely Krakow for €56/double",
+      "summary": "Visit the beautiful city of Krakow! Book a double room at the highly rated 4* hotel for only €56/night.",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krakow-e56-5/",
+      "source": "Fly4free.com",
+      "date": "2026-12-04T15:00:41+00:00",
+      "dateLabel": "4. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krakow-e56-5/",
+      "firstSeen": "2026-12-04T15:00:43.048189+00:00",
+      "priceOrig": {
+        "amount": 56,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Prices down! 💥 High-season full-service flights from many European cities to Malaysia from €459",
       "summary": "Whether you crave the bustling streets of Kuala Lumpur, the beaches of Langkawi, or the rainforests of Borneo – your Southeast Asian adventure begins now. Oman Air is offering discounted flights to Kuala Lumpur starting at €459 for a round",
