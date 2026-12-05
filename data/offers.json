@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-05T20:35:08.638968+00:00",
+  "updated": "2026-12-05T22:00:24.799725+00:00",
   "offers": [
+    {
+      "title": "Qatar Airways flights from several German cities to Bali, Indonesia 🌸 from €669",
+      "summary": "Discover the magic of Bali with Qatar Airways! Flights from Munich, Frankfurt, and Dusseldorf to this Indonesian island paradise start at just €669. From the iconic rice terraces of Tegallalang and the cultural charm of Ubud to the beautifu",
+      "url": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-switzerland-to-bali-e669/",
+      "source": "Fly4free.com",
+      "date": "2026-12-05T21:00:50+00:00",
+      "dateLabel": "5. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-switzerland-to-bali-e669/",
+      "firstSeen": "2026-12-05T22:00:24.799725+00:00",
+      "priceOrig": {
+        "amount": 669,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Holiday in Krabi, Thailand for €797 p.p. 🌴 🥥 Flights from Vienna + 10-night stay at top-rated 4* hotel",
       "summary": "Jump at the chance to book a budget-friendly holiday in Thailand! The price includes discounted Scoot flights and accommodation at the well-rated 4* resort for €797 per person (based on 2 people sharing).",
@@ -71,6 +87,19 @@
         "amount": 389,
         "cur": "EUR"
       }
+    },
+    {
+      "title": "Záletník 245: Aeroitalia nabídne každodenní lety do Prahy, Fly2Galicia neodstartovala",
+      "summary": "Do světa vylétá další díl našeho magazínu Záletník – na křídlech nese pořadové číslo 245. A na jaká témata si dnes posvítíme? Aeroitalia plánuje létat z Prahy do Říma každý den. Fly2Galicia v problémech – nezahájila provoz na několika novýc",
+      "url": "https://zaletsi.cz/magazin/zaletnik-245/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-05T18:36:40+00:00",
+      "dateLabel": "5. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://zaletsi.cz/magazin/zaletnik-245/",
+      "firstSeen": "2026-12-05T22:00:24.799725+00:00",
+      "priceOrig": null
     },
     {
       "title": "3-in-1 trip from Bucharest 😎 ✌️ Istanbul, Kuwait & Sri Lanka over Peak Season for €458",
@@ -3866,22 +3895,6 @@
       "id": "780",
       "firstSeen": "2026-11-29T10:30:15.541385+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "Well-rated 4🌟 Eurostars Wall Street in Manhattan, New York🗽 for €90/double",
-      "summary": "Looking for an affordable 4-star stay in the heart of Manhattan? The well-rated Eurostars Wall Street is available from just €90 per double room, making it an attractive option for a New York City getaway.",
-      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-new-york-e90-3/",
-      "source": "Fly4free.com",
-      "date": "2026-11-28T21:00:48+00:00",
-      "dateLabel": "28. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-new-york-e90-3/",
-      "firstSeen": "2026-11-29T01:20:25.724791+00:00",
-      "priceOrig": {
-        "amount": 90,
-        "cur": "EUR"
-      }
     }
   ]
 }
