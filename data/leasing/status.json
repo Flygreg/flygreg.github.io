@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:00:26Z",
+ "updated": "2026-12-05T13:50:33Z",
  "sources": [
   {
    "name": "Cartop",
@@ -37,13 +37,13 @@
     ],
     [
      5,
-     809234,
+     809001,
      13,
      10
     ],
     [
      6,
-     823798,
+     824254,
      13,
      10
     ]
@@ -237,7 +237,7 @@
    "ok": true,
    "complete": true,
    "pages": 6,
-   "cards": 237,
+   "cards": 236,
    "noPrice": 3,
    "requests": 7,
    "note": "",
@@ -260,7 +260,7 @@
     ],
     [
      5,
-     37
+     36
     ],
     [
      6,
@@ -269,7 +269,7 @@
    ],
    "robots": "robots.txt přečten",
    "types": {
-    "Operativní leasing": 237
+    "Operativní leasing": 236
    },
    "unavailable": 3
   },
