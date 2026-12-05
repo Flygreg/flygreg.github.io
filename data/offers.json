@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-05T16:00:32.170816+00:00",
+  "updated": "2026-12-05T18:00:26.568521+00:00",
   "offers": [
+    {
+      "title": "Kapverdský ostrov Sal z Prahy: Dovolená v 5* plážovém resortu s All Inclusive za 23 590 Kč",
+      "summary": "Prožijte prosinec na slunných Kapverdách za 23 590 Kč. Čeká vás výborně hodnocený 5* resort na ostrově Sal přímo u pláže s all inclusive a odletem z Prahy.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/kapverdsky-ostrov-sal-z-prahy-dovolena-v-5-plazovem-resortu-s-all-inclusive-za-23-590-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-05T17:48:38+00:00",
+      "dateLabel": "5. 12. 2026",
+      "price": 23590,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/kapverdsky-ostrov-sal-z-prahy-dovolena-v-5-plazovem-resortu-s-all-inclusive-za-23-590-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-05T18:00:26.568521+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "High-floor city stay in Warsaw 🏙️ Highly rated 4🌟 Leonardo Royal Hotel for €56/double",
+      "summary": "This Leonardo hotel in Warsaw is a smart choice if you want a comfortable city hotel with strong transport links, skyline views and a practical central location.",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-warsaw-e56/",
+      "source": "Fly4free.com",
+      "date": "2026-12-05T17:00:39+00:00",
+      "dateLabel": "5. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-warsaw-e56/",
+      "firstSeen": "2026-12-05T18:00:26.568521+00:00",
+      "priceOrig": {
+        "amount": 56,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "PEAK SEASON 🌴 Cheap full-service flights from London to many destinations in South East Asia from £383",
       "summary": "Explore the wonders of South East Asia these discounted Air China flights starting at just £383 return! Whether you're planning to discover Thailand's tropical beaches, explore Vietnam's vibrant cities, experience Malaysia's diverse culture",
@@ -3865,48 +3894,6 @@
       "priceOrig": {
         "amount": 531,
         "cur": "EUR"
-      }
-    },
-    {
-      "title": "TAP Portugal: Mnichov - Banjul - 9 990 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-11-28T18:00:00+00:00",
-      "dateLabel": "28. 11. 2026",
-      "price": 9990,
-      "image": "",
-      "id": "779",
-      "firstSeen": "2026-11-28T20:11:20.974321+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Exotický ráj na soukromém ostrůvku: Týden v Thajsku v 5* resortu z Prahy za 27 740 Kč",
-      "summary": "Soukromý ostrov, kokosové palmy a výhled na zátoku Phang Nga. Vyrazte z Prahy na týden na Phuket do špičkového 5* resortu za skvělých 27 740 Kč.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/exoticky-raj-na-soukromem-ostruvku-tyden-v-thajsku-v-5-resortu-z-prahy-za-27-740-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-11-28T17:52:23+00:00",
-      "dateLabel": "28. 11. 2026",
-      "price": 27740,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/exoticky-raj-na-soukromem-ostruvku-tyden-v-thajsku-v-5-resortu-z-prahy-za-27-740-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-11-28T20:11:20.974321+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Cheap full-service flights from Manchester to Bangkok, Thailand for £462",
-      "summary": "Explore the vibrant streets of Bangkok, indulge in delicious street food, and soak up the sun on Phuket’s stunning beaches — all without breaking the bank. Don’t miss out these discounted Juneyao Airlines flighs — Thailand is calling!",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-bangkok-p478-2/",
-      "source": "Fly4free.com",
-      "date": "2026-11-28T17:00:25+00:00",
-      "dateLabel": "28. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-bangkok-p478-2/",
-      "firstSeen": "2026-11-28T20:11:20.974321+00:00",
-      "priceOrig": {
-        "amount": 462,
-        "cur": "GBP"
       }
     }
   ]
