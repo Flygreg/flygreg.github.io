@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-05T10:00:24.820752+00:00",
+  "updated": "2026-12-05T10:48:56.909654+00:00",
   "offers": [
+    {
+      "title": "ALICANTE z Pardubic - 1 313 Kč",
+      "summary": "Za výhodnou cenu jsou dostupné letenky do Španělska i z Pardubic. Zpáteční letenky z Pardubic do Alicante pořídíme už za 1 313 Kč. Nejvýhodnější letenky jsou dostupné na leden 2027 a to hlavně na delší termíny. V ceně základního tarifu od R",
+      "url": "https://honzovyletenky.cz/alicante-z-pardubic-6/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-05T11:12:26+00:00",
+      "dateLabel": "5. 12. 2026",
+      "price": 1313,
+      "image": "",
+      "id": "https://honzovyletenky.cz/alicante-z-pardubic-6/",
+      "firstSeen": "2026-12-05T10:48:56.909654+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Full-service direct flights from Budapest to Ningbo, China 🍜 for €532",
       "summary": "Shanghai Airlines are offering affordable flights from Hungary's capital to China! Book tickets starting at only €532 for a round trip.",
@@ -655,7 +668,7 @@
     },
     {
       "title": "Německo: Dusseldorf – letenky za 3265 Kč",
-      "summary": "Düsseldorf má pověst módního města s jednou z nejelegantnějších nákupních tříd v Německu – Königsallee – ale kdo přijede a zůstane jen u výloh, ochudí se. Stará čtvrť Altstadt přímo u Rýna, přezdívaná „nejdelší bar světa\", je večer živá způ",
+      "summary": "Düsseldorf má pověst módního města s jednou z nejelegantnějších nákupních tříd v Německu – Königsallee – ale kdo přijede a zůstane jen u výloh, ochudí se. Stará čtvrť Altstadt přímo u Rýna, přezdívaná „nejdelší bar světa\\\", je večer živá zp",
       "url": "https://www.levneletenkyzprahy.cz/2778_nemecko:-dusseldorf-–-letenky-za-3265-kc",
       "source": "Levné letenky z Prahy",
       "date": "2026-12-04T07:29:12+00:00",
@@ -1663,7 +1676,7 @@
     },
     {
       "title": "Letenky Nantes, Francie z Prahy za 2098 Kč",
-      "summary": "Nantes je město, které si lidé pamatují dlouho – a většinou kvůli dvanáctimetrovému mechanickému slonovi, který se skutečně prochází po ostrově uprostřed Loiry. Les Machines de l'Île jsou projekt, který jinde ve Francii nenajdete. Nantes al",
+      "summary": "Nantes je město, které si lidé pamatují dlouho – a většinou kvůli dvanáctimetrovému mechanickému slonovi, který se skutečně prochází po ostrově uprostřed Loiry. Les Machines de l\\'Île jsou projekt, který jinde ve Francii nenajdete. Nantes a",
       "url": "https://www.levneletenkyzprahy.cz/2776_letenky-nantes,-francie-z-prahy-za-2098-kc",
       "source": "Levné letenky z Prahy",
       "date": "2026-12-02T10:07:12+00:00",
@@ -3906,32 +3919,6 @@
       "price": 28340,
       "image": "",
       "id": "https://levnocestovani.cz/akcni-zajezdy/primym-letem-z-prahy-do-karibiku-8-dni-v-dominikane-v-5-hotelu-s-all-inclusive-za-28-340-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-11-28T20:11:20.974321+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Budapešť, Maďarsko – akční letenky z Prahy za 1323 Kč",
-      "summary": "Budapešť je město, které vás dostane jinak než většina evropských metropolí – a maďarská kuchyně je sama o sobě dobrý důvod, proč tam vyrazit i bez dalšího programu. Gulyáš, lángos, tokajské víno a trhy, kde se to celé prolíná s každodenním",
-      "url": "https://www.levneletenkyzprahy.cz/2772_budapest,-madarsko-–-akcni-letenky-z-prahy-za-1323-kc",
-      "source": "Levné letenky z Prahy",
-      "date": "2026-11-28T10:35:14+00:00",
-      "dateLabel": "28. 11. 2026",
-      "price": 1323,
-      "image": "",
-      "id": "https://www.levneletenkyzprahy.cz/2772_budapest,-madarsko-–-akcni-letenky-z-prahy-za-1323-kc",
-      "firstSeen": "2026-11-28T10:31:45.286745+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "KYPR za fajn cenu - 1 100 Kč",
-      "summary": "V dnešní akci Ryanair pořídíme levně letenky na Kypr. Zpáteční letenky z Bratislavy do Paphosu jsou u Ryanairu v nabídce už za 44 EUR, tedy asi 1 100 Kč. Nejvýhodnější letenky pořídíme převážně na lednové termíny. V ceně nejlevnějších leten",
-      "url": "https://honzovyletenky.cz/kypr-za-fajn-cenu/",
-      "source": "Honzovy letenky",
-      "date": "2026-11-28T10:10:36+00:00",
-      "dateLabel": "28. 11. 2026",
-      "price": 1100,
-      "image": "",
-      "id": "https://honzovyletenky.cz/kypr-za-fajn-cenu/",
       "firstSeen": "2026-11-28T20:11:20.974321+00:00",
       "priceOrig": null
     }
