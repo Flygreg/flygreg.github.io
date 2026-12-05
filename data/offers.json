@@ -1,6 +1,80 @@
 {
-  "updated": "2026-12-05T08:00:25.468315+00:00",
+  "updated": "2026-12-05T10:00:24.820752+00:00",
   "offers": [
+    {
+      "title": "Full-service direct flights from Budapest to Ningbo, China 🍜 for €532",
+      "summary": "Shanghai Airlines are offering affordable flights from Hungary's capital to China! Book tickets starting at only €532 for a round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-ningbo-e532/",
+      "source": "Fly4free.com",
+      "date": "2026-12-05T10:00:22+00:00",
+      "dateLabel": "5. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-ningbo-e532/",
+      "firstSeen": "2026-12-05T10:00:24.820752+00:00",
+      "priceOrig": {
+        "amount": 532,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Letenky do Malagy z Prahy za 2667 Kč, z Brna za 1212 Kč",
+      "summary": "Malaga je andaluské město, které toho skrývá víc, než by se čekalo – maurská pevnost Alcazaba, katedrála La Manquita s věčně nedostavěnou věží a rodiště Pabla Picassa jsou jen začátek. Kdo chce z Malagy vyrazit dál po Andalusii, má to blízk",
+      "url": "https://www.levneletenkyzprahy.cz/2779_letenky-do-malagy-z-prahy-za-2667-kc,-z-brna-za-1212-kc",
+      "source": "Levné letenky z Prahy",
+      "date": "2026-12-05T09:18:13+00:00",
+      "dateLabel": "5. 12. 2026",
+      "price": 2667,
+      "image": "",
+      "id": "https://www.levneletenkyzprahy.cz/2779_letenky-do-malagy-z-prahy-za-2667-kc,-z-brna-za-1212-kc",
+      "firstSeen": "2026-12-05T10:00:24.820752+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "HIGH SEASON ☀️ 🌴 Etihad Airways flights from several European cities to Sri Lanka from €547",
+      "summary": "Jet off to Colombo from just €547 for a round trip! Etihad Airways are offering affordable flights to Sri Lanka, an island of dazzling contrasts and epic adventures.",
+      "url": "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-sri-lanka-e547/",
+      "source": "Fly4free.com",
+      "date": "2026-12-05T09:00:19+00:00",
+      "dateLabel": "5. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-sri-lanka-e547/",
+      "firstSeen": "2026-12-05T10:00:24.820752+00:00",
+      "priceOrig": {
+        "amount": 547,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Zimní dovolená na Fuerteventuře ve skvěle hodnoceném 4* resortu s polopenzí z Prahy za 13 790 Kč",
+      "summary": "Užijte si týden na Fuerteventuře za 13 790 Kč. Čeká vás skvěle hodnocený 4* resort s výhledem na oceán, polopenzí a odletem z Prahy.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/zimni-dovolena-na-fuerteventure-ve-skvele-hodnocenem-4-resortu-s-polopenzi-z-prahy-za-13-790-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-05T08:48:55+00:00",
+      "dateLabel": "5. 12. 2026",
+      "price": 13790,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/zimni-dovolena-na-fuerteventure-ve-skvele-hodnocenem-4-resortu-s-polopenzi-z-prahy-za-13-790-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-05T10:00:24.820752+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Full-service flights from Frankfurt to Idaho, USA 🏔️ for €456",
+      "summary": "Dreaming of dramatic mountain scenery, pristine lakes, and unforgettable outdoor adventures? Idaho is an incredible destination for nature lovers looking to explore a different side of the United States. Condor & Alaska Airlines are offerin",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-boise-e456-2/",
+      "source": "Fly4free.com",
+      "date": "2026-12-05T08:00:54+00:00",
+      "dateLabel": "5. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-boise-e456-2/",
+      "firstSeen": "2026-12-05T10:00:24.820752+00:00",
+      "priceOrig": {
+        "amount": 456,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "HIGH SEASON 🌴 Flights from Paris to the Dominican Republic for €563",
       "summary": "Swap grey skies for Caribbean sunshine with discounted Air Canada flights to Punta Cana available for €563 return! European winter is a wonderful time to experience this tropical destination, famous for its idyllic beaches, warm weather and",
@@ -3860,80 +3934,6 @@
       "id": "https://honzovyletenky.cz/kypr-za-fajn-cenu/",
       "firstSeen": "2026-11-28T20:11:20.974321+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "Fantastic deal! 😍🚢 8-night cruise from Rome to four Canary Islands & Madeira aboard MSC Fantasia for just €270 p.p.",
-      "summary": "Price alert: An 8-night cruise for only €270 per person! Board MSC Fantasia in Rome and embark on an exciting island-hopping adventure through the Atlantic. This fantastic itinerary includes visits to four Gran Canaria, La Palma, Tenerife,",
-      "url": "https://www.fly4free.com/flight-deals/europe/cheap-msc-cruise-e270/",
-      "source": "Fly4free.com",
-      "date": "2026-11-28T09:51:05+00:00",
-      "dateLabel": "28. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/cheap-msc-cruise-e270/",
-      "firstSeen": "2026-11-28T10:31:45.286745+00:00",
-      "priceOrig": {
-        "amount": 270,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Skvěle hodnocený 5* resort přímo u pláže na Zanzibaru – týden s All Inclusive z Bratislavy za 24 540 Kč",
-      "summary": "Bílý písek, tyrkysový oceán a naprostý klid. Užijte si 8 dní na Zanzibaru ve skvěle hodnoceném 5* resortu s All Inclusive z Bratislavy za 24 540 Kč.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/skvele-hodnoceny-5-resort-primo-u-plaze-na-zanzibaru-tyden-s-all-inclusive-z-bratislavy-za-24-540-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-11-28T09:39:40+00:00",
-      "dateLabel": "28. 11. 2026",
-      "price": 24540,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/skvele-hodnoceny-5-resort-primo-u-plaze-na-zanzibaru-tyden-s-all-inclusive-z-bratislavy-za-24-540-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-11-28T10:31:45.286745+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Cheap full-service flights from many European cities to Los Angeles 🏄 from €393",
-      "summary": "Soak up the sun, stroll Hollywood Boulevard, or explore Yosemite — your West Coast adventure awaits! Royal Air Maroc is offering discounted airfares to Los Angeles starting at €393 for a round trip.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-los-angeles-e393/",
-      "source": "Fly4free.com",
-      "date": "2026-11-28T09:00:31+00:00",
-      "dateLabel": "28. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-los-angeles-e393/",
-      "firstSeen": "2026-11-28T10:31:45.286745+00:00",
-      "priceOrig": {
-        "amount": 393,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Zimní letenky z Prahy do Londýna od 997 Kč",
-      "summary": "Rezervuj: přes náš vyhledávač nebo přímo na webu aerolinky Zavazadla: příruční bágl o rozměrech do 40 × 30 × 20 cm Dostupnost: prosinec 2026 – březen 2027 Termíny prosinec & leden → Zobrazit kalendář únor & březen 29. 1. – 1. 2. → Zobrazit",
-      "url": "https://zaletsi.cz/akce/zimni-letenky-z-prahy-do-londyna/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-11-28T08:17:15+00:00",
-      "dateLabel": "28. 11. 2026",
-      "price": 997,
-      "image": "",
-      "id": "https://zaletsi.cz/akce/zimni-letenky-z-prahy-do-londyna/",
-      "firstSeen": "2026-11-29T20:37:03.021775+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Last minute Etihad Airways flights from several European cities to Hanoi, Vietnam 🍜 from €487",
-      "summary": "Ready for your Vietnam adventure? Etihad Airways are offering discounted flights to Hanoi starting at just €487 roundtrip!",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-hanoi-e487/",
-      "source": "Fly4free.com",
-      "date": "2026-11-28T08:00:41+00:00",
-      "dateLabel": "28. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-hanoi-e487/",
-      "firstSeen": "2026-11-28T10:31:45.286745+00:00",
-      "priceOrig": {
-        "amount": 487,
-        "cur": "EUR"
-      }
     }
   ]
 }
