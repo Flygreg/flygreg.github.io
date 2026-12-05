@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T06:00:25.634931+00:00",
+  "updated": "2026-12-05T08:00:25.468315+00:00",
   "offers": [
     {
       "title": "HIGH SEASON 🌴 Flights from Paris to the Dominican Republic for €563",
@@ -3934,32 +3934,6 @@
         "amount": 487,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Buzz: Bratislava - Palermo - 830 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-11-28T07:00:00+00:00",
-      "dateLabel": "28. 11. 2026",
-      "price": 830,
-      "image": "",
-      "id": "777",
-      "firstSeen": "2026-11-28T10:31:45.286745+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Norse Atlantic Airways cancels all flights and prepares to file for bankruptcy",
-      "summary": "Norwegian long-haul low-cost carrier Norse Atlantic Airways has suspended flight operations and ticket sales. On Friday, 27 November, the company announced its decision to file for bankruptcy in Norway after unsuccessful attempts to secure",
-      "url": "https://www.fly4free.com/news/norse-atlantic-airways-cancels-all-flights-and-prepares-to-file-for-bankruptcy/",
-      "source": "Fly4free.com",
-      "date": "2026-11-28T06:34:59+00:00",
-      "dateLabel": "28. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/news/norse-atlantic-airways-cancels-all-flights-and-prepares-to-file-for-bankruptcy/",
-      "firstSeen": "2026-11-29T20:37:03.021775+00:00",
-      "priceOrig": null
     }
   ]
 }
