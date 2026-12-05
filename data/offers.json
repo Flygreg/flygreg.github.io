@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-05T20:00:24.565745+00:00",
+  "updated": "2026-12-05T20:35:08.638968+00:00",
   "offers": [
+    {
+      "title": "Holiday in Krabi, Thailand for €797 p.p. 🌴 🥥 Flights from Vienna + 10-night stay at top-rated 4* hotel",
+      "summary": "Jump at the chance to book a budget-friendly holiday in Thailand! The price includes discounted Scoot flights and accommodation at the well-rated 4* resort for €797 per person (based on 2 people sharing).",
+      "url": "https://www.fly4free.com/flight-deals/europe/holiday-in-krabi-from-vienna-e797/",
+      "source": "Fly4free.com",
+      "date": "2026-12-05T20:00:19+00:00",
+      "dateLabel": "5. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-krabi-from-vienna-e797/",
+      "firstSeen": "2026-12-05T20:35:08.638968+00:00",
+      "priceOrig": {
+        "amount": 797,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Týden na Phu Quocu za 21 790 Kč. Přímý let z Prahy a 5* resort s vilami u soukromé pláže",
       "summary": "Last minute Vietnam s přímým letem z Prahy. Užijte si týden na ostrově Phu Quoc v 5* resortu s luxusními vilami, soukromou pláží a All Inclusive.",
@@ -3864,35 +3880,6 @@
       "firstSeen": "2026-11-29T01:20:25.724791+00:00",
       "priceOrig": {
         "amount": 90,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Poland gets its first flights to Algeria, with a Budapest twist",
-      "summary": "Algeria’s flag carrier Air Algérie is planning to enter the Polish market next spring. From 28 March 2027, the airline will operate two weekly flights between Warsaw and the Algerian capital, with a stop in Budapest on one of the two days o",
-      "url": "https://www.fly4free.com/news/air-algerie-to-launch-warsaw-algiers-flights/",
-      "source": "Fly4free.com",
-      "date": "2026-11-28T20:07:02+00:00",
-      "dateLabel": "28. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/news/air-algerie-to-launch-warsaw-algiers-flights/",
-      "firstSeen": "2026-11-29T01:20:25.724791+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "GREAT DEAL 🤩 Cheap first minute flights from Dusseldorf to San Francisco for €375",
-      "summary": "Dreaming of California? Now’s your chance to make it happen with this flight deal starting at only €375 return. This limited-time Aer Lingus offer opens the door to one of the most iconic destinations in the United States, known for its bre",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-dusseldorf-to-san-francisco-e375/",
-      "source": "Fly4free.com",
-      "date": "2026-11-28T20:00:58+00:00",
-      "dateLabel": "28. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-dusseldorf-to-san-francisco-e375/",
-      "firstSeen": "2026-11-28T20:11:20.974321+00:00",
-      "priceOrig": {
-        "amount": 375,
         "cur": "EUR"
       }
     }
