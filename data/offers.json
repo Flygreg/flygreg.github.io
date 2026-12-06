@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-06T08:00:24.438640+00:00",
+  "updated": "2026-12-06T10:00:25.754742+00:00",
   "offers": [
+    {
+      "title": "Australia is calling 🦘 Full-service flights from Frankfurt to Sydney for €665",
+      "summary": "China Southern Airlines has launched great-value fares to Sydney from just €665 return, making a long-haul trip to Australia more accessible than ever!",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-sydney-e665/",
+      "source": "Fly4free.com",
+      "date": "2026-12-06T09:00:42+00:00",
+      "dateLabel": "6. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-sydney-e665/",
+      "firstSeen": "2026-12-06T10:00:25.754742+00:00",
+      "priceOrig": {
+        "amount": 665,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Fares down! 💥 Cheap flights from many European cities to Cape Town, South Africa 🦒 from €380",
       "summary": "Escape to one of the world’s most spectacular destinations with discounted Condor flights to Cape Town from just €380 return. Framed by the iconic Table Mountain and surrounded by the Atlantic Ocean, Cape Town is a city where breathtaking l",
@@ -3809,106 +3825,6 @@
       "firstSeen": "2026-11-29T10:30:15.541385+00:00",
       "priceOrig": {
         "amount": 469,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Týden na Madeiře za 8 340 Kč: Polopenze, 4* resort a krásné výhledy na Atlantik",
-      "summary": "Objevte Madeiru v prosinci za 8 340 Kč. Týdenní zájezd z Prahy do skvěle hodnoceného 4* resortu s polopenzí a nádhernými výhledy na oceán. Mrkněte na zájezd.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-na-madeire-za-8-340-kc-polopenze-4-resort-a-krasne-vyhledy-na-atlantik?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-11-29T09:59:34+00:00",
-      "dateLabel": "29. 11. 2026",
-      "price": 8340,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-na-madeire-za-8-340-kc-polopenze-4-resort-a-krasne-vyhledy-na-atlantik?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-11-29T10:30:15.541385+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Levné letenky do SKOTSKA - 1 358 Kč",
-      "summary": "V nabídce aerolinky Ryanair pořídíme levné letenky do Skotska. Zpáteční letenky z Prahy do Edinburghu pořídíme už za 1 358 Kč. Nejlevnější letenky jsou dostupné ještě na prosincové termíny a to na ideální kombinaci s ranním odletem a večern",
-      "url": "https://honzovyletenky.cz/levne-letenky-do-skotska-3/",
-      "source": "Honzovy letenky",
-      "date": "2026-11-29T09:19:14+00:00",
-      "dateLabel": "29. 11. 2026",
-      "price": 1358,
-      "image": "",
-      "id": "https://honzovyletenky.cz/levne-letenky-do-skotska-3/",
-      "firstSeen": "2026-11-29T10:30:15.541385+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "IT’S BACK 💥 Volotea sale with flights across Spain from only €1 one-way",
-      "summary": "Volotea has launched another fantastic flight sale, with one-way tickets across Spain starting at just €1! Whether you're planning a city break, a sunny getaway or a weekend exploring somewhere new, this is a great opportunity to travel for",
-      "url": "https://www.fly4free.com/flight-deals/europe/volotea-sale-across-spain/",
-      "source": "Fly4free.com",
-      "date": "2026-11-29T09:12:15+00:00",
-      "dateLabel": "29. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/volotea-sale-across-spain/",
-      "firstSeen": "2026-11-29T10:30:15.541385+00:00",
-      "priceOrig": {
-        "amount": 1,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "HIGH SEASON ☀️ 🌊 Direct flights from Dublin to Cancun, Mexico for €533",
-      "summary": "Explore the Yucatan Peninsula with cheap Aer Lingus flights for just €533 return! Soak on the white beaches of Cancun, swim in the turquoise waters of the Caribbean sea, and discover the Mayan culture.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-cancun-e533/",
-      "source": "Fly4free.com",
-      "date": "2026-11-29T09:00:59+00:00",
-      "dateLabel": "29. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-cancun-e533/",
-      "firstSeen": "2026-11-29T10:30:15.541385+00:00",
-      "priceOrig": {
-        "amount": 533,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Amsterdam, Nizozemí - Holandsko – akční letenky z Prahy za 3636 Kč",
-      "summary": "Amsterdam je město, které má v hlavě skoro každý – a přesto vás při první návštěvě překvapí. Nejde jen o pověst, jde o atmosféru: úzké cihlové domy nakloněné nad kanály, tisíce kol a čtvrti, kde se dá bloumat celé odpoledne bez plánu. Dům A",
-      "url": "https://www.levneletenkyzprahy.cz/2773_amsterdam,-nizozemi-holandsko-–-akcni-letenky-z-prahy-za-3636-kc",
-      "source": "Levné letenky z Prahy",
-      "date": "2026-11-29T08:24:15+00:00",
-      "dateLabel": "29. 11. 2026",
-      "price": 3636,
-      "image": "",
-      "id": "https://www.levneletenkyzprahy.cz/2773_amsterdam,-nizozemi-holandsko-–-akcni-letenky-z-prahy-za-3636-kc",
-      "firstSeen": "2026-11-29T10:30:15.541385+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Kapverdy all-inclusive na týden s \"Black Friday\" slevou 2 500 Kč. Zájezd od 19 740 Kč",
-      "summary": "Využijte slevový kód BLACKFRIDAY u cestovní kanceláře Blue Style a utečte předvánočnímu shonu za teplem na Kapverdy.",
-      "url": "https://www.cestujlevne.com/akcni-letenky/kapverdy-all-inclusive-na-tyden-s-black-friday-slevou-primy-let-z-prahy",
-      "source": "CestujLevne.com",
-      "date": "2026-11-29T08:20:14+00:00",
-      "dateLabel": "29. 11. 2026",
-      "price": 2500,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/kapverdy-all-inclusive-na-tyden-s-black-friday-slevou-primy-let-z-prahy",
-      "firstSeen": "2026-11-29T10:30:15.541385+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Full-service direct flights from Poland to Cape Verde 🏝️ from €315",
-      "summary": "Discover a tropical paradise in the Atlantic Ocean, where golden beaches, turquoise waters and spectacular volcanic landscapes await! Enter Air is offering discounted direct flights from Warsaw or Katowice to the sun-soaked island of Sal st",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-cape-verde-e315/",
-      "source": "Fly4free.com",
-      "date": "2026-11-29T08:00:27+00:00",
-      "dateLabel": "29. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-cape-verde-e315/",
-      "firstSeen": "2026-11-29T10:30:15.541385+00:00",
-      "priceOrig": {
-        "amount": 315,
         "cur": "EUR"
       }
     }
