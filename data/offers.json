@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-06T18:00:26.722080+00:00",
+  "updated": "2026-12-06T20:00:24.766666+00:00",
   "offers": [
+    {
+      "title": "One of the world’s largest low-cost carriers is facing a financial crisis. What is happening at AirAsia?",
+      "summary": "Billions in liabilities, flight cuts, aircraft returns to lessors and a share price plunge of more than 70% since the beginning of the year – Malaysia’s AirAsia is facing another financial crisis. The aviation group is seeking to raise USD",
+      "url": "https://www.fly4free.com/flight-deals/europe/one-of-the-worlds-largest-low-cost-carriers-is-facing-a-financial-crisis-what-is-happening-at-airasia/",
+      "source": "Fly4free.com",
+      "date": "2026-12-06T19:15:05+00:00",
+      "dateLabel": "6. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/one-of-the-worlds-largest-low-cost-carriers-is-facing-a-financial-crisis-what-is-happening-at-airasia/",
+      "firstSeen": "2026-12-06T20:00:24.766666+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Fantastic last-minute fares 🔥 Full-service direct charter flights from several Polish cities to Zanzibar 🏝️ from €477",
+      "summary": "Check out these affordable Enter Air direct flights to the island of Zanzibar, Tanzania. Book tickets starting at €477 for a round trip!",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e477/",
+      "source": "Fly4free.com",
+      "date": "2026-12-06T18:45:01+00:00",
+      "dateLabel": "6. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e477/",
+      "firstSeen": "2026-12-06T20:00:24.766666+00:00",
+      "priceOrig": {
+        "amount": 477,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Cheap full-service flights from Vienna to South East Asia from €474",
       "summary": "Fantastic chance to fly to Thailand on a budget! Saudia is offering discounted flights to Kuala Lumpur, Singapore, Phuket and Bangkok starting at only €474 for a round trip.",
@@ -3770,48 +3799,6 @@
       "firstSeen": "2026-11-29T20:37:03.021775+00:00",
       "priceOrig": {
         "amount": 509,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Zimní letenky do Maroka. Od 1 340 Kč.",
-      "summary": "Zimní letenky do Maroka od 1 340 Kč.",
-      "url": "https://www.obletsvet.cz/akcni-letenka/zimni-letenky-do-maroka",
-      "source": "Obletsvet.cz",
-      "date": "2026-11-29T19:50:55+00:00",
-      "dateLabel": "29. 11. 2026",
-      "price": 1340,
-      "image": "",
-      "id": "https://www.obletsvet.cz/akcni-letenka/zimni-letenky-do-maroka",
-      "firstSeen": "2026-11-29T20:37:03.021775+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Boa Vista z Prahy za 21 490 Kč. All Inclusive v 5* resortu s výborným hodnocením",
-      "summary": "Dopřejte si dovolenou na Kapverdách v luxusním 5* resortu se soukromou pláží, infinity bazény a All Inclusive. Last minute zájezd z Prahy už 1. prosince.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/boa-vista-z-prahy-za-21-490-kc-all-inclusive-v-5-resortu-s-vybornym-hodnocenim?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-11-29T19:21:12+00:00",
-      "dateLabel": "29. 11. 2026",
-      "price": 21490,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/boa-vista-z-prahy-za-21-490-kc-all-inclusive-v-5-resortu-s-vybornym-hodnocenim?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-11-29T20:37:03.021775+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Last minute 🔥 Full-service direct flights from Poland to Zanzibar 🏝️ for €559",
-      "summary": "Check out these affordable Enter Air direct flights to the island of Zanzibar, Tanzania. Book tickets starting at €559 for a round trip!",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e559/",
-      "source": "Fly4free.com",
-      "date": "2026-11-29T19:00:57+00:00",
-      "dateLabel": "29. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e559/",
-      "firstSeen": "2026-11-29T20:37:03.021775+00:00",
-      "priceOrig": {
-        "amount": 559,
         "cur": "EUR"
       }
     }
