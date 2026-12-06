@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-06T12:00:25.438454+00:00",
+  "updated": "2026-12-06T13:35:51.069820+00:00",
   "offers": [
+    {
+      "title": "CHEAP 💥 Non-stop flights from Barcelona to New York for €349",
+      "summary": "Level by Iberia is offering discounted non-stop flights from to New York (JFK)! Tickets available from only €349 for a round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-barcelona-to-new-york-e349-2/",
+      "source": "Fly4free.com",
+      "date": "2026-12-06T13:00:11+00:00",
+      "dateLabel": "6. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-barcelona-to-new-york-e349-2/",
+      "firstSeen": "2026-12-06T13:35:51.069820+00:00",
+      "priceOrig": {
+        "amount": 349,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Týden v Egyptě za 7 990 Kč. Z Prahy do 4* resortu s aquaparkem a All Inclusive",
+      "summary": "Last minute Egypt s Čedokem – užijte si týden v Hurghadě ve 4* resortu Sphinx Aqua Park s bazény, aquaparkem, soukromou pláží a All Inclusive. Odlet z Prahy.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-v-egypte-za-7-990-kc-z-prahy-do-4-resortu-s-aquaparkem-a-all-inclusive?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-06T12:44:13+00:00",
+      "dateLabel": "6. 12. 2026",
+      "price": 7990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-v-egypte-za-7-990-kc-z-prahy-do-4-resortu-s-aquaparkem-a-all-inclusive?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-06T13:35:51.069820+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Levné PALERMO z Prahy - 1 078 Kč",
       "summary": "V dnešní nabídce aerolinky Ryanair pořídíme levné letenky na Sicílii. Zpáteční letenky z Prahy do Palerma jsou v nabídce Ryanair dostupé už za 1 078 Kč. Nejvýhodnější letenky pořídíme na lednové termíny a to hlavně na delší týdenní termíny",
@@ -3822,51 +3851,6 @@
       "firstSeen": "2026-11-29T20:37:03.021775+00:00",
       "priceOrig": {
         "amount": 510,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Last minute direct flights from the UK to Cancun, Mexico 🌮 from £435",
-      "summary": "Explore the Yucatan Peninsula with cheap TUI flights for just £435 return! Soak on the white beaches of Cancun, swim in the turquoise waters of the Caribbean sea, and discover the Mayan culture.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-cancun-p435-2/",
-      "source": "Fly4free.com",
-      "date": "2026-11-29T13:00:08+00:00",
-      "dateLabel": "29. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-cancun-p435-2/",
-      "firstSeen": "2026-11-29T20:37:03.021775+00:00",
-      "priceOrig": {
-        "amount": 435,
-        "cur": "GBP"
-      }
-    },
-    {
-      "title": "8 dní na ostrově koření: Skvěle hodnocený 5* resort na Zanzibaru s All Inclusive a odletem z Prahy za 24 740 Kč",
-      "summary": "Odleťte z Prahy za exotikou! Čeká vás 8 dní na Zanzibaru ve skvěle hodnoceném 5* resortu s All Inclusive u sněhobílé pláže za 24 740 Kč.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/8-dni-na-ostrove-koreni-skvele-hodnoceny-5-resort-na-zanzibaru-s-all-inclusive-a-odletem-z-prahy-za-24-740-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-11-29T12:28:19+00:00",
-      "dateLabel": "29. 11. 2026",
-      "price": 24740,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/8-dni-na-ostrove-koreni-skvele-hodnoceny-5-resort-na-zanzibaru-s-all-inclusive-a-odletem-z-prahy-za-24-740-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-11-29T20:37:03.021775+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "PEAK SEASON 🏝️ 🐠 B&B stay at well-rated 4* hotel in the Maldives 🏝️ for €57/double",
-      "summary": "Take advantage of this amazing deal and book a double room at the 4* hotel starting at only €28.5 per person/night.",
-      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-male-e57/",
-      "source": "Fly4free.com",
-      "date": "2026-11-29T12:00:56+00:00",
-      "dateLabel": "29. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-male-e57/",
-      "firstSeen": "2026-11-29T20:37:03.021775+00:00",
-      "priceOrig": {
-        "amount": 57,
         "cur": "EUR"
       }
     }
