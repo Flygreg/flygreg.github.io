@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-06T06:00:27.658246+00:00",
+  "updated": "2026-12-06T08:00:24.438640+00:00",
   "offers": [
+    {
+      "title": "Fares down! 💥 Cheap flights from many European cities to Cape Town, South Africa 🦒 from €380",
+      "summary": "Escape to one of the world’s most spectacular destinations with discounted Condor flights to Cape Town from just €380 return. Framed by the iconic Table Mountain and surrounded by the Atlantic Ocean, Cape Town is a city where breathtaking l",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-cape-town-e380/",
+      "source": "Fly4free.com",
+      "date": "2026-12-06T08:00:00+00:00",
+      "dateLabel": "6. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-cape-town-e380/",
+      "firstSeen": "2026-12-06T08:00:24.438640+00:00",
+      "priceOrig": {
+        "amount": 380,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Itálie: Treviso - Benátky – letenky z Prahy za 1096 Kč",
+      "summary": "Benátky jsou město, kde si na jídlo a pití přijdete opravdu zkrátka – v dobrém slova smyslu. Místní bacari (vinárničky) nabízejí cichetti, tedy malá sousta, u nichž se zastaví každý, kdo tuší, jak se Benátky správně jí. Treviso, odkud vás a",
+      "url": "https://www.levneletenkyzprahy.cz/2780_italie:-treviso-benatky-–-letenky-z-prahy-za-1096-kc",
+      "source": "Levné letenky z Prahy",
+      "date": "2026-12-06T07:31:13+00:00",
+      "dateLabel": "6. 12. 2026",
+      "price": 1096,
+      "image": "",
+      "id": "https://www.levneletenkyzprahy.cz/2780_italie:-treviso-benatky-–-letenky-z-prahy-za-1096-kc",
+      "firstSeen": "2026-12-06T08:00:24.438640+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Qatar Airways flights from several German cities to Bali, Indonesia 🌸 from €669",
       "summary": "Discover the magic of Bali with Qatar Airways! Flights from Munich, Frankfurt, and Dusseldorf to this Indonesian island paradise start at just €669. From the iconic rice terraces of Tegallalang and the cultural charm of Ubud to the beautifu",
@@ -3882,19 +3911,6 @@
         "amount": 315,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Ryanair: Ostrava - Malaga - 954 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-11-29T08:00:00+00:00",
-      "dateLabel": "29. 11. 2026",
-      "price": 954,
-      "image": "",
-      "id": "780",
-      "firstSeen": "2026-11-29T10:30:15.541385+00:00",
-      "priceOrig": null
     }
   ]
 }
