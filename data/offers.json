@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-06T13:35:51.069820+00:00",
+  "updated": "2026-12-06T14:00:27.966871+00:00",
   "offers": [
+    {
+      "title": "HIGH SEASON ☀️ Full-service 2-in-1 flights from Frankfurt to Singapore & Oman for €531",
+      "summary": "Whether you're a foodie, nature lover, or city explorer, Singapore offers a dynamic mix of modern marvels and rich traditions! Book discounted Oman Air flights starting at €531 for a round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-singapore-oman-e531/",
+      "source": "Fly4free.com",
+      "date": "2026-12-06T14:00:03+00:00",
+      "dateLabel": "6. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-singapore-oman-e531/",
+      "firstSeen": "2026-12-06T14:00:27.966871+00:00",
+      "priceOrig": {
+        "amount": 531,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "CHEAP 💥 Non-stop flights from Barcelona to New York for €349",
       "summary": "Level by Iberia is offering discounted non-stop flights from to New York (JFK)! Tickets available from only €349 for a round trip.",
