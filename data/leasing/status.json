@@ -1,18 +1,55 @@
 {
- "updated": "2026-12-06T14:04:10Z",
+ "updated": "2026-12-06T16:00:27Z",
  "sources": [
   {
    "name": "Cartop",
-   "ok": false,
+   "ok": true,
    "complete": false,
-   "pages": 1,
-   "cards": 0,
+   "pages": 7,
+   "cards": 63,
    "noPrice": 0,
-   "requests": 2,
-   "note": "strana 1: web vrací kontrolu robota (bot ochrana), stahování zastaveno, nabídek může být víc než stažených",
-   "pageLog": [],
+   "requests": 8,
+   "note": "strana 7: web vrací kontrolu robota (bot ochrana), stahování zastaveno, nabídek může být víc než stažených",
+   "pageLog": [
+    [
+     1,
+     839439,
+     13,
+     13
+    ],
+    [
+     2,
+     809125,
+     13,
+     10
+    ],
+    [
+     3,
+     799212,
+     13,
+     10
+    ],
+    [
+     4,
+     805848,
+     13,
+     10
+    ],
+    [
+     5,
+     809495,
+     13,
+     10
+    ],
+    [
+     6,
+     824515,
+     13,
+     10
+    ]
+   ],
    "robots": "robots.txt přečten",
-   "blocked": 1
+   "blocked": 7
   },
   {
    "name": "Carhunt",
