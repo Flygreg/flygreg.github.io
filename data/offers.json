@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-07T18:00:27.892328+00:00",
+  "updated": "2026-12-07T20:00:30.004056+00:00",
   "offers": [
+    {
+      "title": "Prodloužený víkend v POPRADU - 962 Kč",
+      "summary": "Za super cenu jsou dostupné letenky do Tater. Zpáteční letenky z Prahy do Popradu pořídíme už za 962 Kč. Nejvýhodnější letenky jsou dostupné pro všechny bez nutnosti vlastnit klub WDC a to rovnou na parádně prodloužený víkend s odletem v so",
+      "url": "https://honzovyletenky.cz/prodlouzeny-vikend-v-popradu/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-07T19:42:16+00:00",
+      "dateLabel": "7. 12. 2026",
+      "price": 962,
+      "image": "",
+      "id": "https://honzovyletenky.cz/prodlouzeny-vikend-v-popradu/",
+      "firstSeen": "2026-12-07T20:00:30.004056+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "HIGH SEASON 😎 Cheap full-service flights from Budapest to Vietnam from €471",
+      "summary": "Whether you dream of exploring the bustling streets of Hanoi, drifting along Halong Bay’s limestone cliffs, or relaxing on the golden shores of Da Nang, now is the time to book these discounted China Southern and China Eastern Airlines flig",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-vietnam-e471/",
+      "source": "Fly4free.com",
+      "date": "2026-12-07T19:15:55+00:00",
+      "dateLabel": "7. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-vietnam-e471/",
+      "firstSeen": "2026-12-07T20:00:30.004056+00:00",
+      "priceOrig": {
+        "amount": 471,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "It’s even cheaper now❗😱 Last-minute full-service direct charter flights from Poland to Zanzibar 🏝️ for €391",
+      "summary": "An affordable escape to paradise! Grab these discounted Enter Air flights to Zanzibar for just €391 return. This idyllic Tanzanian island offers everything you need for a memorable tropical holiday: breathtaking beaches, warm ocean waters,",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e391/",
+      "source": "Fly4free.com",
+      "date": "2026-12-07T18:18:44+00:00",
+      "dateLabel": "7. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e391/",
+      "firstSeen": "2026-12-07T20:00:30.004056+00:00",
+      "priceOrig": {
+        "amount": 391,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "8 dní v tropickém ráji na Maledivách s přímým letem z Prahy a ubytováním ve 4* resortu za 34 990 Kč",
       "summary": "Exotika bez přestupů! Zaleťte si z Prahy na Maledivy a prožijte 8 dní v kouzelném ostrovním resortu Fihalhohi s bělostnými plážemi za 34 990 Kč.",
@@ -3729,90 +3774,6 @@
         "amount": 455,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "🌿 A secret garden in central Porto — stylish boutique The Editory hotel from €72/double",
-      "summary": "If you like city hotels with a little more personality, this is a particularly charming option. Hidden in Porto’s Baixa district, the property combines contemporary interiors with plants, natural materials and a secluded outdoor garden — cr",
-      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-porto-editory/",
-      "source": "Fly4free.com",
-      "date": "2026-11-30T20:00:01+00:00",
-      "dateLabel": "30. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-porto-editory/",
-      "firstSeen": "2026-12-01T06:56:24.587606+00:00",
-      "priceOrig": {
-        "amount": 72,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Zimní prodloužené víkendy v lotyšské Rize z Prahy (od pátku ráno do neděle večer). Letenky od 1 389 Kč",
-      "summary": "Na leden se u Ryanairu objevily levné víkendové letenky z Prahy do Rigy. Skvěle vycházejí i časy letů. Z Prahy se odlétá v pátek ráno v 7:25 a zpět z Rigy až v neděli v 19:15. Na místě tak strávíte téměř tři celé dny a stačí vám jen jeden d",
-      "url": "https://www.cestujlevne.com/akcni-letenky/zimni-prodlouzene-vikendy-v-rize-a-j-rmale-s-lety-z-prahy",
-      "source": "CestujLevne.com",
-      "date": "2026-11-30T19:52:51+00:00",
-      "dateLabel": "30. 11. 2026",
-      "price": 1389,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/zimni-prodlouzene-vikendy-v-rize-a-j-rmale-s-lety-z-prahy",
-      "firstSeen": "2026-12-01T06:56:24.587606+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Tenerife na týden z Prahy s all inclusive. Od 12 490 Kč.",
-      "summary": "Tenerife na týden z Prahy s all inclusive za 12 490 Kč.",
-      "url": "https://www.obletsvet.cz/akcni-letenka/tenerife-na-tyden-z-prahy-s-all-inclusive-prosinec",
-      "source": "Obletsvet.cz",
-      "date": "2026-11-30T19:45:01+00:00",
-      "dateLabel": "30. 11. 2026",
-      "price": 12490,
-      "image": "",
-      "id": "https://www.obletsvet.cz/akcni-letenka/tenerife-na-tyden-z-prahy-s-all-inclusive-prosinec",
-      "firstSeen": "2026-12-01T06:56:24.587606+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "JAPONSKO s Korean Air - 16 602 Kč",
-      "summary": "Stále dostupné jsou levné letenky do Japonska s korejskými aerolinkami. Zpáteční letenky z Prahy do Tokia nebo Osaky pořídíme za 16 602 Kč. Nejvýhodnější letenky pořídíme na vybrané termíny od prosince 2026 do března 2027. Letenky jsou s je",
-      "url": "https://honzovyletenky.cz/japonsko-s-korean-air-2/",
-      "source": "Honzovy letenky",
-      "date": "2026-11-30T19:39:13+00:00",
-      "dateLabel": "30. 11. 2026",
-      "price": 16602,
-      "image": "",
-      "id": "https://honzovyletenky.cz/japonsko-s-korean-air-2/",
-      "firstSeen": "2026-12-01T06:56:24.587606+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "🇨🇳 Beijing from £327 return! Full-service Royal Jordanian flights from London with checked baggage",
-      "summary": "Looking for an affordable way to visit one of Asia’s most fascinating capitals? Royal Jordanian is offering return flights from London to Beijing from just £327, with checked baggage included.",
-      "url": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-beijing-p327/",
-      "source": "Fly4free.com",
-      "date": "2026-11-30T18:30:59+00:00",
-      "dateLabel": "30. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-beijing-p327/",
-      "firstSeen": "2026-12-01T06:56:24.587606+00:00",
-      "priceOrig": {
-        "amount": 327,
-        "cur": "GBP"
-      }
-    },
-    {
-      "title": "Týden karibské pohody v Dominikáně v 5* resortu s All Inclusive a odletem z Prahy za 24 990 Kč",
-      "summary": "Týden karibské pohody bez přestupů! Odleťte z Prahy do skvěle hodnoceného 5* resortu u pláže v Dominikáně s programem All Inclusive jen za 24 990 Kč.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-karibske-pohody-v-dominikane-v-5-resortu-s-all-inclusive-a-odletem-z-prahy-za-24-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-11-30T18:04:18+00:00",
-      "dateLabel": "30. 11. 2026",
-      "price": 24990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-karibske-pohody-v-dominikane-v-5-resortu-s-all-inclusive-a-odletem-z-prahy-za-24-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-01T06:56:24.587606+00:00",
-      "priceOrig": null
     }
   ]
 }
