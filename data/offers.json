@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-07T14:00:29.657057+00:00",
+  "updated": "2026-12-07T15:30:54.309585+00:00",
   "offers": [
+    {
+      "title": "Levně z Prahy do MEXIKA - 12 181 Kč",
+      "summary": "Condor nabízí levné letenky také do Mexika. Condor nabízí levné letenky z Prahy do Los Cabos v západním Mexiku. Za zpáteční letenky zaplatíme 12 181 Kč. Po cestě máme jeden rychlý přestup ve Frankfurtu. Za tuto nebo podobnou cenu najdeme rů",
+      "url": "https://honzovyletenky.cz/levne-z-prahy-do-mexika/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-07T15:38:01+00:00",
+      "dateLabel": "7. 12. 2026",
+      "price": 12181,
+      "image": "",
+      "id": "https://honzovyletenky.cz/levne-z-prahy-do-mexika/",
+      "firstSeen": "2026-12-07T15:30:54.309585+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "🚆 Super practical 4-star stay in Vienna: Premier Inn hotel for €61/double",
+      "summary": "Fancy visiting the capital of Austria? Take advantage of this great hotel deal and book a stay at the highly rated 4* Premier Inn Wien City Hauptbahnhof for only €61/night (based on 2 people sharing).",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e61-6/",
+      "source": "Fly4free.com",
+      "date": "2026-12-07T15:00:38+00:00",
+      "dateLabel": "7. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e61-6/",
+      "firstSeen": "2026-12-07T15:30:54.309585+00:00",
+      "priceOrig": {
+        "amount": 61,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Týden na Kapverdách: Přímý let z Prahy na ostrov Sal, 4* hotel přímo u pláže a All Inclusive za 18 990 Kč",
+      "summary": "Zaleťte si z Prahy na slunné Kapverdy! Čeká vás týden na ostrově Sal v oblíbeném 4* hotelu přímo u pláže s All Inclusive za skvělých 18 990 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-na-kapverdach-primy-let-z-prahy-na-ostrov-sal-4-hotel-primo-u-plaze-a-all-inclusive-za-18-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-07T14:33:24+00:00",
+      "dateLabel": "7. 12. 2026",
+      "price": 18990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-na-kapverdach-primy-let-z-prahy-na-ostrov-sal-4-hotel-primo-u-plaze-a-all-inclusive-za-18-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-07T15:30:54.309585+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Vánoce pod palmami v Dominikáně s přímými lety z Prahy. Letenky od 14 990 Kč",
+      "summary": "Letošní Štědrý den můžete strávit pod palmami v Karibiku. CK Exim Tours nabízí za parádní cenu last minute letenky do Dominikánské republiky. Zpáteční letenky z Prahy do La Romany pořídíte v termínu 11.–26.12. za 14 990 Kč na osobu.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/vanoce-pod-palmami-v-dominikane-s-primymi-lety-z-prahy",
+      "source": "CestujLevne.com",
+      "date": "2026-12-07T14:11:53+00:00",
+      "dateLabel": "7. 12. 2026",
+      "price": 14990,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/vanoce-pod-palmami-v-dominikane-s-primymi-lety-z-prahy",
+      "firstSeen": "2026-12-07T15:30:54.309585+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Na SEYCHELY s Turkish Airlines - 15 990 Kč",
       "summary": "Za výhodnou cenu jsou dostupné letenky na Seychely. Zpáteční letenky z Vídně do Mahé s Turkish Airlines jsou dostupné za 15 990 Kč. Po cestě nás čeká jeden přestup v Istanbulu. Nejvýhodnější letenky pořídíme na spoustu termínů od ledna až d",
@@ -13,6 +68,22 @@
       "id": "https://honzovyletenky.cz/na-seychely-s-turkish-airlines/",
       "firstSeen": "2026-12-07T14:00:29.657057+00:00",
       "priceOrig": null
+    },
+    {
+      "title": "2-in-1 flights from many European cities to scenic Nepal 🏔️ & Kuwait from €387",
+      "summary": "Explore two fascinating destinations on one unforgettable trip! This combination of Pegasus and Jazeera Airways flights starting at €387 return (including all flights) will make you discover Nepal's breathtaking Himalayan landscapes, ancien",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kuwait-nepal-e387/",
+      "source": "Fly4free.com",
+      "date": "2026-12-07T14:00:42+00:00",
+      "dateLabel": "7. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kuwait-nepal-e387/",
+      "firstSeen": "2026-12-07T15:30:54.309585+00:00",
+      "priceOrig": {
+        "amount": 387,
+        "cur": "EUR"
+      }
     },
     {
       "title": "Last minute zájezdy na Kapverdy z Prahy: 4* a 5* hotely s all inclusive od 18 990 Kč",
@@ -1700,7 +1771,7 @@
     },
     {
       "title": "Německo: Dusseldorf – letenky za 3265 Kč",
-      "summary": "Düsseldorf má pověst módního města s jednou z nejelegantnějších nákupních tříd v Německu – Königsallee – ale kdo přijede a zůstane jen u výloh, ochudí se. Stará čtvrť Altstadt přímo u Rýna, přezdívaná „nejdelší bar světa\\\", je večer živá zp",
+      "summary": "Düsseldorf má pověst módního města s jednou z nejelegantnějších nákupních tříd v Německu – Königsallee – ale kdo přijede a zůstane jen u výloh, ochudí se. Stará čtvrť Altstadt přímo u Rýna, přezdívaná „nejdelší bar světa\", je večer živá způ",
       "url": "https://www.levneletenkyzprahy.cz/2778_nemecko:-dusseldorf-–-letenky-za-3265-kc",
       "source": "Levné letenky z Prahy",
       "date": "2026-12-04T07:29:12+00:00",
@@ -2708,7 +2779,7 @@
     },
     {
       "title": "Letenky Nantes, Francie z Prahy za 2098 Kč",
-      "summary": "Nantes je město, které si lidé pamatují dlouho – a většinou kvůli dvanáctimetrovému mechanickému slonovi, který se skutečně prochází po ostrově uprostřed Loiry. Les Machines de l\\'Île jsou projekt, který jinde ve Francii nenajdete. Nantes a",
+      "summary": "Nantes je město, které si lidé pamatují dlouho – a většinou kvůli dvanáctimetrovému mechanickému slonovi, který se skutečně prochází po ostrově uprostřed Loiry. Les Machines de l'Île jsou projekt, který jinde ve Francii nenajdete. Nantes al",
       "url": "https://www.levneletenkyzprahy.cz/2776_letenky-nantes,-francie-z-prahy-za-2098-kc",
       "source": "Levné letenky z Prahy",
       "date": "2026-12-02T10:07:12+00:00",
@@ -3723,103 +3794,6 @@
       "id": "786",
       "firstSeen": "2026-12-01T06:56:24.587606+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "LAST MINUTE! Cheap Etihad flights from Zurich to Bangkok, Thailand for Xmas 🌴 for €464",
-      "summary": "Swap winter weather for golden temples, tropical beaches, night markets and warm Thai evenings. Etihad is offering return flights from Zurich to Bangkok from just €464, including dates covering the Christmas period.",
-      "url": "https://www.fly4free.com/flight-deals/europe/zurich-bangkok-cheap-etihad-flights/",
-      "source": "Fly4free.com",
-      "date": "2026-11-30T15:30:23+00:00",
-      "dateLabel": "30. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/zurich-bangkok-cheap-etihad-flights/",
-      "firstSeen": "2026-11-30T15:34:19.827608+00:00",
-      "priceOrig": {
-        "amount": 464,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Akční letenky do PORTA - 915 Kč",
-      "summary": "Levné letenky do Porta koupíme na prosinec a leden. U aerolinky Wizz Air najdeme levné letenky z Katowic do Porta. Za zpáteční letenky zaplatíme 163 PLN, v přepočtu asi 915 Kč. Nejnižší cenu získáme s klubem WDC, ostatní si tentokrát připla",
-      "url": "https://honzovyletenky.cz/akcni-letenky-do-porta-4/",
-      "source": "Honzovy letenky",
-      "date": "2026-11-30T14:57:35+00:00",
-      "dateLabel": "30. 11. 2026",
-      "price": 915,
-      "image": "",
-      "id": "https://honzovyletenky.cz/akcni-letenky-do-porta-4/",
-      "firstSeen": "2026-11-30T15:34:19.827608+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Greek Islands and Paris Orly: easyJet adds six new routes for 2027",
-      "summary": "easyJet is expanding travel options for next spring, adding three routes to the Greek islands and two to Paris Orly. A sixth service, linking Newcastle and Southampton, will launch as early as February.",
-      "url": "https://www.fly4free.com/flight-deals/europe/greek-islands-and-paris-orly-easyjet-adds-six-new-routes-for-2027/",
-      "source": "Fly4free.com",
-      "date": "2026-11-30T14:39:42+00:00",
-      "dateLabel": "30. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/greek-islands-and-paris-orly-easyjet-adds-six-new-routes-for-2027/",
-      "firstSeen": "2026-11-30T15:34:19.827608+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Předvánoční dovolená na pláži Bávaro s all-inclusive a přímým letem z Prahy. Balíček od 24 990 Kč",
-      "summary": "Do Dominikánské republiky můžete začátkem prosince vyrazit za super ceny, ať už po vlastní ose, nebo s cestovkou. Exim Tours a Fischer teď nabízejí týdenní zájezd s all-inclusive za 24 990 Kč na osobu.",
-      "url": "https://www.cestujlevne.com/akcni-letenky/predvanocni-dovolena-na-plazi-bavaro-s-all-inclusive-a-primymi-lety-z-prahy",
-      "source": "CestujLevne.com",
-      "date": "2026-11-30T14:39:40+00:00",
-      "dateLabel": "30. 11. 2026",
-      "price": 24990,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/predvanocni-dovolena-na-plazi-bavaro-s-all-inclusive-a-primymi-lety-z-prahy",
-      "firstSeen": "2026-11-30T15:34:19.827608+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Ostrovní ráj na Maledivách ve 4* resortu s plnou penzí a přímým letem z Prahy za 31 990 Kč",
-      "summary": "Splňte si sen o ráji na zemi! Odleťte přímým letem z Prahy na Maledivy do 4* resortu Fihalhohi Island s plnou penzí na 8 dní za skvělých 31 990 Kč.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/ostrovni-raj-na-maledivach-ve-4-resortu-s-plnou-penzi-a-primym-letem-z-prahy-za-31-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-11-30T14:28:25+00:00",
-      "dateLabel": "30. 11. 2026",
-      "price": 31990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/ostrovni-raj-na-maledivach-ve-4-resortu-s-plnou-penzi-a-primym-letem-z-prahy-za-31-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-11-30T15:34:19.827608+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Tropické Seychely z Prahy i přes Vánoce od 12 908 Kč",
-      "summary": "Rezervuj: přes náš vyhledávač Zavazadla: příruční bágl o rozměrech do 40 × 30 × 15 cm Dostupnost: prosinec 2026 & leden 2027 Termíny od 12 908 Kč: 4. 12. – 19. 12. → Zobrazit let 11. 12. – 19. 12. → Zobrazit let 11. 12. – 26. 12. → Zobrazit",
-      "url": "https://zaletsi.cz/akce/tropicke-seychely-z-prahy-i-pres-vanoce/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-11-30T14:12:35+00:00",
-      "dateLabel": "30. 11. 2026",
-      "price": 12908,
-      "image": "",
-      "id": "https://zaletsi.cz/akce/tropicke-seychely-z-prahy-i-pres-vanoce/",
-      "firstSeen": "2026-12-02T05:50:37.161008+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "LAST CABINS 🚢✨ Spring Mediterranean cruise from Italy to Mykonos and Marmaris for just €269 p.p.",
-      "summary": "This is a classic Western Mediterranean itinerary with very little wasted time: start near Rome, visit Italy, France and Spain over several consecutive port days, enjoy one full day at sea, and finish with Sicily before returning to Civitav",
-      "url": "https://www.fly4free.com/flight-deals/europe/short-cruise-grecce-turkey/",
-      "source": "Fly4free.com",
-      "date": "2026-11-30T14:00:39+00:00",
-      "dateLabel": "30. 11. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/short-cruise-grecce-turkey/",
-      "firstSeen": "2026-11-30T15:34:19.827608+00:00",
-      "priceOrig": {
-        "amount": 269,
-        "cur": "EUR"
-      }
     }
   ]
 }
