@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-07T15:30:54.309585+00:00",
+  "updated": "2026-12-07T16:00:32.737516+00:00",
   "offers": [
+    {
+      "title": "HIGH SEASON 🌊 🐠 Full-service flights from Amsterdam to the Philippines for €556",
+      "summary": "Dreaming of tropical beaches, island hopping, and unforgettable sunsets? This China Southern Airlines deal makes it possible with full-service flights to Manila starting from just €556 return. It’s an excellent opportunity for travelers loo",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-the-philippines-e556-2/",
+      "source": "Fly4free.com",
+      "date": "2026-12-07T16:00:10+00:00",
+      "dateLabel": "7. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-the-philippines-e556-2/",
+      "firstSeen": "2026-12-07T16:00:32.737516+00:00",
+      "priceOrig": {
+        "amount": 556,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Prosincová dovolená v Karibiku za 26 590 Kč: 5* resort, All Inclusive a přímý let z Prahy",
+      "summary": "Vyrazte s Čedokem do Dominikánské republiky a užijte si týden v 5* resortu u písečné pláže s All Inclusive. V ceně je přímý let z Prahy, ubytování i stravování.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/prosincova-dovolena-v-karibiku-za-26-590-kc-5-resort-all-inclusive-a-primy-let-z-prahy?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-07T15:54:10+00:00",
+      "dateLabel": "7. 12. 2026",
+      "price": 26590,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/prosincova-dovolena-v-karibiku-za-26-590-kc-5-resort-all-inclusive-a-primy-let-z-prahy?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-07T16:00:32.737516+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Z Bratislavy do oblíbené Barcelony na spoustu termínů od 1 024 Kč",
+      "summary": "Rezervuj: přes náš vyhledávač nebo přímo na webu aerolinky Aerolinka: Ryanair a Wizz Air Zavazadla: V ceně malé příruční zavazadlo 40 × 30 × 20 cm Dostupnost: leden – červen 2027 Termíny od 1 024 Kč leden – únor → Zobrazit kalendář další te",
+      "url": "https://zaletsi.cz/akce/z-bratislavy-do-oblibene-barcelony-na-spoustu-terminu/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-07T15:45:44+00:00",
+      "dateLabel": "7. 12. 2026",
+      "price": 1024,
+      "image": "",
+      "id": "https://zaletsi.cz/akce/z-bratislavy-do-oblibene-barcelony-na-spoustu-terminu/",
+      "firstSeen": "2026-12-07T16:00:32.737516+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Levně z Prahy do MEXIKA - 12 181 Kč",
       "summary": "Condor nabízí levné letenky také do Mexika. Condor nabízí levné letenky z Prahy do Los Cabos v západním Mexiku. Za zpáteční letenky zaplatíme 12 181 Kč. Po cestě máme jeden rychlý přestup ve Frankfurtu. Za tuto nebo podobnou cenu najdeme rů",
@@ -3779,19 +3821,6 @@
       "price": 1122,
       "image": "",
       "id": "https://www.obletsvet.cz/akcni-letenka/andalusie-behem-zimy-z-ostravy",
-      "firstSeen": "2026-12-01T06:56:24.587606+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Smartwings: Praha - Hurghada - 5 490 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-11-30T16:00:00+00:00",
-      "dateLabel": "30. 11. 2026",
-      "price": 5490,
-      "image": "",
-      "id": "786",
       "firstSeen": "2026-12-01T06:56:24.587606+00:00",
       "priceOrig": null
     }
