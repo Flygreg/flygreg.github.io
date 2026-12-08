@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-08T18:00:31.484463+00:00",
+  "updated": "2026-12-08T18:37:23.020596+00:00",
   "offers": [
+    {
+      "title": "Vánoce v Keni přímým letem z Ostravy: zájezdy s all inclusive od 24 990 Kč",
+      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 18. – 25. prosinec 2026 Hotely: 4* Hotel Travellers Beach Hotel & Club – all inclusive | 24 990 Kč 5* Diamonds Malindi – all inclusive | 29 990 Kč O ak",
+      "url": "https://zaletsi.cz/zajezdy/vanoce-v-keni-primym-letem-z-ostravy-zajezdy-s-all-inclusive/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-08T18:16:58+00:00",
+      "dateLabel": "8. 12. 2026",
+      "price": 24990,
+      "image": "",
+      "id": "https://zaletsi.cz/zajezdy/vanoce-v-keni-primym-letem-z-ostravy-zajezdy-s-all-inclusive/",
+      "firstSeen": "2026-12-08T18:37:23.020596+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Egypt přes Vánoce za 16 390 Kč – 15denní dovolená ve 4* resortu s All Inclusive",
       "summary": "Vánoce u Rudého moře? Blue Style nabízí 15denní zájezd do Marsa Alam za 16 390 Kč včetně letenek z Prahy a All Inclusive. Zjistěte více a rezervujte si pobyt!",
@@ -3727,22 +3740,6 @@
       "firstSeen": "2026-12-02T05:50:37.161008+00:00",
       "priceOrig": {
         "amount": 422,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "EXCELLENT DEAL 🤩 Last-minute full-service direct flights from Bucharest to the Maldives 🏝️ for €571",
-      "summary": "If the Maldives is on your travel bucket list, this is a fantastic opportunity to make it happen! Fly directly to this tropical paradise for just €571 return with HiSky Europe, meaning you can enjoy the convenience of a non-stop journey wit",
-      "url": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-bucharest-to-the-maldives-e571/",
-      "source": "Fly4free.com",
-      "date": "2026-12-01T18:04:12+00:00",
-      "dateLabel": "1. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-bucharest-to-the-maldives-e571/",
-      "firstSeen": "2026-12-02T05:50:37.161008+00:00",
-      "priceOrig": {
-        "amount": 571,
         "cur": "EUR"
       }
     }
