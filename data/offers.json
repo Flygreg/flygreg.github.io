@@ -1,6 +1,77 @@
 {
-  "updated": "2026-12-08T06:00:33.234632+00:00",
+  "updated": "2026-12-08T08:00:27.537636+00:00",
   "offers": [
+    {
+      "title": "Letenky do Košic, Slovensko z Prahy za 1247 Kč",
+      "summary": "Zpáteční letenka z Prahy do Košic vychází u Ryanairu na 1 247 Kč – za hodinový let je to cena, se kterou se těžko hádá. Smartwings nabízejí alternativu od 2 990 Kč, zato s případně širší nabídkou termínů. Košice jsou druhé největší slovensk",
+      "url": "https://www.levneletenkyzprahy.cz/2782_letenky-do-kosic,-slovensko-z-prahy-za-1247-kc",
+      "source": "Levné letenky z Prahy",
+      "date": "2026-12-08T08:13:15+00:00",
+      "dateLabel": "8. 12. 2026",
+      "price": 1247,
+      "image": "",
+      "id": "https://www.levneletenkyzprahy.cz/2782_letenky-do-kosic,-slovensko-z-prahy-za-1247-kc",
+      "firstSeen": "2026-12-08T08:00:27.537636+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Holiday in Hurghada, Egypt for €345 p.p. 🌊 🐠 Flights from Budapest + 7-night All Inclusive stay at well-rated 4* resort",
+      "summary": "Plan a winter escape to sunny Red Sea coasts! Book direct Wizz Air flights and a stay at the 4* resort with all meals and drinks included from only €345 per person (based on 2 people sharing).",
+      "url": "https://www.fly4free.com/flight-deals/europe/holiday-in-hurghada-from-budapest-e345/",
+      "source": "Fly4free.com",
+      "date": "2026-12-08T08:00:26+00:00",
+      "dateLabel": "8. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-hurghada-from-budapest-e345/",
+      "firstSeen": "2026-12-08T08:00:27.537636+00:00",
+      "priceOrig": {
+        "amount": 345,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "LONDÝN na spoustu termínů - 984 Kč",
+      "summary": "Aerolinka Wizz Air uvolnila do prodeje nejlevnější letenky do Londýna. Zpáteční letenky z Prahy do Londýna/Lutonu jsou dostupné už za 984 Kč. Nejnižší cena jedostupná pro členy klubu WDC, ostatní si připlatí 200 Kč v jednom směru. Letenky p",
+      "url": "https://honzovyletenky.cz/londyn-na-spoustu-terminu/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-08T07:59:59+00:00",
+      "dateLabel": "8. 12. 2026",
+      "price": 984,
+      "image": "",
+      "id": "https://honzovyletenky.cz/londyn-na-spoustu-terminu/",
+      "firstSeen": "2026-12-08T08:00:27.537636+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Poprad-Tatry letecky z Prahy během zimy: kolik stojí přeprava lyží. Letenky od 935 Kč",
+      "summary": "Další várku levných letenek vpouští do prodeje Wizz Air na své nové lince z Prahy do Popradu.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/poprad-tatry-letecky-z-prahy-behem-zimy-kolik-stoji-preprava-lyzi",
+      "source": "CestujLevne.com",
+      "date": "2026-12-08T07:29:11+00:00",
+      "dateLabel": "8. 12. 2026",
+      "price": 935,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/poprad-tatry-letecky-z-prahy-behem-zimy-kolik-stoji-preprava-lyzi",
+      "firstSeen": "2026-12-08T08:00:27.537636+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "South Africa’s Summer 🌞 Turkish Airlines flights from Vienna to Cape Town for €566",
+      "summary": "Craving wild landscapes, vibrant culture, and unforgettable safaris? Snag discounted Turkish Airlines flights to Cape Town starting at just €566 for a round trip. Pack your bags — South Africa is calling!",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-cape-town-e566/",
+      "source": "Fly4free.com",
+      "date": "2026-12-08T07:00:12+00:00",
+      "dateLabel": "8. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-cape-town-e566/",
+      "firstSeen": "2026-12-08T08:00:27.537636+00:00",
+      "priceOrig": {
+        "amount": 566,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Vánoce v Dominikáně: Přímé letenky z Prahy za 14 990 Kč včetně odbaveného zavazadla",
       "summary": "Vánoce na plážích Karibiku při 30 °C? Fischer nabízí přímé zpáteční letenky do Dominikánské republiky s odbaveným zavazadlem v ceně. Mrkněte na nabídku.",
@@ -3787,61 +3858,6 @@
         "amount": 427,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Levně z Prahy o víkendu do BUDAPEŠTI - 954 Kč",
-      "summary": "Za akční cenu jsou dostupné letenky i do Maďarska. Zpáteční letenky z Prahy do Budapešti pořídíme u aerolinky Ryanair už za 954 Kč. Nejvýhodnější letenky jsou dostupné na lednové termíny 2027 a najdeme zpáteční letenky i přes víkend. V ceně",
-      "url": "https://honzovyletenky.cz/levne-z-prahy-o-vikendu-do-budapesti/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-01T07:56:59+00:00",
-      "dateLabel": "1. 12. 2026",
-      "price": 954,
-      "image": "",
-      "id": "https://honzovyletenky.cz/levne-z-prahy-o-vikendu-do-budapesti/",
-      "firstSeen": "2026-12-02T05:50:37.161008+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Business class letenky Etihadu z Prahy do thajského Chiang Mai za 40 815 Kč",
-      "summary": "Rezervuj: přes náš vyhledávač Zavazadla: odbavený bágl do 35 kg + příručák Dostupnost: leden – březen 2027 Termíny za 40 815 Kč: 21. 1. – 4. 2. → Zobrazit let 31. 1. – 15. 2. → Zobrazit let 4. 2. – 19. 2. → Zobrazit let 9. 2. – 23. 2. → Zob",
-      "url": "https://zaletsi.cz/akce/business-class-letenky-etihadu-z-prahy-do-thajskeho-chiang-mai/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-01T07:39:09+00:00",
-      "dateLabel": "1. 12. 2026",
-      "price": 40815,
-      "image": "",
-      "id": "https://zaletsi.cz/akce/business-class-letenky-etihadu-z-prahy-do-thajskeho-chiang-mai/",
-      "firstSeen": "2026-12-02T05:50:37.161008+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Full-service flights from Budapest to Sydney, Australia for €662",
-      "summary": "Fancy a trip to the other side of the world? China Southern Airlines are offering affordable flights to Sydney starting at €662 for a round trip. Explore Sydney's vibrant neighbourhoods, soak up the sunshine at its famous beaches and experi",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-australia-e662/",
-      "source": "Fly4free.com",
-      "date": "2026-12-01T07:00:15+00:00",
-      "dateLabel": "1. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-australia-e662/",
-      "firstSeen": "2026-12-02T05:50:37.161008+00:00",
-      "priceOrig": {
-        "amount": 662,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Buzz: Praha - Krakov - 976 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-12-01T07:00:00+00:00",
-      "dateLabel": "1. 12. 2026",
-      "price": 976,
-      "image": "",
-      "id": "787",
-      "firstSeen": "2026-12-02T05:50:37.161008+00:00",
-      "priceOrig": null
     }
   ]
 }
