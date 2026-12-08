@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-08T18:37:23.020596+00:00",
+  "updated": "2026-12-08T20:00:28.935442+00:00",
   "offers": [
+    {
+      "title": "Orient i moderní svět v jednom. Z Bratislavy přímo do Baku. Letenky od 1 567 Kč",
+      "summary": "V aktuální promo akci Wizz Air najdete i pěkné ceny letenek do Ázerbájdžánu. Přímé zpáteční letenky z Bratislavy do Baku pořídíte za 64 EUR, s členstvím ve WDC dokonce jen za 47 EUR.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/orient-i-moderni-svet-v-jednom-z-bratislavy-primo-do-baku",
+      "source": "CestujLevne.com",
+      "date": "2026-12-08T19:17:51+00:00",
+      "dateLabel": "8. 12. 2026",
+      "price": 1567,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/orient-i-moderni-svet-v-jednom-z-bratislavy-primo-do-baku",
+      "firstSeen": "2026-12-08T20:00:28.935442+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Turkish Airlines: Praha - Bombaj - 12 290 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-08T19:00:00+00:00",
+      "dateLabel": "8. 12. 2026",
+      "price": 12290,
+      "image": "",
+      "id": "798",
+      "firstSeen": "2026-12-08T20:00:28.935442+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "😎 Perfect start for an Asia trip! Direct Vienna–Singapore flights from €467, Bali from €570",
+      "summary": "Looking for an easy way to start a Southeast Asian adventure? Scoot is offering non-stop return flights from Vienna to Singapore from just €467, while fares to Bali start from €570 return.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-singapore-and-bali-e467/",
+      "source": "Fly4free.com",
+      "date": "2026-12-08T18:30:18+00:00",
+      "dateLabel": "8. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-singapore-and-bali-e467/",
+      "firstSeen": "2026-12-08T20:00:28.935442+00:00",
+      "priceOrig": {
+        "amount": 467,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Vánoce v Keni přímým letem z Ostravy: zájezdy s all inclusive od 24 990 Kč",
       "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 18. – 25. prosinec 2026 Hotely: 4* Hotel Travellers Beach Hotel & Club – all inclusive | 24 990 Kč 5* Diamonds Malindi – all inclusive | 29 990 Kč O ak",
@@ -28,7 +70,7 @@
       "priceOrig": null
     },
     {
-      "title": "🌎 South America from €438! Open-jaw Lufthansa / United flights from Poland",
+      "title": "🌎 South America from only €438! Open-jaw Lufthansa / United flights from Poland",
       "summary": "This is a very interesting fare if you’re flexible with your departure and return cities. Flights start in Wrocław, Kraków, Poznań or Warsaw, but instead of returning to Poland, you fly back to Berlin, Vienna, Frankfurt or Munich. It’s stil",
       "url": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-poland-to-south-america/",
       "source": "Fly4free.com",
@@ -3698,48 +3740,6 @@
       "firstSeen": "2026-12-02T05:50:37.161008+00:00",
       "priceOrig": {
         "amount": 477,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "China extends visa-free entry for citizens of 49 countries until the end of 2028",
-      "summary": "China has extended its visa-free policy for citizens of 49 countries, including Poland, Germany, France, the United Kingdom, Canada and Australia, for another two years. Travellers from these countries will be able to visit China without a",
-      "url": "https://www.fly4free.com/flight-deals/europe/china-extends-visa-free-entry-for-citizens-of-49-countries-until-the-end-of-2028/",
-      "source": "Fly4free.com",
-      "date": "2026-12-01T19:14:30+00:00",
-      "dateLabel": "1. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/china-extends-visa-free-entry-for-citizens-of-49-countries-until-the-end-of-2028/",
-      "firstSeen": "2026-12-02T05:50:37.161008+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Athény v červnu. Od 1 628 Kč.",
-      "summary": "Athény v červnu od 1 628 Kč.",
-      "url": "https://www.obletsvet.cz/akcni-letenka/atheny-v-cervnu",
-      "source": "Obletsvet.cz",
-      "date": "2026-12-01T19:05:44+00:00",
-      "dateLabel": "1. 12. 2026",
-      "price": 1628,
-      "image": "",
-      "id": "https://www.obletsvet.cz/akcni-letenka/atheny-v-cervnu",
-      "firstSeen": "2026-12-02T05:50:37.161008+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "BEST SEASON ☀️ 😎 Cheap full-service flights from Belgium & Italy to Malaysia & Thailand from €422. Open-jaw from €447",
-      "summary": "Looking for an exotic escape or an unforgettable adventure in Southeast Asia? Take advantage of this incredible flight deal: fly Hainan Airlines to Kuala Lumpur, Phuket, or Bangkok starting at only €422 roundtrip with checked bags included.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-and-milan-to-malaysia-thailand-e422/",
-      "source": "Fly4free.com",
-      "date": "2026-12-01T19:00:35+00:00",
-      "dateLabel": "1. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-and-milan-to-malaysia-thailand-e422/",
-      "firstSeen": "2026-12-02T05:50:37.161008+00:00",
-      "priceOrig": {
-        "amount": 422,
         "cur": "EUR"
       }
     }
