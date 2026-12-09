@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-09T20:00:27.632979+00:00",
+  "updated": "2026-12-09T21:10:59.304193+00:00",
   "offers": [
+    {
+      "title": "Last minute Tenerife na 15 dní za 19 990 Kč. 4* resort s All Inclusive a letenky z Prahy",
+      "summary": "Last minute zájezd na Kanárské ostrovy – Čedok nabízí 14 nocí ve 4* resortu s All Inclusive a letenkami z Prahy. Zbývá poslední volný pokoj. Zjistěte více.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/last-minute-tenerife-na-15-dni-za-19-990-kc-4-resort-s-all-inclusive-a-letenky-z-prahy?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-09T20:14:38+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": 19990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/last-minute-tenerife-na-15-dni-za-19-990-kc-4-resort-s-all-inclusive-a-letenky-z-prahy?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-09T21:10:59.304193+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Zanzibar na týden před Vánoci. Od 20 990 Kč.",
+      "summary": "Zanzibar na týden před Vánoci za 20 990 Kč.",
+      "url": "https://www.obletsvet.cz/akcni-letenka/zanzibar-na-tyden-pred-vanoci",
+      "source": "Obletsvet.cz",
+      "date": "2026-12-09T20:10:06+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": 20990,
+      "image": "",
+      "id": "https://www.obletsvet.cz/akcni-letenka/zanzibar-na-tyden-pred-vanoci",
+      "firstSeen": "2026-12-09T21:10:59.304193+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "PEAK SEASON 🌴 Turkish Airlines flights from major German cities to Malaysia from €559",
+      "summary": "Whether you crave the bustling streets of Kuala Lumpur, the beaches of Langkawi, or the rainforests of Borneo – your Southeast Asian adventure begins now. Turkish Airlines are offering discounted flights to Kuala Lumpur starting at €559 for",
+      "url": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-to-malaysia-e559/",
+      "source": "Fly4free.com",
+      "date": "2026-12-09T20:00:48+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-to-malaysia-e559/",
+      "firstSeen": "2026-12-09T21:10:59.304193+00:00",
+      "priceOrig": {
+        "amount": 559,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Vánoční zájezdy do Kambodži se stravou přímákem z Prahy od 31 490 Kč",
       "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 19. – 27. prosinec 2026 Hotely: 4* One Beach Resort all inclusive light | 32 690 Kč all inclusive | 35 700 Kč 4* Le Baoli Koh Rong snídaně | 31 490 Kč",
@@ -3860,35 +3902,6 @@
       "price": 808,
       "image": "",
       "id": "794",
-      "firstSeen": "2026-12-03T07:34:05.715072+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Cheap Iberia flights from Portugal to Fortaleza, Brazil 🌞🇧🇷 from €491",
-      "summary": "Discover the vibrant culture and stunning landscapes of Brazil with these excellent deals by Iberia on comfortable flights from Lisbon and Porto to Fortaleza!",
-      "url": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-lisbon-to-brazil-from-e491/",
-      "source": "Fly4free.com",
-      "date": "2026-12-02T21:00:04+00:00",
-      "dateLabel": "2. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-lisbon-to-brazil-from-e491/",
-      "firstSeen": "2026-12-03T07:34:05.715072+00:00",
-      "priceOrig": {
-        "amount": 491,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Týden na Zanzibaru v 5* Karafuu Beach Resort & Spa s All Inclusive za 24 490 Kč",
-      "summary": "Užijte si Zanzibar v 5* resortu s All Inclusive, bazénem a tropickou zahradou. Na bílé písečné pláži vás čekají lehátka ve stínu palem. Prohlédněte si zájezd.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-na-zanzibaru-v-5-karafuu-beach-resort-and-spa-s-all-inclusive-za-24-490-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-02T20:23:12+00:00",
-      "dateLabel": "2. 12. 2026",
-      "price": 24490,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-na-zanzibaru-v-5-karafuu-beach-resort-and-spa-s-all-inclusive-za-24-490-kc?utm_source=rss&utm_medium=feed",
       "firstSeen": "2026-12-03T07:34:05.715072+00:00",
       "priceOrig": null
     }
