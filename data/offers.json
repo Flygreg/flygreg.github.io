@@ -1,6 +1,103 @@
 {
-  "updated": "2026-12-09T08:00:25.545722+00:00",
+  "updated": "2026-12-09T10:00:30.866306+00:00",
   "offers": [
+    {
+      "title": "Londýn, Anglie – letenky z Prahy za 1168 Kč, z Ostravy za 1035 Kč",
+      "summary": "Londýn je jedno z mála míst, kde si můžete dát snídani v kavárně, odpoledne strávit v jednom z nejlepších muzeí na světě – a to zdarma – a večer skončit na živém koncertě v hospodě, kam turisté většinou nezabloudí. Muzea jako British Museum",
+      "url": "https://www.levneletenkyzprahy.cz/2783_londyn,-anglie-–-letenky-z-prahy-za-1168-kc,-z-ostravy-za-1035-kc",
+      "source": "Levné letenky z Prahy",
+      "date": "2026-12-09T10:06:13+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": 1168,
+      "image": "",
+      "id": "https://www.levneletenkyzprahy.cz/2783_londyn,-anglie-–-letenky-z-prahy-za-1168-kc,-z-ostravy-za-1035-kc",
+      "firstSeen": "2026-12-09T10:00:30.866306+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Za super cenu do NEW YORKU - 7 693 Kč",
+      "summary": "Hodně levné letenky do New Yorku koupíme u Condora. U aerolinky Condor najdeme levné letenky z Prahy do New Yorku. Nejlevnější zpáteční letenky pořídíme za 7 693 Kč, po cestě nás čeká jeden přestup ve Frankfurtu. Tento a několik dalších ter",
+      "url": "https://honzovyletenky.cz/za-super-cenu-do-new-yorku-2/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-09T09:50:45+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": 7693,
+      "image": "",
+      "id": "https://honzovyletenky.cz/za-super-cenu-do-new-yorku-2/",
+      "firstSeen": "2026-12-09T10:00:30.866306+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Adventure time in Africa 🤠 🇳🇦 Flights from many European cities to Namibia from €552",
+      "summary": "Pack your bags and prepare for the journey of a lifetime! Condor & FlySafair are offering affordable fares to Windhoek and explore the vast deserts, stunning wildlife, and unforgettable landscapes — all for only €486 round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-namibia-e552/",
+      "source": "Fly4free.com",
+      "date": "2026-12-09T09:00:01+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-namibia-e552/",
+      "firstSeen": "2026-12-09T10:00:30.866306+00:00",
+      "priceOrig": {
+        "amount": 552,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Týden před Vánoci u moře v Keni s All Inclusive a odletem z Prahy za 19 990 Kč",
+      "summary": "Vyrazte před Vánoci do Keni. Čeká vás 7 nocí v Neptune Beach Resortu přímo u pláže Bamburi, all inclusive a odlet z Prahy za 19 990 Kč na osobu.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-pred-vanoci-u-more-v-keni-s-all-inclusive-a-odletem-z-prahy-za-19-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-09T08:55:33+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": 19990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-pred-vanoci-u-more-v-keni-s-all-inclusive-a-odletem-z-prahy-za-19-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-09T10:00:30.866306+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Lednové zájezdy do Ománu z Prahy: 4* hotel s all inclusive od 19 990 Kč",
+      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: leden 2026 Hotely: 4* Barcelo Mussanah Resort – all inclusive | od 21 990 Kč 19 990 Kč O akci EDIT 9.12.2026, 10:00: Cena zájezdů do hotelu Barcelo Mus",
+      "url": "https://zaletsi.cz/zajezdy/lednove-zajezdy-do-omanu-z-prahy-4-hotel-s-all-inclusive/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-09T08:50:23+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": 19990,
+      "image": "",
+      "id": "https://zaletsi.cz/zajezdy/lednove-zajezdy-do-omanu-z-prahy-4-hotel-s-all-inclusive/",
+      "firstSeen": "2026-12-09T10:00:30.866306+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Vánoce trochu jinak. Exotická Keňa s polopenzí z Ostravy. Zájezd od 24 990 Kč",
+      "summary": "Pokud přemýšlíte, že byste letošní Vánoce strávili někde v teple na pláži, mrkněte na aktuální nabídku Čedoku. Týden v Keni s polopenzí a odletem z Ostravy teď pořídíte za 24 990 Kč na osobu.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/vanoce-trochu-jinak-exoticka-kena-s-polopenzi-z-ostravy",
+      "source": "CestujLevne.com",
+      "date": "2026-12-09T08:45:48+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": 24990,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/vanoce-trochu-jinak-exoticka-kena-s-polopenzi-z-ostravy",
+      "firstSeen": "2026-12-09T10:00:30.866306+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Cheap non-stop flights from Dusseldorf to Curaçao🦩 for €417",
+      "summary": "Trade grey skies for turquoise bays, warm Caribbean evenings and colorful waterfront streets. With discounted TUI and Corendon flights to Curaçao from €417 return, this is an easy way to turn winter into a proper tropical break.",
+      "url": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-dusseldorf-to-curacao-e417/",
+      "source": "Fly4free.com",
+      "date": "2026-12-09T08:00:40+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-dusseldorf-to-curacao-e417/",
+      "firstSeen": "2026-12-09T10:00:30.866306+00:00",
+      "priceOrig": {
+        "amount": 417,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Levně do DUBLINU - 1 366 Kč",
       "summary": "Levné letenky do Dublinu koupíme u Ryanair. V nabídce aerolinky Ryanair najdeme levné letenky z Prahy do Dublinu. Nejlevnější zpáteční letenky pořídíme za 1 366 Kč. Za tuto cenu pořídíme buď na týdenní a delší termíny v únoru, nebo krátké t",
@@ -3653,90 +3750,6 @@
       "price": 2098,
       "image": "",
       "id": "https://www.levneletenkyzprahy.cz/2776_letenky-nantes,-francie-z-prahy-za-2098-kc",
-      "firstSeen": "2026-12-03T07:34:05.715072+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Full-service Hainan Airlines flights from Brussels to Osaka, Japan for €518",
-      "summary": "Planning a Japan trip? Hainan Airlines is offering return flights from Brussels to Osaka from just €518, making this a very attractive fare for reaching one of the country’s most exciting regions.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-osaka-e518/",
-      "source": "Fly4free.com",
-      "date": "2026-12-02T10:00:24+00:00",
-      "dateLabel": "2. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-osaka-e518/",
-      "firstSeen": "2026-12-03T07:34:05.715072+00:00",
-      "priceOrig": {
-        "amount": 518,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "5* EMIRÁTY na dva týdny u pláže - 11 140 Kč",
-      "summary": "Super levný zájezd do 5* Abú Dhabí koupíme u Fischera. V nabídce CK Fischer najdeme hodně levný zájezd do Emirátů. Za dvoutýdenní zájezd do 5* hotelu v Abú Dhabí u vlastní pláže kousek od prezidentského paláce zaplatíme 11 140 Kč. Za přípla",
-      "url": "https://honzovyletenky.cz/5-emiraty-na-dva-tydny-u-plaze/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-02T09:22:16+00:00",
-      "dateLabel": "2. 12. 2026",
-      "price": 11140,
-      "image": "",
-      "id": "https://honzovyletenky.cz/5-emiraty-na-dva-tydny-u-plaze/",
-      "firstSeen": "2026-12-03T07:34:05.715072+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "High Season 4-in-1 trip from European cities across Malaysia 😎 ✌️ Kuala Lumpur, Borneo, Penang & Langkawi for €653",
-      "summary": "Visit 4 different Malaysian destinations on a single journey! Book full-service flights to Kuala Lumpur and onward low cost flights to Kota Kinabalu, Penang and Langkawi starting at €653 for the whole trip.",
-      "url": "https://www.fly4free.com/flight-deals/europe/trip-from-europe-to-malaysia-e653/",
-      "source": "Fly4free.com",
-      "date": "2026-12-02T09:00:13+00:00",
-      "dateLabel": "2. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/trip-from-europe-to-malaysia-e653/",
-      "firstSeen": "2026-12-03T07:34:05.715072+00:00",
-      "priceOrig": {
-        "amount": 653,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Za teplem do Egypta: Týden v Hurghadě s all-inclusive za necelých 8 tisíc. Zájezd od 7 990 Kč",
-      "summary": "Za necelých 8 tisíc se vším všudy k Rudému moři! Čedok nabízí na poslední chvíli týdenní dovolenou ve skvěle hodnoceném hotelu Amwaj Beach Club Abu Soma **** s all-inclusive za 7 990 Kč na osobu. Navíc se v Egyptě i v prosinci příjemně ohře",
-      "url": "https://www.cestujlevne.com/akcni-letenky/za-teplem-do-egypta-tyden-v-hurghade-s-all-inclusive-za-necelych-8-tisic",
-      "source": "CestujLevne.com",
-      "date": "2026-12-02T08:57:36+00:00",
-      "dateLabel": "2. 12. 2026",
-      "price": 7990,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/za-teplem-do-egypta-tyden-v-hurghade-s-all-inclusive-za-necelych-8-tisic",
-      "firstSeen": "2026-12-03T07:34:05.715072+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Týden ve Vietnamu: 5* resort přímo u pláže Bai Dai na ostrově Phu Quoc s All Inclusive za 27 490 Kč",
-      "summary": "Zájezd do Vietnamu ještě víc zlevnil na 27 490 Kč! Leťte přímo z Prahy na ostrov Phu Quoc do 5* vil u pláže Bai Dai s all inclusive. Odlet už 6. prosince!",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-ve-vietnamu-5-resort-primo-u-plaze-bai-dai-na-ostrove-phu-quoc-s-all-inclusive-za-27-490-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-02T08:55:14+00:00",
-      "dateLabel": "2. 12. 2026",
-      "price": 27490,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-ve-vietnamu-5-resort-primo-u-plaze-bai-dai-na-ostrove-phu-quoc-s-all-inclusive-za-27-490-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-03T07:34:05.715072+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Prodloužený víkend na severu POLSKA - 882 Kč",
-      "summary": "Levné letenky pořídíme z Prahy na sever Polska. Zpáteční letenky z Prahy do Gdaňsku pořídíme už za 882 Kč. Nejvýhodnější letenky jsou dostupné na lednové termíny 2027 a to klidně i na prodloužený víkend. V ceně základního tarifu od aerolink",
-      "url": "https://honzovyletenky.cz/prodlouzeny-vikend-na-severu-polska/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-02T08:04:50+00:00",
-      "dateLabel": "2. 12. 2026",
-      "price": 882,
-      "image": "",
-      "id": "https://honzovyletenky.cz/prodlouzeny-vikend-na-severu-polska/",
       "firstSeen": "2026-12-03T07:34:05.715072+00:00",
       "priceOrig": null
     }
