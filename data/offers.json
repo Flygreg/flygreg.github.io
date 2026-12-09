@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-09T21:10:59.304193+00:00",
+  "updated": "2026-12-09T22:00:27.365134+00:00",
   "offers": [
+    {
+      "title": "Cheap non-stop flights from London to Calgary – gateway to amazing Banff National Park in Canada 🍁 for £390",
+      "summary": "Admire the scenic landscapes of Western Canada! Air Canada is offering cheap airfares to Calgary starting at only £390 for a round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-calgary-p390/",
+      "source": "Fly4free.com",
+      "date": "2026-12-09T21:00:37+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-calgary-p390/",
+      "firstSeen": "2026-12-09T22:00:27.365134+00:00",
+      "priceOrig": {
+        "amount": 390,
+        "cur": "GBP"
+      }
+    },
     {
       "title": "Last minute Tenerife na 15 dní za 19 990 Kč. 4* resort s All Inclusive a letenky z Prahy",
       "summary": "Last minute zájezd na Kanárské ostrovy – Čedok nabízí 14 nocí ve 4* resortu s All Inclusive a letenkami z Prahy. Zbývá poslední volný pokoj. Zjistěte více.",
