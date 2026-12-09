@@ -1,6 +1,90 @@
 {
-  "updated": "2026-12-09T14:00:32.878934+00:00",
+  "updated": "2026-12-09T16:00:35.977172+00:00",
   "offers": [
+    {
+      "title": "Víkendová BARCELONA - 950 Kč",
+      "summary": "Za výhodnou cenu pořídíme letenky do Katalánska. Zpáteční letenky z Bratislavy do Barcelony jsou dostupné u aerolinky Wizz Air už za 38 €, tedy asi 950 Kč. Na nejnižší cenu dosáhnou členové klubu WDC, ostatní si připlatí asi 225 Kč v jednom",
+      "url": "https://honzovyletenky.cz/vikendova-barcelona/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-09T16:11:15+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": 950,
+      "image": "",
+      "id": "https://honzovyletenky.cz/vikendova-barcelona/",
+      "firstSeen": "2026-12-09T16:00:35.977172+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "B&B stay at sea view 4* Baía Madeira Hotel 🌊 for €65/double",
+      "summary": "Looking for an affordable Madeira getaway with a beautiful ocean view? This B&B deal at the 4-star Baía Madeira Hotel starts from just €65 per double, making it an appealing option for a relaxing island escape without stretching your budget",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-madeira-e75/",
+      "source": "Fly4free.com",
+      "date": "2026-12-09T15:08:30+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-madeira-e75/",
+      "firstSeen": "2026-12-09T16:00:35.977172+00:00",
+      "priceOrig": {
+        "amount": 65,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Týden na Zanzibaru ve 4* resortu s All Inclusive za 20 990 Kč (odlet z Bratislavy)",
+      "summary": "Láká vás Zanzibar? Čedok nabízí týden ve skvěle hodnoceném 4* resortu s All Inclusive za 20 990 Kč. V ceně jsou i letenky z Bratislavy. Prohlédněte si zájezd.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-na-zanzibaru-ve-4-resortu-s-all-inclusive-za-20-990-kc-odlet-z-bratislavy?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-09T14:59:05+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": 20990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-na-zanzibaru-ve-4-resortu-s-all-inclusive-za-20-990-kc-odlet-z-bratislavy?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-09T16:00:35.977172+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Jarní víkendy v Londýně z Prahy. Od 1 758 Kč.",
+      "summary": "Jarní víkendy v Londýně z Prahy od 1 758 Kč.",
+      "url": "https://www.obletsvet.cz/akcni-letenka/jarni-vikendy-v-londyne-z-prahy",
+      "source": "Obletsvet.cz",
+      "date": "2026-12-09T14:22:07+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": 1758,
+      "image": "",
+      "id": "https://www.obletsvet.cz/akcni-letenka/jarni-vikendy-v-londyne-z-prahy",
+      "firstSeen": "2026-12-09T16:00:35.977172+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "INCREDIBLE DEAL! 😲 🔥 Cheap open-jaw flights from many European cities to the Caribbean and South America 🌎 from €440",
+      "summary": "This is a very interesting fare if you’re flexible with your departure and return cities! Visit multiple destinations on one trip, discover vibrant cities, relax on tropical beaches and experience different cultures without having to fly ba",
+      "url": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-the-caribbean-to-south-america-e440/",
+      "source": "Fly4free.com",
+      "date": "2026-12-09T14:10:38+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-the-caribbean-to-south-america-e440/",
+      "firstSeen": "2026-12-09T16:00:35.977172+00:00",
+      "priceOrig": {
+        "amount": 440,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Thajsko bez starostí. Pětihvězdičkový resort s all-inclusive a přímým letem z Prahy. Zájezd od 26 490 Kč",
+      "summary": "Thajsko bez starostí a se vším všudy. Stačí si sbalit kufr a už tohle pondělí můžete vyrazit za teplem. U Čedoku se objevila povedená last minute nabídka do oblasti Khao Lak, kde si užijete týden v pětihvězdičkovém resortu s all-inclusive z",
+      "url": "https://www.cestujlevne.com/akcni-letenky/thajsko-bez-starosti-petihvezdickovy-resort-s-all-inclusive-a-primym-letem-z-prahy",
+      "source": "CestujLevne.com",
+      "date": "2026-12-09T14:06:08+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": 26490,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/thajsko-bez-starosti-petihvezdickovy-resort-s-all-inclusive-a-primym-letem-z-prahy",
+      "firstSeen": "2026-12-09T16:00:35.977172+00:00",
+      "priceOrig": null
+    },
     {
       "title": "4* all-in zájezd na ZANZIBAR z Prahy - 20 990 Kč",
       "summary": "V nabídce CK Čedok najdeme levné zájezdy na oblíbený Zanzibar. CK Čedok nabízí levné zájezdy z Bratislavy a Prahy na Zanzibar. Za týdenní zájezd do 4* hotelu s all inclusive přímo u pláže s odletem z Bratislavy zaplatíme 20 990 Kč, s odlete",
@@ -3789,61 +3873,6 @@
       "price": null,
       "image": "",
       "id": "https://www.fly4free.com/news/renting-apartments-in-spain-the-price-may-have-just-gone-up-by-10/",
-      "firstSeen": "2026-12-03T07:34:05.715072+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "🎄🌴 Christmas in Thailand! Last-minute non-stop Madrid–Bangkok flights from €529 return",
-      "summary": "Want to reach Thailand without spending half the journey changing planes? Iberojet is offering direct return flights from Madrid to Bangkok from just €529, including dates over the Christmas period.",
-      "url": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-madrid-to-bangkok-e529/",
-      "source": "Fly4free.com",
-      "date": "2026-12-02T15:30:32+00:00",
-      "dateLabel": "2. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-madrid-to-bangkok-e529/",
-      "firstSeen": "2026-12-03T07:34:05.715072+00:00",
-      "priceOrig": {
-        "amount": 529,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Buzz: Bratislava - Malta - 730 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-12-02T15:00:00+00:00",
-      "dateLabel": "2. 12. 2026",
-      "price": 730,
-      "image": "",
-      "id": "793",
-      "firstSeen": "2026-12-03T07:34:05.715072+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Zájezd do Vietnamu: Týden na ostrově Phu Quoc v 5* resortu Meliá Vinpearl s All Inclusive z Prahy za 26 490 Kč",
-      "summary": "Exotický Phu Quoc za rekordních 26 490 Kč! Odleťte už v neděli z Prahy do 5* resortu Meliá Vinpearl – čekají vás soukromé vily, all inclusive a pláž Bai Dai.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/zajezd-do-vietnamu-tyden-na-ostrove-phu-quoc-v-5-resortu-melia-vinpearl-s-all-inclusive-z-prahy-za-26-490-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-02T14:32:03+00:00",
-      "dateLabel": "2. 12. 2026",
-      "price": 26490,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/zajezd-do-vietnamu-tyden-na-ostrove-phu-quoc-v-5-resortu-melia-vinpearl-s-all-inclusive-z-prahy-za-26-490-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-03T07:34:05.715072+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Akční letenky na MAURICIUS z Prahy - 13 166 Kč",
-      "summary": "Letenky z Prahy na Mauricius koupíme levně u Condora. U aerolinky Condor najdeme levné letenky z Prahy na Mauricius. Za nejlevnější letenky zaplatíme 13 166 Kč. Po cestě nás čeká jeden přestup ve Frankfurtu. Nejvýhodnější letenky pořídíme n",
-      "url": "https://honzovyletenky.cz/akcni-letenky-na-mauricius-z-prahy/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-02T14:14:42+00:00",
-      "dateLabel": "2. 12. 2026",
-      "price": 13166,
-      "image": "",
-      "id": "https://honzovyletenky.cz/akcni-letenky-na-mauricius-z-prahy/",
       "firstSeen": "2026-12-03T07:34:05.715072+00:00",
       "priceOrig": null
     }
