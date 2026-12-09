@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-09T06:00:27.735356+00:00",
+  "updated": "2026-12-09T08:00:25.545722+00:00",
   "offers": [
+    {
+      "title": "Levně do DUBLINU - 1 366 Kč",
+      "summary": "Levné letenky do Dublinu koupíme u Ryanair. V nabídce aerolinky Ryanair najdeme levné letenky z Prahy do Dublinu. Nejlevnější zpáteční letenky pořídíme za 1 366 Kč. Za tuto cenu pořídíme buď na týdenní a delší termíny v únoru, nebo krátké t",
+      "url": "https://honzovyletenky.cz/levne-do-dublinu-4/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-09T07:54:53+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": 1366,
+      "image": "",
+      "id": "https://honzovyletenky.cz/levne-do-dublinu-4/",
+      "firstSeen": "2026-12-09T08:00:25.545722+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Z Prahy do Benátek se Smartwings na víkendy i letní prázdniny za 2 996 Kč",
+      "summary": "Rezervuj: přes náš vyhledávač Aerolinka: Smartwings Zavazadla: příruční kufr do 55 × 40 × 23 cm (8 kg) Dostupnost: březen – srpen 2027 Termíny od 2 996 Kč → Zobrazit kalendář Uvedená cena platí při použití kódu „ZALETSI“ v posledním kroku r",
+      "url": "https://zaletsi.cz/akce/z-prahy-do-benatek-se-smartwings-na-vikendy-i-letni-prazdniny/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-09T07:54:38+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": 2996,
+      "image": "",
+      "id": "https://zaletsi.cz/akce/z-prahy-do-benatek-se-smartwings-na-vikendy-i-letni-prazdniny/",
+      "firstSeen": "2026-12-09T08:00:25.545722+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Last-minute holiday in Cape Verde for €801 p.p. 🌴 🥥 Cheap direct flights from Warsaw + 7-night All-Inclusive stay at 4* Melià resort",
+      "summary": "Exotic escape to the island of Sal! Book a stay at the highly rated hotel and non-stop Enter Air flights from Warsaw for just €801 per person (based on 2 people sharing).",
+      "url": "https://www.fly4free.com/flight-deals/europe/holiday-in-cape-verde-from-warsaw-e801/",
+      "source": "Fly4free.com",
+      "date": "2026-12-09T07:00:14+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-cape-verde-from-warsaw-e801/",
+      "firstSeen": "2026-12-09T08:00:25.545722+00:00",
+      "priceOrig": {
+        "amount": 801,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Ryanair: Praha - Palermo - 975 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-09T07:00:00+00:00",
+      "dateLabel": "9. 12. 2026",
+      "price": 975,
+      "image": "",
+      "id": "799",
+      "firstSeen": "2026-12-09T08:00:25.545722+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Why travel could become more expensive in 2027: 10 compelling reasons",
       "summary": "Aircraft shortages, rising aviation and tourist taxes, new environmental levies and paid entry authorisations. In 2027, travellers could face higher costs at almost every stage of their journey – from booking flights to paying for accommoda",
@@ -3682,51 +3737,6 @@
       "price": 882,
       "image": "",
       "id": "https://honzovyletenky.cz/prodlouzeny-vikend-na-severu-polska/",
-      "firstSeen": "2026-12-03T07:34:05.715072+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Turkish Airlines flights from Budapest to South Korea, Taiwan & China 🍜 from €530. Open-jaw from €549",
-      "summary": "Discounted Turkish Airlines flights to Seoul, Taipei, Beijing, and Shanghai starting at only €530 round-trip! This deal gets you there in comfort-meals, checked baggage, and onboard service included.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-korea-taiwan-china-e530/",
-      "source": "Fly4free.com",
-      "date": "2026-12-02T08:00:20+00:00",
-      "dateLabel": "2. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-korea-taiwan-china-e530/",
-      "firstSeen": "2026-12-03T07:34:05.715072+00:00",
-      "priceOrig": {
-        "amount": 530,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Last minute deal ☀️ 🌊 Cheap full-service direct flights from Poland to Madeira for €109",
-      "summary": "Your island getaway is just one flight away – no layovers, no hassle! Book now affordable Enter Air flights to Funchal starting at only €109 for a round trip.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-poznan-to-madeira-e109/",
-      "source": "Fly4free.com",
-      "date": "2026-12-02T07:00:45+00:00",
-      "dateLabel": "2. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-poznan-to-madeira-e109/",
-      "firstSeen": "2026-12-03T07:34:05.715072+00:00",
-      "priceOrig": {
-        "amount": 109,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Ryanair: Praha - Palermo - 954 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-12-02T07:00:00+00:00",
-      "dateLabel": "2. 12. 2026",
-      "price": 954,
-      "image": "",
-      "id": "791",
       "firstSeen": "2026-12-03T07:34:05.715072+00:00",
       "priceOrig": null
     }
