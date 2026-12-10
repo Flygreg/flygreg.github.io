@@ -1,6 +1,77 @@
 {
-  "updated": "2026-12-10T16:00:26.217517+00:00",
+  "updated": "2026-12-10T18:00:25.913072+00:00",
   "offers": [
+    {
+      "title": "Exotika u Indického oceánu: Týden na Zanzibaru v 5* resortu s All Inclusive z Bratislavy za 24 490 Kč",
+      "summary": "Utečte za teplem na Zanzibar! Týdenní zájezd s odletem z Bratislavy ve skvěle hodnoceném 5* hotelu Matemwe Sands Beach Resort s All Inclusive za 24 490 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/exotika-u-indickeho-oceanu-tyden-na-zanzibaru-v-5-resortu-s-all-inclusive-z-bratislavy-za-24-490-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-10T17:53:52+00:00",
+      "dateLabel": "10. 12. 2026",
+      "price": 24490,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/exotika-u-indickeho-oceanu-tyden-na-zanzibaru-v-5-resortu-s-all-inclusive-z-bratislavy-za-24-490-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-10T18:00:25.913072+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "⚡State of disaster in the Maldives: Tourists moved to land as cyclone nears",
+      "summary": "The Maldives has declared a state of disaster as powerful tropical cyclone Kaani approaches the country. Domestic flights are being cancelled, seaplane operations have been suspended and maritime transport between islands has been restricte",
+      "url": "https://www.fly4free.com/flight-deals/europe/state-of-disaster-in-the-maldives-tourists-moved-to-land-as-cyclone-nears/",
+      "source": "Fly4free.com",
+      "date": "2026-12-10T17:49:57+00:00",
+      "dateLabel": "10. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/state-of-disaster-in-the-maldives-tourists-moved-to-land-as-cyclone-nears/",
+      "firstSeen": "2026-12-10T18:00:25.913072+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Beachfront 4* hotel & spa on the Portuguese island of Porto Santo (Madeira archipelago) 🌴 🌊 for €65/double",
+      "summary": "Hotel bargain in the Madeira archipelago! Book a double room at 4* aparthotel & spa with a beachfront setting and swimming pools for only €32.5/night per person.",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-porto-santo-e65-3/",
+      "source": "Fly4free.com",
+      "date": "2026-12-10T17:26:24+00:00",
+      "dateLabel": "10. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-porto-santo-e65-3/",
+      "firstSeen": "2026-12-10T18:00:25.913072+00:00",
+      "priceOrig": {
+        "amount": 65,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "HIGH SEASON 🌊 🌴 Cheap full-service flights from London to Philippines for £380",
+      "summary": "Dreaming of white-sand beaches and tropical sunsets? This excellent China Southern Airlines deal makes the Philippines more accessible than ever; book return tickets from just £380 return.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-the-philippines-p380/",
+      "source": "Fly4free.com",
+      "date": "2026-12-10T16:30:44+00:00",
+      "dateLabel": "10. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-the-philippines-p380/",
+      "firstSeen": "2026-12-10T18:00:25.913072+00:00",
+      "priceOrig": {
+        "amount": 380,
+        "cur": "GBP"
+      }
+    },
+    {
+      "title": "Objevte kousek Balkánu během prodlouženého víkendu v Sarajevu z Prahy. Letenky od 1 155 Kč",
+      "summary": "Už 18. prosince spustí Wizz Air svou novou linku z Prahy do Sarajeva a zpáteční letenky do hlavního města Bosny a Hercegoviny teď pořídíte už za 1 155 Kč, členové WDC pak za 938 Kč.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/objevte-kousek-balkanu-behem-prodlouzeneho-vikendu-v-sarajevu-z-prahy",
+      "source": "CestujLevne.com",
+      "date": "2026-12-10T16:19:02+00:00",
+      "dateLabel": "10. 12. 2026",
+      "price": 1155,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/objevte-kousek-balkanu-behem-prodlouzeneho-vikendu-v-sarajevu-z-prahy",
+      "firstSeen": "2026-12-10T18:00:25.913072+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Zájezd do THAJSKA přímým letem z Prahy - 21 990 Kč",
       "summary": "Levné zájezdy do Thajska pořídíme u CK Čedok. CK Čedok nabízí levné zájezdy z Prahy do Khao Lak. Za týdenní zájezd do 5* hotelu se snídaní přímo u pláže a přímým letem bez přestupu zaplatíme 21 990 Kč. V ceně zájezdu je také odbavené zavaza",
@@ -3834,77 +3905,6 @@
       "firstSeen": "2026-12-04T06:51:04.958198+00:00",
       "priceOrig": {
         "amount": 457,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Z Prahy či Bratislavy na Zanzibar do 5* resortu u bílé písečné pláže s All Inclusive za 23 990 Kč",
-      "summary": "Užijte si týden na exotickém Zanzibaru za 23 990 Kč. Čeká vás 5* resort u bílé písečné pláže s all inclusive a odletem z Prahy či Bratislavy.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/z-prahy-ci-bratislavy-na-zanzibar-do-5-resortu-u-bile-pisecne-plaze-s-all-inclusive-za-23-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-03T17:50:31+00:00",
-      "dateLabel": "3. 12. 2026",
-      "price": 23990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/z-prahy-ci-bratislavy-na-zanzibar-do-5-resortu-u-bile-pisecne-plaze-s-all-inclusive-za-23-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-04T06:51:04.958198+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Highly rated and central 4🌟 Dormero Hotel Budapest for €59/double",
-      "summary": "Take advantage of this good deal and book a stay at the well-rated 4* hotel in Budapest for only €59 per night (based on 2 people sharing).",
-      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-budapest-e59-5/",
-      "source": "Fly4free.com",
-      "date": "2026-12-03T17:00:42+00:00",
-      "dateLabel": "3. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-budapest-e59-5/",
-      "firstSeen": "2026-12-04T06:51:04.958198+00:00",
-      "priceOrig": {
-        "amount": 59,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Pegasus: Praha - Abú Dhabí - 6 790 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-12-03T17:00:00+00:00",
-      "dateLabel": "3. 12. 2026",
-      "price": 6790,
-      "image": "",
-      "id": "797",
-      "firstSeen": "2026-12-04T06:51:04.958198+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "5* zájezd přímým letem z Prahy do THAJSKA - 24 990 Kč",
-      "summary": "Levný zájezd do Thajska pořídíme u CK Čedok. CK Čedok nabízí levný zájezd z Prahy do Khao Lak. Za týdenní zájezd do 5* hotelu se snídaní přímo u pláže a přímým letem bez přestupu zaplatíme 24 990 Kč. V ceně zájezdu je také odbavené zavazadl",
-      "url": "https://honzovyletenky.cz/5-zajezd-primym-letem-z-prahy-do-thajska/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-03T16:06:27+00:00",
-      "dateLabel": "3. 12. 2026",
-      "price": 24990,
-      "image": "",
-      "id": "https://honzovyletenky.cz/5-zajezd-primym-letem-z-prahy-do-thajska/",
-      "firstSeen": "2026-12-04T06:51:04.958198+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Holiday in Zanzibar from €779 p.p. 😎 🏝️ Cheap flights from Prague & Vienna + car hire + 7-night B&B stay at top-rated bungalow hotel",
-      "summary": "Discover one of the Indian Ocean's most beautiful islands with this great-value 7-night holiday from just €779 per person (based on 2 people sharing). The package includes cheap return flights from Prague or Vienna, car hire and accommodati",
-      "url": "https://www.fly4free.com/flight-deals/europe/holiday-in-zanzibar-from-prague-vienna-e779/",
-      "source": "Fly4free.com",
-      "date": "2026-12-03T16:00:40+00:00",
-      "dateLabel": "3. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-zanzibar-from-prague-vienna-e779/",
-      "firstSeen": "2026-12-04T06:51:04.958198+00:00",
-      "priceOrig": {
-        "amount": 779,
         "cur": "EUR"
       }
     }
