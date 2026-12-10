@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-10T10:27:28.112707+00:00",
+  "updated": "2026-12-10T12:00:28.732848+00:00",
   "offers": [
+    {
+      "title": "Levně do KANADY z Prahy - 11 838 Kč",
+      "summary": "Levné letenky do Vancouveru najdeme u Condora. U aerolinky Condor najdeme levné letenky z Prahy do Vancouveru. Za zpáteční letenky zaplatíme 11 838 Kč. Po cestě máme jeden rychlý přestup ve Frankfurtu. Za tuto cenu najdeme letenky na spoust",
+      "url": "https://honzovyletenky.cz/levne-do-kanady-z-prahy/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-10T12:08:26+00:00",
+      "dateLabel": "10. 12. 2026",
+      "price": 11838,
+      "image": "",
+      "id": "https://honzovyletenky.cz/levne-do-kanady-z-prahy/",
+      "firstSeen": "2026-12-10T12:00:28.732848+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Explore scenic Oregon! 😎 ✌️ Full-service flights from Frankfurt to Portland for €548",
+      "summary": "Escape to the Pacific Northwest! Breathe in the fresh mountain air, explore quirky coffee shops, and hike lush green trails — book now discounted Condor & Alaska Airlines flights to Portland for €548 for a round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-portland-e548/",
+      "source": "Fly4free.com",
+      "date": "2026-12-10T11:50:28+00:00",
+      "dateLabel": "10. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-portland-e548/",
+      "firstSeen": "2026-12-10T12:00:28.732848+00:00",
+      "priceOrig": {
+        "amount": 548,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Buzz: Bratislava - Lamezia Terme - 730 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-10T11:00:00+00:00",
+      "dateLabel": "10. 12. 2026",
+      "price": 730,
+      "image": "",
+      "id": "804",
+      "firstSeen": "2026-12-10T12:00:28.732848+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Týden u oceánu před Vánoci: 5* resort v Santa Marii na Kapverdách s All Inclusive za 22 890 Kč",
+      "summary": "Předvánoční týden na kapverdském ostrově Sal za 22 890 Kč. Odleťte z Prahy 11.–18. prosince do 5* resortu Oasis Salinas Sea u pláže s All Inclusive.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-u-oceanu-pred-vanoci-5-resort-v-santa-marii-na-kapverdach-s-all-inclusive-za-22-890-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-10T10:57:47+00:00",
+      "dateLabel": "10. 12. 2026",
+      "price": 22890,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-u-oceanu-pred-vanoci-5-resort-v-santa-marii-na-kapverdach-s-all-inclusive-za-22-890-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-10T12:00:28.732848+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Ekvádor: open-jaw letenky z Prahy a návratem do Berlína za 14 088 Kč",
       "summary": "Rezervuj: přes náš vyhledávač Aerolinka: United Airlines Zavazadla: odbavený bágl do 23 kg i příruční zavazadlo v ceně Dostupnost: leden – duben 2027 Termíny od 14 088 Kč → Zobrazit kalendář Uvedená cena platí při použití kódu „ZALETSI“ v p",
@@ -3834,51 +3889,6 @@
       "price": 14919,
       "image": "",
       "id": "https://honzovyletenky.cz/letenky-na-aljasku/",
-      "firstSeen": "2026-12-03T12:50:43.981587+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Rome city break 💕 Stay at the well-rated 4✨ Eurostars Roma Aeterna for €69/double",
-      "summary": "Explore the charm of Italy’s capital with a stay at the well-rated 4-star Eurostars Roma Aeterna for just €69 per double room! Set in Rome, this stylish hotel offers a comfortable base for discovering ancient landmarks, beautiful piazzas, c",
-      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-rome-italy-e69/",
-      "source": "Fly4free.com",
-      "date": "2026-12-03T12:00:16+00:00",
-      "dateLabel": "3. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-rome-italy-e69/",
-      "firstSeen": "2026-12-03T12:50:43.981587+00:00",
-      "priceOrig": {
-        "amount": 69,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "HIGH SEASON ☀️ 🌊 Flights from Brussels to Cancun, Mexico for €577",
-      "summary": "Now’s the time! Enjoy Aer Lingus flights to Cancun starting at €577 for a round trip. Relax on powdery sands, dive into the crystal-clear Caribbean waters, or treat yourself to the comfort of luxury resorts with world-class amenities and en",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-cancun-e577/",
-      "source": "Fly4free.com",
-      "date": "2026-12-03T11:00:14+00:00",
-      "dateLabel": "3. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-cancun-e577/",
-      "firstSeen": "2026-12-03T12:50:43.981587+00:00",
-      "priceOrig": {
-        "amount": 577,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Za divokými horami a tyrkysovým mořem Korsiky! Přímé lety z Vídně od května až do září 2027. Letenky od 4 382 Kč",
-      "summary": "Na francouzskou Korsiku, které se právem přezdívá ostrov krásy, seženete letenky ještě o něco levněji. Air Corsica nabízí přímé zpáteční lety z Vídně do Bastie i Ajaccia za 180 EUR. Na výběr máte spoustu termínů od května až do září, a to v",
-      "url": "https://www.cestujlevne.com/akcni-letenky/za-divokymi-horami-a-tyrkysovym-morem-korsiky-prime-lety-z-vidne-od-kvetna-az-do-zari",
-      "source": "CestujLevne.com",
-      "date": "2026-12-03T10:42:28+00:00",
-      "dateLabel": "3. 12. 2026",
-      "price": 4382,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/za-divokymi-horami-a-tyrkysovym-morem-korsiky-prime-lety-z-vidne-od-kvetna-az-do-zari",
       "firstSeen": "2026-12-03T12:50:43.981587+00:00",
       "priceOrig": null
     }
