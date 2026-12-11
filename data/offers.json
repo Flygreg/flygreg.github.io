@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-11T20:00:46.433400+00:00",
+  "updated": "2026-12-11T22:00:46.668022+00:00",
   "offers": [
+    {
+      "title": "✨ 5-star Warsaw stay with indoor pool for €81/double",
+      "summary": "If you want a touch of luxury in Warsaw without paying typical 5-star prices, this is a very attractive option. Expect spacious rooms, elegant interiors, wellness facilities and a peaceful atmosphere, all in a quieter part of the city close",
+      "url": "https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-warsaw-e81/",
+      "source": "Fly4free.com",
+      "date": "2026-12-11T21:00:16+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-warsaw-e81/",
+      "firstSeen": "2026-12-11T22:00:46.668022+00:00",
+      "priceOrig": {
+        "amount": 81,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Z Ostravy na 7 nocí do Egypta za 8 990 Kč. Skvěle hodnocený 4* resort s All Inclusive",
+      "summary": "Láká vás týden u Rudého moře? Z Ostravy můžete odletět do Marsa Alam za 8 990 Kč. Čeká vás skvěle hodnocený 4* resort s All Inclusive. Více v článku.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/z-ostravy-na-7-noci-do-egypta-za-8-990-kc-skvele-hodnoceny-4-resort-s-all-inclusive?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-11T20:37:50+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": 8990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/z-ostravy-na-7-noci-do-egypta-za-8-990-kc-skvele-hodnoceny-4-resort-s-all-inclusive?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-11T22:00:46.668022+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Cheap direct flights from Amsterdam to the Dominican Republic 🌴 🥥 from €475",
       "summary": "Need an easy escape to the Caribbean? TUI is offering discounted direct flights from Amsterdam to Punta Cana from just €475 return — a great last-minute fare for anyone craving warm weather, palm trees and long beach days.",
@@ -3846,35 +3875,6 @@
         "amount": 456,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "HIGH SEASON 🌴 Flights from Paris to the Dominican Republic for €563",
-      "summary": "Swap grey skies for Caribbean sunshine with discounted Air Canada flights to Punta Cana available for €563 return! European winter is a wonderful time to experience this tropical destination, famous for its idyllic beaches, warm weather and",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-the-dominican-republic-e563/",
-      "source": "Fly4free.com",
-      "date": "2026-12-04T21:00:23+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-the-dominican-republic-e563/",
-      "firstSeen": "2026-12-04T22:00:29.111068+00:00",
-      "priceOrig": {
-        "amount": 563,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Zanzibar za 21 990 Kč. Z Prahy do 5* resortu s All Inclusive u bílé pláže",
-      "summary": "Bílý písek, palmy a Indický oceán přímo před hotelem – užijte si Zanzibar v 5* Karafuu Beach Resort & Spa s All Inclusive. Podívejte se na nabídku Čedoku.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/zanzibar-za-21-990-kc-z-prahy-do-5-resortu-s-all-inclusive-u-bile-plaze?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-04T20:22:57+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": 21990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/zanzibar-za-21-990-kc-z-prahy-do-5-resortu-s-all-inclusive-u-bile-plaze?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-04T22:00:29.111068+00:00",
-      "priceOrig": null
     }
   ]
 }
