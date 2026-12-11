@@ -29,20 +29,19 @@
     },
     {
       "name": "Honzovy letenky",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 10,
       "attempts": [
-        "FlightTipsFeedReader: HTTPError: HTTP Error 415: Unsupported Media Type",
-        "browser: HTTPError: HTTP Error 415: Unsupported Media Type"
+        "FlightTipsFeedReader: HTTP 200, 13109 B"
       ],
-      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+      "error": ""
     },
     {
       "name": "CestujLevne.com",
       "ok": true,
       "items": 20,
       "attempts": [
-        "FlightTipsFeedReader: HTTP 200, 46613 B"
+        "FlightTipsFeedReader: HTTP 200, 46382 B"
       ],
       "error": ""
     },
@@ -51,7 +50,7 @@
       "ok": true,
       "items": 50,
       "attempts": [
-        "FlightTipsFeedReader: HTTP 200, 64911 B"
+        "FlightTipsFeedReader: HTTP 200, 65277 B"
       ],
       "error": ""
     },

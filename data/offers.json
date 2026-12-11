@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-11T06:00:26.124623+00:00",
+  "updated": "2026-12-11T08:00:30.027350+00:00",
   "offers": [
+    {
+      "title": "Levně na jih ITÁLIE - 1 271 Kč",
+      "summary": "Za výhodnou cenu pořídíme letenky do Bari. Zpáteční letenky z Prahy do Bari jsou dostupné v nabídce aerolinky Ryanair už za 1 271 Kč. Nejvýhodnější letenky poříídme na zimní termíny a to hlavně na leden a týdenní pobyty. V ceně nejlevnějšíh",
+      "url": "https://honzovyletenky.cz/levne-na-jih-italie-6/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-11T08:02:39+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": 1271,
+      "image": "",
+      "id": "https://honzovyletenky.cz/levne-na-jih-italie-6/",
+      "firstSeen": "2026-12-11T08:00:30.027350+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Káhira z Prahy s TAROM: za pyramidami, do pouště i muzea GEM. Letenky od 4 390 Kč",
+      "summary": "Snad poprvé, co jsem aktivní na Cestujlevne.com, píšu akční letenku s rumunskou národní aerolinkou TAROM.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/kahira-z-prahy-s-tarom-za-pyramidami-do-pouste-i-muzea-gem",
+      "source": "CestujLevne.com",
+      "date": "2026-12-11T07:57:51+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": 4390,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/kahira-z-prahy-s-tarom-za-pyramidami-do-pouste-i-muzea-gem",
+      "firstSeen": "2026-12-11T08:00:30.027350+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Off to the West Coast! 🏄 Flights from many European cities to San Francisco, California from €475",
+      "summary": "Dreaming of California? Now’s your chance to make it happen with this Condor flight deal starting at only €475 return. This limited-time offer opens the door to one of the most iconic destinations in the United States, known for its breatht",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-san-francisco-e475/",
+      "source": "Fly4free.com",
+      "date": "2026-12-11T07:05:10+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-san-francisco-e475/",
+      "firstSeen": "2026-12-11T08:00:30.027350+00:00",
+      "priceOrig": {
+        "amount": 475,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "PEAK SEASON ☀️ 🌊 Direct flights from the UK to Cancun, Mexico 🌮 from £435",
       "summary": "Explore the Yucatan Peninsula with cheap TUI flights for just £435 return! Soak on the white beaches of Cancun, swim in the turquoise waters of the Caribbean sea, and discover the Mayan culture.",
@@ -3866,61 +3908,6 @@
       "firstSeen": "2026-12-04T14:46:09.390676+00:00",
       "priceOrig": {
         "amount": 519,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Víkendovky do LONDÝNA - 1 067 Kč",
-      "summary": "Za výhodnou cenu pořídím letenky do Londýna. Zpáteční letenky z Prahy do Londýna (letiště Gatwick) jsou dostupné už za 1 067 Kč. Nejlevnější letenky jsou dostupné na lednové termíny 2027 a to klidně na prodloužené víkendy. V ceně nejvýhodně",
-      "url": "https://honzovyletenky.cz/vikendovky-do-londyna-3/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-04T07:53:40+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": 1067,
-      "image": "",
-      "id": "https://honzovyletenky.cz/vikendovky-do-londyna-3/",
-      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Nádherné Porto z Norimberku přímým letem od 1 379 Kč",
-      "summary": "Rezervuj: přes náš vyhledávač Zavazadla: příruční zavazadlo 40 × 30 × 20 cm Dostupnost: leden & únor 2027 Termíny od 1 379 Kč: 15. 1. – 17. 1. → Zobrazit let 22. 1. – 24. 1. → Zobrazit let 29. 1. – 31. 1. → Zobrazit let 19. 2. – 21. 2. → Zo",
-      "url": "https://zaletsi.cz/akce/nadherne-porto-z-norimberku-primym-letem/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-04T07:38:23+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": 1379,
-      "image": "",
-      "id": "https://zaletsi.cz/akce/nadherne-porto-z-norimberku-primym-letem/",
-      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Německo: Dusseldorf – letenky za 3265 Kč",
-      "summary": "Düsseldorf má pověst módního města s jednou z nejelegantnějších nákupních tříd v Německu – Königsallee – ale kdo přijede a zůstane jen u výloh, ochudí se. Stará čtvrť Altstadt přímo u Rýna, přezdívaná „nejdelší bar světa\", je večer živá způ",
-      "url": "https://www.levneletenkyzprahy.cz/2778_nemecko:-dusseldorf-–-letenky-za-3265-kc",
-      "source": "Levné letenky z Prahy",
-      "date": "2026-12-04T07:29:12+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": 3265,
-      "image": "",
-      "id": "https://www.levneletenkyzprahy.cz/2778_nemecko:-dusseldorf-–-letenky-za-3265-kc",
-      "firstSeen": "2026-12-04T06:51:04.958198+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Turkish Airlines flights from Prague to South Korea & China 🍜 from €563. Open-jaw from €577",
-      "summary": "Discounted Turkish Airlines flights to Seoul, Beijing, and Shanghai starting at only €563 round-trip! This deal gets you there in comfort-meals, checked baggage, and onboard service included.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-south-korea-china-e563/",
-      "source": "Fly4free.com",
-      "date": "2026-12-04T07:00:04+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-south-korea-china-e563/",
-      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
-      "priceOrig": {
-        "amount": 563,
         "cur": "EUR"
       }
     }
