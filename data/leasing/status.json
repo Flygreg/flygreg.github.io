@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:13:12Z",
+ "updated": "2026-12-11T08:00:30Z",
  "sources": [
   {
    "name": "Cartop",
@@ -13,13 +13,13 @@
    "pageLog": [
     [
      1,
-     840840,
+     840607,
      13,
      13
     ],
     [
      2,
-     810336,
+     808627,
      13,
      10
     ],
@@ -37,13 +37,13 @@
     ],
     [
      5,
-     810888,
+     808946,
      13,
      10
     ],
     [
      6,
-     814158,
+     812449,
      13,
      10
     ]
@@ -55,11 +55,11 @@
    "name": "Carhunt",
    "ok": true,
    "complete": false,
-   "pages": 26,
-   "cards": 228,
+   "pages": 25,
+   "cards": 220,
    "noPrice": 0,
    "requests": 27,
-   "note": "dosažen strop počtu stran",
+   "note": "https://carhunt.cz/nabidka-vozu/page/16/: IncompleteRead dosažen strop počtu stran",
    "pageLog": [
     [
      1,
@@ -111,9 +111,9 @@
     ],
     [
      9,
-     240367,
+     240243,
      9,
-     8
+     9
     ],
     [
      10,
@@ -148,12 +148,6 @@
     [
      15,
      240382,
-     9,
-     9
-    ],
-    [
-     16,
-     240332,
      9,
      9
     ],
@@ -313,7 +307,7 @@
    "pageLog": [
     [
      1,
-     347971,
+     347944,
      12,
      12
     ],
