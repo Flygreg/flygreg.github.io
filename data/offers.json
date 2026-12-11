@@ -1,6 +1,77 @@
 {
-  "updated": "2026-12-11T12:00:49.746314+00:00",
+  "updated": "2026-12-11T14:00:45.453605+00:00",
   "offers": [
+    {
+      "title": "SUMMER 2027🚢 8-night Mediterranean cruise from Barcelona with stops in Portugal and Gibraltar from €331 p.p.",
+      "summary": "This is a fantastic itinerary if you want to combine Mediterranean summer, historic cities and plenty of time actually enjoying the ship.",
+      "url": "https://www.fly4free.com/flight-deals/europe/cheap-carnival-cruise-from-barcelona/",
+      "source": "Fly4free.com",
+      "date": "2026-12-11T14:00:30+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/cheap-carnival-cruise-from-barcelona/",
+      "firstSeen": "2026-12-11T14:00:45.453605+00:00",
+      "priceOrig": {
+        "amount": 331,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Egypt: z Prahy do Káhiry na jaře i na podzim s TAROM za 4 510 Kč",
+      "summary": "Rezervuj: přes náš vyhledávač Aerolinka: TAROM Zavazadla: klasické příruční (max. 55 × 40 × 20 cm / 8 kg) a osobní věc Dostupnost: duben – listopad 2027 Termíny od 4 510 Kč → Zobrazit kalendář Uvedená cena platí při použití kódu „ZALETSI“ v",
+      "url": "https://zaletsi.cz/akce/egypt-z-prahy-do-kahiry-na-jare-i-na-podzim-s-tarom/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-11T13:46:02+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": 4510,
+      "image": "",
+      "id": "https://zaletsi.cz/akce/egypt-z-prahy-do-kahiry-na-jare-i-na-podzim-s-tarom/",
+      "firstSeen": "2026-12-11T14:00:45.453605+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "LAMEZIE na prodloužený víkend za skvělou cenu - 750 Kč",
+      "summary": "Za výhodnou cenu jsou dostupné víkendové letenky na jih Itálie. Zpáteční letenky z Bratislavy do Lamezie pořídíme už za 30 €, tedy asi 750 Kč. Nejlevnější letenky jsou dostupné na různě dlouhé lednové termíny a to jak na víkend (v pátek odp",
+      "url": "https://honzovyletenky.cz/lamezie-na-prodlouzeny-vikend-za-skvelou-cenu/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-11T13:37:11+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": 750,
+      "image": "",
+      "id": "https://honzovyletenky.cz/lamezie-na-prodlouzeny-vikend-za-skvelou-cenu/",
+      "firstSeen": "2026-12-11T14:00:45.453605+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Týdenní dovolená na Madeiře z Prahy v 5* hotelu Pestana Casino Park s polopenzí za 13 990 Kč",
+      "summary": "Dopřejte si týdenní zájezd na Madeiru z Prahy za 13 990 Kč! Ubytování ve skvěle hodnoceném 5* resortu Pestana Casino Park ve Funchalu s polopenzí v ceně.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/tydenni-dovolena-na-madeire-z-prahy-v-5-hotelu-pestana-casino-park-s-polopenzi-za-13-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-11T12:53:14+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": 13990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/tydenni-dovolena-na-madeire-z-prahy-v-5-hotelu-pestana-casino-park-s-polopenzi-za-13-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-11T14:00:45.453605+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "🇷🇪 Réunion from €493 return! Direct flights from Paris to the Indian Ocean",
+      "summary": "Looking for an island trip that’s about much more than beaches? French Bee is offering non-stop return flights from Paris to Saint-Denis from just €493, making Réunion a very tempting option for an active Indian Ocean escape.",
+      "url": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-paris-to-reunion-e493/",
+      "source": "Fly4free.com",
+      "date": "2026-12-11T12:30:51+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-paris-to-reunion-e493/",
+      "firstSeen": "2026-12-11T14:00:45.453605+00:00",
+      "priceOrig": {
+        "amount": 493,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "SRÍ LANKA přes Vánoce s kufrem - 10 670 Kč",
       "summary": "Ve výprodeji od CK Rainbow koupíme levné letenky na Srí Lanku. CK Rainbow nabízí levné last minute letenky z Katowic do Colomba na Srí Lance. Za zpáteční letenky s odletem ve čtvrtek 17.12. a návratem 28.12. zaplatíme 1 899 PLN, což je v př",
@@ -3823,116 +3894,6 @@
         "amount": 47,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Prices down! 💥 High-season full-service flights from many European cities to Malaysia from €459",
-      "summary": "Whether you crave the bustling streets of Kuala Lumpur, the beaches of Langkawi, or the rainforests of Borneo – your Southeast Asian adventure begins now. Oman Air is offering discounted flights to Kuala Lumpur starting at €459 for a round",
-      "url": "https://www.fly4free.com/flight-deals/europe/oman-air-flights-from-europe-to-malaysia-e459/",
-      "source": "Fly4free.com",
-      "date": "2026-12-04T14:00:44+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/oman-air-flights-from-europe-to-malaysia-e459/",
-      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
-      "priceOrig": {
-        "amount": 459,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Nová várka akčních letenek z Prahy do mexického San José del Cabo od 11 249 Kč",
-      "summary": "Rezervuj: přes náš vyhledávač Zavazadla: příruční zavazadlo do 40 × 30 × 15 cm Dostupnost: leden – březen 2027 Termíny od 11 249 Kč: 15. 1. – 25. 1. → Zobrazit let 18. 1. – 25. 1. → Zobrazit let 18. 1. – 1. 2. → Zobrazit let 22. 1. – 1. 2.",
-      "url": "https://zaletsi.cz/akce/nova-varka-akcnich-letenek-z-prahy-do-mexickeho-san-jose-del-cabo/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-04T13:44:37+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": 11249,
-      "image": "",
-      "id": "https://zaletsi.cz/akce/nova-varka-akcnich-letenek-z-prahy-do-mexickeho-san-jose-del-cabo/",
-      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Egypt pod 10 tisíc: Týden v 5* resortu u Rudého moře s All Inclusive z Prahy za 9 690 Kč",
-      "summary": "Zaleťte si na týden do slunné Hurghady jen za 9 690 Kč! Čeká vás 5* resort přímo u písečné pláže s all inclusive, bazény a přímým letem z Prahy.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/egypt-pod-10-tisic-tyden-v-5-resortu-u-rudeho-more-s-all-inclusive-z-prahy-za-9-690-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-04T13:37:26+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": 9690,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/egypt-pod-10-tisic-tyden-v-5-resortu-u-rudeho-more-s-all-inclusive-z-prahy-za-9-690-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "ZANZIBAR s Etihad - 13 393 Kč",
-      "summary": "Letenky na Zanzibar v sezóně koupíme levně u Etihad. U aerolinky Etihad najdeme levné letenky z Prahy na Zanzibar. Za nejlevnější letenky zaplatíme 13 393 Kč. Po cestě máme jeden přestup v Abú Dhabí. Letenky za tuto nebo podobnou cenu najde",
-      "url": "https://honzovyletenky.cz/zanzibar-s-etihad/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-04T13:31:05+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": 13393,
-      "image": "",
-      "id": "https://honzovyletenky.cz/zanzibar-s-etihad/",
-      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Týdenní zájezdy na Zanzibar z Prahy: 4* a 5* resorty s all inclusive od 20 990 Kč",
-      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 6. – 14. prosinec 2026 Hotely: 4* Hotel Nest Style Beach Hotel Zanzibar – all inclusive | 21 990 Kč 22 990 Kč 4* Jaz Adonia Beach Resort – all inclusiv",
-      "url": "https://zaletsi.cz/zajezdy/tydenni-zajezdy-na-zanzibar-z-prahy-4-a-5-resorty-s-all-inclusive/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-04T13:15:12+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": 20990,
-      "image": "",
-      "id": "https://zaletsi.cz/zajezdy/tydenni-zajezdy-na-zanzibar-z-prahy-4-a-5-resorty-s-all-inclusive/",
-      "firstSeen": "2026-12-02T05:50:37.161008+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Týden pod palmami na Kapverdách ve čtyřhvězdičkovém resortu s all-inclusive. Zájezd od 18 990 Kč",
-      "summary": "Zájezdy na Kapverdy jsou teď ještě o něco levnější. U CK Blue Style pořídíte týdenní dovolenou v hotelu Halos Casa Resort **** s all-inclusive v termínu 10.–17.12. za 18 990 Kč na osobu.",
-      "url": "https://www.cestujlevne.com/akcni-letenky/tyden-pod-palmami-na-kapverdach-v-plazovych-bungalovech-s-all-inclusive",
-      "source": "CestujLevne.com",
-      "date": "2026-12-04T13:01:42+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": 18990,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/tyden-pod-palmami-na-kapverdach-v-plazovych-bungalovech-s-all-inclusive",
-      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Full-service flights from London to Perth, Australia 🐨 for £577",
-      "summary": "Adventure Awaits Down Under! Snag this excellent China Southern Airlines deal and fly to Perth starting at only £577 for a round trip. Unbeatable price, unforgettable journey - don't miss out!",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-perth-p577/",
-      "source": "Fly4free.com",
-      "date": "2026-12-04T13:00:07+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-perth-p577/",
-      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
-      "priceOrig": {
-        "amount": 577,
-        "cur": "GBP"
-      }
-    },
-    {
-      "title": "Týdenní zájezdy do Thajska z Prahy: 4* hotely se snídaní od 22 990 Kč",
-      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 7. – 15. prosinec 2026 Hotely: 4* Hotel Maikhao Palm Beach Resort – snídaně | 22 990 Kč (rezervace pouze e-mailem nebo telefonicky či přes WhatsApp) 4*",
-      "url": "https://zaletsi.cz/zajezdy/tydenni-zajezdy-do-thajska-z-prahy-4-hotely-se-snidani/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-04T12:22:25+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": 22990,
-      "image": "",
-      "id": "https://zaletsi.cz/zajezdy/tydenni-zajezdy-do-thajska-z-prahy-4-hotely-se-snidani/",
-      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
-      "priceOrig": null
     }
   ]
 }
