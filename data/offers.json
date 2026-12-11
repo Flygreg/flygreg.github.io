@@ -1,6 +1,74 @@
 {
-  "updated": "2026-12-11T14:00:45.453605+00:00",
+  "updated": "2026-12-11T16:00:46.845401+00:00",
   "offers": [
+    {
+      "title": "Airfares set to rise by more than 7% in 2027, IATA forecasts",
+      "summary": "Air travel is likely to become more expensive in 2027. According to forecasts from the International Air Transport Association (IATA), a return flight, including additional services, will cost an average of 7.5% more than in 2026. However,",
+      "url": "https://www.fly4free.com/news/airfares-set-to-rise-by-more-than-7-in-2027-iata-forecasts/",
+      "source": "Fly4free.com",
+      "date": "2026-12-11T15:47:24+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/news/airfares-set-to-rise-by-more-than-7-in-2027-iata-forecasts/",
+      "firstSeen": "2026-12-11T16:00:46.845401+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Vánoce v thajském Krabi přímým letem z Prahy ve 4* resortu za 31 990 Kč",
+      "summary": "Prožijte letošní Vánoce u teplého Andamanského moře. Čeká vás týden v thajském Krabi přímým letem z Prahy, ubytování ve 4* resortu a polopenze za 31 990 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/vanoce-v-thajskem-krabi-primym-letem-z-prahy-ve-4-resortu-za-31-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-11T15:46:32+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": 31990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/vanoce-v-thajskem-krabi-primym-letem-z-prahy-ve-4-resortu-za-31-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-11T16:00:46.845401+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "💺🇯🇵 Business Class to Tokyo for €1,690 return with fully-flat seats",
+      "summary": "This is one of those fares that makes Business Class suddenly look much more attainable. Air China is offering return Business Class flights from Warsaw to Tokyo from around €1,690, with just one short connection in Beijing.",
+      "url": "https://www.fly4free.com/flight-deals/europe/business-class-flights-from-warsaw-poland-to-tokyo-japan/",
+      "source": "Fly4free.com",
+      "date": "2026-12-11T15:30:11+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/business-class-flights-from-warsaw-poland-to-tokyo-japan/",
+      "firstSeen": "2026-12-11T16:00:46.845401+00:00",
+      "priceOrig": {
+        "amount": 1690,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "10 dárků pro lidi, kteří radši balí kufry než rozbalují dárky",
+      "summary": "Vánoce se nezadržitelně blíží a my pro tebe máme pár tipů, co nadělit pod stromeček svým blízkým cestovatelům. Takže pokud máš někoho, kdo neustále vyhlíží akční letenky, zná letiště lépe než svoje město a nejradši by pořád byl za hranicemi",
+      "url": "https://zaletsi.cz/magazin/10-darku-pro-lidi-kteri-radsi-bali-kufry-nez-rozbaluji-darky/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-11T15:13:33+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://zaletsi.cz/magazin/10-darku-pro-lidi-kteri-radsi-bali-kufry-nez-rozbaluji-darky/",
+      "firstSeen": "2026-12-11T16:00:46.845401+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Vánoční dovolená v Karibiku: Týden v Dominikáně přímým letem z Prahy s All Inclusive za 30 990 Kč",
+      "summary": "Prožijte letošní Vánoce pod palmami! Týdenní zájezd do Dominikánské republiky přímým letem z Prahy do skvěle hodnoceného 5* resortu s All Inclusive za 30 990 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/vanocni-dovolena-v-karibiku-tyden-v-dominikane-primym-letem-z-prahy-s-all-inclusive-za-30-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-11T14:29:38+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": 30990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/vanocni-dovolena-v-karibiku-tyden-v-dominikane-primym-letem-z-prahy-s-all-inclusive-za-30-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-11T16:00:46.845401+00:00",
+      "priceOrig": null
+    },
     {
       "title": "SUMMER 2027🚢 8-night Mediterranean cruise from Barcelona with stops in Portugal and Gibraltar from €331 p.p.",
       "summary": "This is a fantastic itinerary if you want to combine Mediterranean summer, historic cities and plenty of time actually enjoying the ship.",
@@ -16,6 +84,19 @@
         "amount": 331,
         "cur": "EUR"
       }
+    },
+    {
+      "title": "TAROM: Praha - Káhira - 4 590 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-11T14:00:00+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": 4590,
+      "image": "",
+      "id": "807",
+      "firstSeen": "2026-12-11T16:00:46.845401+00:00",
+      "priceOrig": null
     },
     {
       "title": "Egypt: z Prahy do Káhiry na jaře i na podzim s TAROM za 4 510 Kč",
@@ -41,6 +122,19 @@
       "image": "",
       "id": "https://honzovyletenky.cz/lamezie-na-prodlouzeny-vikend-za-skvelou-cenu/",
       "firstSeen": "2026-12-11T14:00:45.453605+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Irsko z Prahy během jara. Od 1 593 Kč.",
+      "summary": "Irsko z Prahy během jara od 1 593 Kč.",
+      "url": "https://www.obletsvet.cz/akcni-letenka/irsko-z-prahy-jarni-terminy",
+      "source": "Obletsvet.cz",
+      "date": "2026-12-11T13:24:04+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": 1593,
+      "image": "",
+      "id": "https://www.obletsvet.cz/akcni-letenka/irsko-z-prahy-jarni-terminy",
+      "firstSeen": "2026-12-11T16:00:46.845401+00:00",
       "priceOrig": null
     },
     {
@@ -3837,61 +3931,6 @@
       "firstSeen": "2026-12-04T17:03:08.575067+00:00",
       "priceOrig": {
         "amount": 361,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Prosincová Keňa z Prahy: zájezdy do 4* hotelů s all inclusive od 16 990 Kč",
-      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 8. – 15. prosinec 2026 Hotely: 4* Hotel AHG Lion Beach Resort – all inclusive | 18 490 Kč 16 990 Kč 3* Papillon Lagoon Reef – all inclusive | 20 990 Kč",
-      "url": "https://zaletsi.cz/zajezdy/prosincova-kena-z-prahy-zajezdy-do-4-hotelu-s-all-inclusive/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-04T15:35:06+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": 16990,
-      "image": "",
-      "id": "https://zaletsi.cz/zajezdy/prosincova-kena-z-prahy-zajezdy-do-4-hotelu-s-all-inclusive/",
-      "firstSeen": "2026-12-04T14:46:09.390676+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Prodloužené víkendy v Basileji a pohádkovém Alsasku s odletem z Bratislavy. Letenky od 928 Kč",
-      "summary": "V rámci aktuální promo akce Wizz Air najdete také několik zajímavých termínů na prodloužený víkend ve Švýcarsku. Zpáteční letenky z Bratislavy do Basileje pořídíte od 38 EUR.",
-      "url": "https://www.cestujlevne.com/akcni-letenky/prodlouzene-vikendy-z-bratislavy-do-basileje-treba-i-s-vyletem-do-pohadkoveho-alsaska",
-      "source": "CestujLevne.com",
-      "date": "2026-12-04T15:19:36+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": 928,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/prodlouzene-vikendy-z-bratislavy-do-basileje-treba-i-s-vyletem-do-pohadkoveho-alsaska",
-      "firstSeen": "2026-12-04T16:00:29.793932+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Předvánoční Kapverdy s All Inclusive: Týden na nekonečných plážích ostrova Sal v 5* hotelu za 22 990 Kč",
-      "summary": "Zajistěte si zimní únik za sluncem! Týdenní dovolená na Kapverdách na ostrově Sal s all inclusive, 5* hotelem u pláže a přímým letem z Prahy za 22 990 Kč.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/predvanocni-kapverdy-s-all-inclusive-tyden-na-nekonecnych-plazich-ostrova-sal-v-5-hotelu-za-22-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-04T15:03:40+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": 22990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/predvanocni-kapverdy-s-all-inclusive-tyden-na-nekonecnych-plazich-ostrova-sal-v-5-hotelu-za-22-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-04T16:00:29.793932+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Well-rated 4🌟 hotel in lovely Krakow for €47/double",
-      "summary": "Visit the beautiful city of Krakow! Book a double room at the highly rated 4* hotel for only €56/night.",
-      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krakow-e56-5/",
-      "source": "Fly4free.com",
-      "date": "2026-12-04T15:00:41+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krakow-e56-5/",
-      "firstSeen": "2026-12-04T15:00:43.048189+00:00",
-      "priceOrig": {
-        "amount": 47,
         "cur": "EUR"
       }
     }
