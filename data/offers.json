@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-11T18:00:47.828959+00:00",
+  "updated": "2026-12-11T20:00:46.433400+00:00",
   "offers": [
+    {
+      "title": "Cheap direct flights from Amsterdam to the Dominican Republic 🌴 🥥 from €475",
+      "summary": "Need an easy escape to the Caribbean? TUI is offering discounted direct flights from Amsterdam to Punta Cana from just €475 return — a great last-minute fare for anyone craving warm weather, palm trees and long beach days.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-punta-cana-e475/",
+      "source": "Fly4free.com",
+      "date": "2026-12-11T20:00:15+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-punta-cana-e475/",
+      "firstSeen": "2026-12-11T20:00:46.433400+00:00",
+      "priceOrig": {
+        "amount": 475,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "🌏✈️ 3 continents, 3 incredible cities for €811: Istanbul + Seoul + Sydney from Frankfurt",
+      "summary": "For just €811 in total for all flights, this itinerary takes you across Europe, Asia and Australia in one trip: start with the history, food and Bosphorus views of Istanbul, continue to the palaces, shopping and nightlife of Seoul, then fin",
+      "url": "https://www.fly4free.com/flight-deals/europe/3-in-1-trip-korea-turkey-australia/",
+      "source": "Fly4free.com",
+      "date": "2026-12-11T18:30:23+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/3-in-1-trip-korea-turkey-australia/",
+      "firstSeen": "2026-12-11T20:00:46.433400+00:00",
+      "priceOrig": {
+        "amount": 811,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Štědrý den na Zanzibaru s All Inclusive a odletem z Prahy za 26 990 Kč",
+      "summary": "Oslavte letošní Štědrý den na bělostné pláži Zanzibaru! Týdenní zájezd s odletem z Prahy ve skvěle hodnoceném 4* resortu s All Inclusive za 26 990 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/stedry-den-na-zanzibaru-s-all-inclusive-a-odletem-z-prahy-za-26-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-11T18:00:57+00:00",
+      "dateLabel": "11. 12. 2026",
+      "price": 26990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/stedry-den-na-zanzibaru-s-all-inclusive-a-odletem-z-prahy-za-26-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-11T20:00:46.433400+00:00",
+      "priceOrig": null
+    },
     {
       "title": "🌞🇿🇦 High season in South Africa! Flights from Oslo to Cape Town from €524 return",
       "summary": "If South Africa has been on your list, this is a great chance to plan a trip during one of the most popular times of year. Ethiopian Airlines is offering return flights from Oslo to Cape Town from €524, opening the door to a journey packed",
@@ -57,7 +102,7 @@
       "priceOrig": null
     },
     {
-      "title": "💺🇯🇵 Business Class to Tokyo for €1,690 return with fully-flat seats",
+      "title": "💺🇯🇵 Business Class from Warsaw to Tokyo for €1,690 return with fully-flat seats",
       "summary": "This is one of those fares that makes Business Class suddenly look much more attainable. Air China is offering return Business Class flights from Warsaw to Tokyo from around €1,690, with just one short connection in Beijing.",
       "url": "https://www.fly4free.com/flight-deals/europe/business-class-flights-from-warsaw-poland-to-tokyo-japan/",
       "source": "Fly4free.com",
@@ -3830,51 +3875,6 @@
       "id": "https://levnocestovani.cz/akcni-zajezdy/zanzibar-za-21-990-kc-z-prahy-do-5-resortu-s-all-inclusive-u-bile-plaze?utm_source=rss&utm_medium=feed",
       "firstSeen": "2026-12-04T22:00:29.111068+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "PEAK SEASON ☀️ Cheap full-service flights from London to Cambodia & Laos from £399",
-      "summary": "China Southern Airlines are offering excellent fares to Phnom Penh and Vientiane starting at just £399 return — an especially attractive price!",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-cambodia-laos-p399/",
-      "source": "Fly4free.com",
-      "date": "2026-12-04T20:00:40+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-cambodia-laos-p399/",
-      "firstSeen": "2026-12-04T22:00:29.111068+00:00",
-      "priceOrig": {
-        "amount": 399,
-        "cur": "GBP"
-      }
-    },
-    {
-      "title": "Last minute letenky na Srí Lanku z Katovic s odbaveným zavazadlem v ceně. Letenky od 7 396 Kč",
-      "summary": "Charterové letenky na Srí Lanku u polské cestovní kanceláře Rainbow jsou teď ještě levnější. Zpáteční letenky z Katovic do Kolomba pořídíte v termínu 6.–18.12. za parádních 1 349 PLN. V ceně máte navíc odbavené zavazadlo do 16 kg i příruční",
-      "url": "https://www.cestujlevne.com/akcni-letenky/last-minute-letenky-na-sri-lanku-z-katovic-s-odbavenym-zavazadlem-v-cene",
-      "source": "CestujLevne.com",
-      "date": "2026-12-04T19:13:15+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": 7396,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/last-minute-letenky-na-sri-lanku-z-katovic-s-odbavenym-zavazadlem-v-cene",
-      "firstSeen": "2026-12-04T20:00:30.172832+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Cheap last-minute charter flights from Warsaw to Cape Verde 🏝️ for €272",
-      "summary": "Discover a tropical paradise in the Atlantic Ocean, where golden beaches, turquoise waters and spectacular volcanic landscapes await! Enter Air is offering discounted direct flights from Warsaw or Katowice to the sun-soaked island of Sal st",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-cape-verde-e272/",
-      "source": "Fly4free.com",
-      "date": "2026-12-04T19:00:34+00:00",
-      "dateLabel": "4. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-cape-verde-e272/",
-      "firstSeen": "2026-12-04T20:00:30.172832+00:00",
-      "priceOrig": {
-        "amount": 272,
-        "cur": "EUR"
-      }
     }
   ]
 }
