@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-12T10:00:44.579762+00:00",
+  "updated": "2026-12-12T12:00:45.336478+00:00",
   "offers": [
+    {
+      "title": "Vánoce v Keni přímým letem z Ostravy: zájezdy s all inclusive od 21 990 Kč",
+      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 18. – 25. prosinec 2026 Hotely: 4* Hotel Travellers Beach Hotel & Club – all inclusive | 24 990 Kč 21 990 Kč 5* Diamonds Malindi – all inclusive | 29 9",
+      "url": "https://zaletsi.cz/zajezdy/vanoce-v-keni-primym-letem-z-ostravy-zajezdy-s-all-inclusive/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-12T11:16:58+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": 21990,
+      "image": "",
+      "id": "https://zaletsi.cz/zajezdy/vanoce-v-keni-primym-letem-z-ostravy-zajezdy-s-all-inclusive/",
+      "firstSeen": "2026-12-08T18:37:23.020596+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Kodaň z Prahy během jara. Od 1 770 Kč.",
+      "summary": "Kodaň z Prahy během jara od 1 770 Kč.",
+      "url": "https://www.obletsvet.cz/akcni-letenka/praha-kodan-behem-jara",
+      "source": "Obletsvet.cz",
+      "date": "2026-12-12T11:11:36+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": 1770,
+      "image": "",
+      "id": "https://www.obletsvet.cz/akcni-letenka/praha-kodan-behem-jara",
+      "firstSeen": "2026-12-12T12:00:45.336478+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Off to Mexico’s Pacific Coast 🌊 🌵 Cheap flights from many European cities to Baja California from €451",
+      "summary": "If you want Mexico without the classic Caribbean-resort feel, Baja California is a very different kind of trip. Condor is offering return flights from several European cities to Baja California from just €451, opening the door to a road tri",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e451-2/",
+      "source": "Fly4free.com",
+      "date": "2026-12-12T11:00:34+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e451-2/",
+      "firstSeen": "2026-12-12T12:00:45.336478+00:00",
+      "priceOrig": {
+        "amount": 451,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Malaga, Španělsko – letenky z Prahy za 2495 Kč, z Ostravy za 1278 Kč",
       "summary": "Malaga má v sobě něco, co vás přiměje chodit a chodit – a ani si nevšimnete, jak ubývají hodiny. Staré město se dá číst jako architektonická kniha: maurská Alcazaba tyčící se nad střechami, katedrála La Manquita s jednou věží čekající na do",
@@ -15,6 +57,19 @@
       "priceOrig": null
     },
     {
+      "title": "Týdenní vánoční dovolená v 5* resortu v Dominikánské republice s All Inclusive a přímým letem z Prahy za 28 990 Kč",
+      "summary": "Prožijte Vánoce v Karibiku! Týdenní dovolená v 5* resortu Bakour Punta Cana Suites s all inclusive a přímým letem z Prahy nyní zlevnila na 28 990 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/tydenni-vanocni-dovolena-v-5-resortu-v-dominikanske-republice-s-all-inclusive-a-primym-letem-z-prahy-za-28-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-12T10:50:09+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": 28990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/tydenni-vanocni-dovolena-v-5-resortu-v-dominikanske-republice-s-all-inclusive-a-primym-letem-z-prahy-za-28-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-12T12:00:45.336478+00:00",
+      "priceOrig": null
+    },
+    {
       "title": "Levně z Prahy do SKOTSKA - 1 580 Kč",
       "summary": "Z Prahy do Skotska pořídíme levné letenky u Edinburghu. Zpáteční letenky z Prahy do Edinburghu pořídíme už za 1 580 Kč. Nejlevnější letenky jsou dostupné na únorové termíny a to hlavně na delší týdenní termíny. V ceně základního tarifu od a",
       "url": "https://honzovyletenky.cz/levne-z-prahy-do-skotska-2/",
@@ -25,6 +80,35 @@
       "image": "",
       "id": "https://honzovyletenky.cz/levne-z-prahy-do-skotska-2/",
       "firstSeen": "2026-12-12T10:00:44.579762+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Holiday in Fuerteventura from €311 p.p. 🏖️ Cheap flights from Germany & Austria + 7-night stay at well-rated aparthotel",
+      "summary": "Great price for a sunny escape to the Canary Islands! Book cheap non-stop flights from Vienna and secure your stay at the highly rated aparthotel for only €311 per person (based on 2 people sharing).",
+      "url": "https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-vienna-e311/",
+      "source": "Fly4free.com",
+      "date": "2026-12-12T10:00:16+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-vienna-e311/",
+      "firstSeen": "2026-12-12T12:00:45.336478+00:00",
+      "priceOrig": {
+        "amount": 311,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Ryanair: Praha - Turín - 734 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-12T10:00:00+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": 734,
+      "image": "",
+      "id": "810",
+      "firstSeen": "2026-12-12T12:00:45.336478+00:00",
       "priceOrig": null
     },
     {
@@ -2060,19 +2144,6 @@
       }
     },
     {
-      "title": "Vánoce v Keni přímým letem z Ostravy: zájezdy s all inclusive od 24 990 Kč",
-      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 18. – 25. prosinec 2026 Hotely: 4* Hotel Travellers Beach Hotel & Club – all inclusive | 24 990 Kč 5* Diamonds Malindi – all inclusive | 29 990 Kč O ak",
-      "url": "https://zaletsi.cz/zajezdy/vanoce-v-keni-primym-letem-z-ostravy-zajezdy-s-all-inclusive/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-08T18:16:58+00:00",
-      "dateLabel": "8. 12. 2026",
-      "price": 24990,
-      "image": "",
-      "id": "https://zaletsi.cz/zajezdy/vanoce-v-keni-primym-letem-z-ostravy-zajezdy-s-all-inclusive/",
-      "firstSeen": "2026-12-08T18:37:23.020596+00:00",
-      "priceOrig": null
-    },
-    {
       "title": "Egypt přes Vánoce za 16 390 Kč – 15denní dovolená ve 4* resortu s All Inclusive",
       "summary": "Vánoce u Rudého moře? Blue Style nabízí 15denní zájezd do Marsa Alam za 16 390 Kč včetně letenek z Prahy a All Inclusive. Zjistěte více a rezervujte si pobyt!",
       "url": "https://levnocestovani.cz/akcni-zajezdy/egypt-pres-vanoce-za-16-390-kc-15denni-dovolena-ve-4-resortu-s-all-inclusive?utm_source=rss&utm_medium=feed",
@@ -3840,51 +3911,6 @@
       "id": "https://levnocestovani.cz/akcni-zajezdy/predvanocni-tyden-na-madeire-za-10-390-kc-hotel-s-polopenzi-a-letenky-z-prahy?utm_source=rss&utm_medium=feed",
       "firstSeen": "2026-12-05T14:00:24.447753+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "Unbeatable last-second fares! 🤩 Full-service direct charter flights from Poland to Sri Lanka🌴 from €382",
-      "summary": "Enter Air is offering discounted flights to Colombo from just €382 return, making Sri Lanka an easy last-minute option for anyone craving beaches, jungle, tea country and a completely different climate.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e382/",
-      "source": "Fly4free.com",
-      "date": "2026-12-05T11:40:22+00:00",
-      "dateLabel": "5. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e382/",
-      "firstSeen": "2026-12-05T14:00:24.447753+00:00",
-      "priceOrig": {
-        "amount": 382,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "ALICANTE z Pardubic - 1 313 Kč",
-      "summary": "Za výhodnou cenu jsou dostupné letenky do Španělska i z Pardubic. Zpáteční letenky z Pardubic do Alicante pořídíme už za 1 313 Kč. Nejvýhodnější letenky jsou dostupné na leden 2027 a to hlavně na delší termíny. V ceně základního tarifu od R",
-      "url": "https://honzovyletenky.cz/alicante-z-pardubic-6/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-05T11:12:26+00:00",
-      "dateLabel": "5. 12. 2026",
-      "price": 1313,
-      "image": "",
-      "id": "https://honzovyletenky.cz/alicante-z-pardubic-6/",
-      "firstSeen": "2026-12-05T10:48:56.909654+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "BEST SEASON 😎 🏝️ Qatar Airways flights from Manchester & London to exotic Maldives and Seychelles from £557",
-      "summary": "The Seychelles and the Maldives are the kind of place that rarely disappoints expectations! Think powder-white beaches framed by giant granite boulders, crystal-clear turquoise water, lush tropical hills, and an atmosphere that feels wonder",
-      "url": "https://www.fly4free.com/flight-deals/europe/qatar-airways-flights-from-the-uk-to-maldives-seychelles-p557/",
-      "source": "Fly4free.com",
-      "date": "2026-12-05T11:00:34+00:00",
-      "dateLabel": "5. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/qatar-airways-flights-from-the-uk-to-maldives-seychelles-p557/",
-      "firstSeen": "2026-12-05T12:00:26.239750+00:00",
-      "priceOrig": {
-        "amount": 557,
-        "cur": "GBP"
-      }
     }
   ]
 }
