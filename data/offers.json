@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-12T14:52:51.404985+00:00",
+  "updated": "2026-12-12T16:00:46.243626+00:00",
   "offers": [
+    {
+      "title": "LITVA z Prahy na prodloužený víkend - 849 Kč",
+      "summary": "Díky aerolince Wizz Air se můžeme vydat za pár stovek do Litvy. Zpáteční letenky z Prahy do Vilniusu pořídíme už za 849 Kč. Na nejnižší cenu dosáhnou členové klubu WDC, ostatní si připlatí 230 Kč pro oba směry. Nejvýhodnější letenky jsou do",
+      "url": "https://honzovyletenky.cz/litva-z-prahy-na-prodlouzeny-vikend/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-12T16:10:47+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": 849,
+      "image": "",
+      "id": "https://honzovyletenky.cz/litva-z-prahy-na-prodlouzeny-vikend/",
+      "firstSeen": "2026-12-12T16:00:46.243626+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Last minute na východní pobřeží Zanzibaru: Týden s All Inclusive v 5* resortu z Bratislavy za 21 990 Kč",
+      "summary": "Týdenní last minute zájezd na Zanzibar z Bratislavy nově jen za 21 990 Kč na osobu. Ubytování v 5* resortu Matemwe Sands s all inclusive. Odlet zítra!",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/last-minute-na-vychodni-pobrezi-zanzibaru-tyden-s-all-inclusive-v-5-resortu-z-bratislavy-za-21-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-12T15:20:13+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": 21990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/last-minute-na-vychodni-pobrezi-zanzibaru-tyden-s-all-inclusive-v-5-resortu-z-bratislavy-za-21-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-12T16:00:46.243626+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "London hotel deal 🇬🇧 Cheap stay at the well-rated Four Points Flex by Sheraton for €63/double",
+      "summary": "A tempting deal for your next UK escape! Stay at the well-rated Four Points Flex by Sheraton Hotel for only €63 per night for a double room! A great-value option for exploring the British capital, the hotel offers comfortable accommodation",
+      "url": "https://www.fly4free.com/flight-deals/europe/cheap-sheraton-hotel-in-london-e63/",
+      "source": "Fly4free.com",
+      "date": "2026-12-12T15:00:08+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/cheap-sheraton-hotel-in-london-e63/",
+      "firstSeen": "2026-12-12T16:00:46.243626+00:00",
+      "priceOrig": {
+        "amount": 63,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Full-service flights from Vienna to South Korea for €566",
       "summary": "Immerse yourself in a blend of ancient traditions and modern wonders with these Air China flights to Seoul from €566 for a round trip.",
@@ -3880,51 +3922,6 @@
       "firstSeen": "2026-12-05T18:00:26.568521+00:00",
       "priceOrig": {
         "amount": 56,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "PEAK SEASON 🌴 Cheap full-service flights from London to many destinations in South East Asia from £383",
-      "summary": "Explore the wonders of South East Asia these discounted Air China flights starting at just £383 return! Whether you're planning to discover Thailand's tropical beaches, explore Vietnam's vibrant cities, experience Malaysia's diverse culture",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-south-east-asia-p383/",
-      "source": "Fly4free.com",
-      "date": "2026-12-05T16:00:23+00:00",
-      "dateLabel": "5. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-south-east-asia-p383/",
-      "firstSeen": "2026-12-05T16:00:32.170816+00:00",
-      "priceOrig": {
-        "amount": 383,
-        "cur": "GBP"
-      }
-    },
-    {
-      "title": "Za sluncem a safari do Keni: Týden ve 4* resortu s All Inclusive z Prahy za 16 990 Kč",
-      "summary": "Objevte exotickou Keňu za 16 990 Kč. Čeká vás týden v oblíbeném letovisku Watamu ve 4* resortu u Indického oceánu s all inclusive a odletem z Prahy.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/za-sluncem-a-safari-do-keni-tyden-ve-4-resortu-s-all-inclusive-z-prahy-za-16-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-05T15:30:46+00:00",
-      "dateLabel": "5. 12. 2026",
-      "price": 16990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/za-sluncem-a-safari-do-keni-tyden-ve-4-resortu-s-all-inclusive-z-prahy-za-16-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-05T16:00:32.170816+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "B&B stay at highly rated 5* Sheraton Senggigi Beach Resort on the island Lombok, Indonesia 🌴 🌊 for €65/double",
-      "summary": "Set along the island's beautiful coastline, this beachfront resort offers the perfect setting for a relaxing getaway, complete with stunning sea views, inviting pools and excellent hospitality. Enjoy a comfortable double room with breakfast",
-      "url": "https://www.fly4free.com/flight-deals/europe/5-star-resort-in-lombok-e65-2/",
-      "source": "Fly4free.com",
-      "date": "2026-12-05T14:55:00+00:00",
-      "dateLabel": "5. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/5-star-resort-in-lombok-e65-2/",
-      "firstSeen": "2026-12-05T16:00:32.170816+00:00",
-      "priceOrig": {
-        "amount": 65,
         "cur": "EUR"
       }
     }
