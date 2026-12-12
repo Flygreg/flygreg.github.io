@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-12T16:00:46.243626+00:00",
+  "updated": "2026-12-12T18:00:45.145724+00:00",
   "offers": [
+    {
+      "title": "Předvánoční Kapverdy (Sal) z Prahy na týden do 4* hotelu s All Inclusive za 21 990 Kč",
+      "summary": "Předvánoční útěk na ostrov Sal z Prahy za 21 990 Kč. Návrat domů 24. 12., 4* resort s all inclusive, pohoda u bazénů a výlety po okolí.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/predvanocni-kapverdy-sal-z-prahy-na-tyden-do-4-hotelu-s-all-inclusive-za-21-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-12T17:56:02+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": 21990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/predvanocni-kapverdy-sal-z-prahy-na-tyden-do-4-hotelu-s-all-inclusive-za-21-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-12T18:00:45.145724+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "HIGH SEASON ☀️ 🌊 Well-rated 4* hotel by Aspira Collection in Phuket, Thailand for €47/double",
+      "summary": "Thailand is calling! Spend your winter getaway in Phuket with this fantastic offer at a well-rated 4-star Aspira Collection hotel, starting at just €47 per night for a double room. Explore breathtaking tropical beaches, visit colourful loca",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-phuket-e47/",
+      "source": "Fly4free.com",
+      "date": "2026-12-12T17:00:02+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-phuket-e47/",
+      "firstSeen": "2026-12-12T18:00:45.145724+00:00",
+      "priceOrig": {
+        "amount": 47,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "LITVA z Prahy na prodloužený víkend - 849 Kč",
       "summary": "Díky aerolince Wizz Air se můžeme vydat za pár stovek do Litvy. Zpáteční letenky z Prahy do Vilniusu pořídíme už za 849 Kč. Na nejnižší cenu dosáhnou členové klubu WDC, ostatní si připlatí 230 Kč pro oba směry. Nejvýhodnější letenky jsou do",
@@ -13,6 +42,22 @@
       "id": "https://honzovyletenky.cz/litva-z-prahy-na-prodlouzeny-vikend/",
       "firstSeen": "2026-12-12T16:00:46.243626+00:00",
       "priceOrig": null
+    },
+    {
+      "title": "PEAK SEASON 🌴 🥥 Flights from many European cities to Sri Lanka from €511",
+      "summary": "Experience pure paradise with these affordable Air Arabia flights to Colombo starting at €511 return! Switch city life for sugar-soft sands, crystal-clear seas, and tropical serenity-where you can unwind, adventure, and indulge in a truly u",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-sri-lanka-e511/",
+      "source": "Fly4free.com",
+      "date": "2026-12-12T16:00:42+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-sri-lanka-e511/",
+      "firstSeen": "2026-12-12T18:00:45.145724+00:00",
+      "priceOrig": {
+        "amount": 511,
+        "cur": "EUR"
+      }
     },
     {
       "title": "Last minute na východní pobřeží Zanzibaru: Týden s All Inclusive v 5* resortu z Bratislavy za 21 990 Kč",
@@ -3879,51 +3924,6 @@
       "id": "https://zaletsi.cz/magazin/zaletnik-245/",
       "firstSeen": "2026-12-05T22:00:24.799725+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "3-in-1 trip from Bucharest 😎 ✌️ Istanbul, Kuwait & Sri Lanka over Peak Season for €458",
-      "summary": "Why settle for one destination when you can explore three? Start your adventure in Istanbul, continue to Kuwait and finish in beautiful Sri Lanka! This multi-country itinerary from Bucharest offers an exciting mix of historic landmarks, Mid",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-istanbul-kuwait-sri-lanka-e465/",
-      "source": "Fly4free.com",
-      "date": "2026-12-05T18:00:39+00:00",
-      "dateLabel": "5. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-istanbul-kuwait-sri-lanka-e465/",
-      "firstSeen": "2026-12-05T20:00:24.565745+00:00",
-      "priceOrig": {
-        "amount": 458,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Kapverdský ostrov Sal z Prahy: Dovolená v 5* plážovém resortu s All Inclusive za 23 590 Kč",
-      "summary": "Prožijte prosinec na slunných Kapverdách za 23 590 Kč. Čeká vás výborně hodnocený 5* resort na ostrově Sal přímo u pláže s all inclusive a odletem z Prahy.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/kapverdsky-ostrov-sal-z-prahy-dovolena-v-5-plazovem-resortu-s-all-inclusive-za-23-590-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-05T17:48:38+00:00",
-      "dateLabel": "5. 12. 2026",
-      "price": 23590,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/kapverdsky-ostrov-sal-z-prahy-dovolena-v-5-plazovem-resortu-s-all-inclusive-za-23-590-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-05T18:00:26.568521+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "High-floor city stay in Warsaw 🏙️ Highly rated 4🌟 Leonardo Royal Hotel for €56/double",
-      "summary": "This Leonardo hotel in Warsaw is a smart choice if you want a comfortable city hotel with strong transport links, skyline views and a practical central location.",
-      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-warsaw-e56/",
-      "source": "Fly4free.com",
-      "date": "2026-12-05T17:00:39+00:00",
-      "dateLabel": "5. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-warsaw-e56/",
-      "firstSeen": "2026-12-05T18:00:26.568521+00:00",
-      "priceOrig": {
-        "amount": 56,
-        "cur": "EUR"
-      }
     }
   ]
 }
