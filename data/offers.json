@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-12T14:00:45.961748+00:00",
+  "updated": "2026-12-12T14:52:51.404985+00:00",
   "offers": [
+    {
+      "title": "Full-service flights from Vienna to South Korea for €566",
+      "summary": "Immerse yourself in a blend of ancient traditions and modern wonders with these Air China flights to Seoul from €566 for a round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-seoul-e566/",
+      "source": "Fly4free.com",
+      "date": "2026-12-12T14:00:21+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-seoul-e566/",
+      "firstSeen": "2026-12-12T14:52:51.404985+00:00",
+      "priceOrig": {
+        "amount": 566,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Last minute Egypt za 9 990 Kč: Týden v 5* resortu s All Inclusive, odlet z Ostravy",
       "summary": "Písečná pláž, šnorchlování u korálového útesu i aquapark. To vše nabízí 5* Lazuli Hotel & Resort v egyptské Marsa Alam. Více o dovolené s Čedokem v článku.",
@@ -3911,19 +3927,6 @@
         "amount": 65,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Před Vánoci k oceánu: Týden na Gran Canarii s All Inclusive z Prahy za 13 990 Kč",
-      "summary": "Dopřejte si předvánoční dovolenou na Kanárských ostrovech. Týdenní zájezd na Gran Canarii s all inclusive a odletem z Prahy pořídíte za 13 990 Kč.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/pred-vanoci-k-oceanu-tyden-na-gran-canarii-s-all-inclusive-z-prahy-za-13-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-05T14:22:02+00:00",
-      "dateLabel": "5. 12. 2026",
-      "price": 13990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/pred-vanoci-k-oceanu-tyden-na-gran-canarii-s-all-inclusive-z-prahy-za-13-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-05T16:00:32.170816+00:00",
-      "priceOrig": null
     }
   ]
 }
