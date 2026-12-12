@@ -1,6 +1,77 @@
 {
-  "updated": "2026-12-12T08:00:44.838184+00:00",
+  "updated": "2026-12-12T10:00:44.579762+00:00",
   "offers": [
+    {
+      "title": "Malaga, Španělsko – letenky z Prahy za 2495 Kč, z Ostravy za 1278 Kč",
+      "summary": "Malaga má v sobě něco, co vás přiměje chodit a chodit – a ani si nevšimnete, jak ubývají hodiny. Staré město se dá číst jako architektonická kniha: maurská Alcazaba tyčící se nad střechami, katedrála La Manquita s jednou věží čekající na do",
+      "url": "https://www.levneletenkyzprahy.cz/2786_malaga,-spanelsko-–-letenky-z-prahy-za-2495-kc,-z-ostravy-za-1278-kc",
+      "source": "Levné letenky z Prahy",
+      "date": "2026-12-12T10:52:14+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": 2495,
+      "image": "",
+      "id": "https://www.levneletenkyzprahy.cz/2786_malaga,-spanelsko-–-letenky-z-prahy-za-2495-kc,-z-ostravy-za-1278-kc",
+      "firstSeen": "2026-12-12T10:00:44.579762+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Levně z Prahy do SKOTSKA - 1 580 Kč",
+      "summary": "Z Prahy do Skotska pořídíme levné letenky u Edinburghu. Zpáteční letenky z Prahy do Edinburghu pořídíme už za 1 580 Kč. Nejlevnější letenky jsou dostupné na únorové termíny a to hlavně na delší týdenní termíny. V ceně základního tarifu od a",
+      "url": "https://honzovyletenky.cz/levne-z-prahy-do-skotska-2/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-12T10:47:02+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": 1580,
+      "image": "",
+      "id": "https://honzovyletenky.cz/levne-z-prahy-do-skotska-2/",
+      "firstSeen": "2026-12-12T10:00:44.579762+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Silvestr na Madeiře s odletem z Prahy v hotelu u oceánu s polopenzí za 13 490 Kč",
+      "summary": "Přivítejte nový rok na zelené Madeiře! Týdenní silvestrovský zájezd s odletem z Prahy do dobře hodnoceného hotelu Estalagem do Mar s polopenzí za 13 490 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/silvestr-na-madeire-s-odletem-z-prahy-v-hotelu-u-oceanu-s-polopenzi-za-13-490-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-12T09:41:34+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": 13490,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/silvestr-na-madeire-s-odletem-z-prahy-v-hotelu-u-oceanu-s-polopenzi-za-13-490-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-12T10:00:44.579762+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "HIGH SEASON ☀️ 🌊 Collection of full-service open-jaw flights from Budapest to South East Asia from €562",
+      "summary": "Discover some of Asia’s most fascinating countries with discounted Air China flights from just €562 return. This incredible travel deal gives you the opportunity to experience vibrant cities, tropical beaches, rich cultural heritage, and wo",
+      "url": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-budapest-to-asia-e562/",
+      "source": "Fly4free.com",
+      "date": "2026-12-12T09:00:28+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-budapest-to-asia-e562/",
+      "firstSeen": "2026-12-12T10:00:44.579762+00:00",
+      "priceOrig": {
+        "amount": 562,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Discover the spectacular Chinese region of Xinjiang 😍 🏔️ 2-in-1 flights from many European cities to Urumqi & Istanbul from €325",
+      "summary": "From breathtaking mountain scenery to ancient Silk Road cities, Xinjiang promises an unforgettable adventure! Discover one of China's most fascinating and diverse regions, with spectacular landscapes, unique cultural heritage and plenty of",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-urumqi-istanbul-e325/",
+      "source": "Fly4free.com",
+      "date": "2026-12-12T08:05:34+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-urumqi-istanbul-e325/",
+      "firstSeen": "2026-12-12T10:00:44.579762+00:00",
+      "priceOrig": {
+        "amount": 325,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Buzz: Bratislava - Malta - 830 Kč",
       "summary": "",
@@ -3813,80 +3884,6 @@
       "priceOrig": {
         "amount": 557,
         "cur": "GBP"
-      }
-    },
-    {
-      "title": "Full-service direct flights from Budapest to Ningbo, China 🍜 for €532",
-      "summary": "Shanghai Airlines are offering affordable flights from Hungary's capital to China! Book tickets starting at only €532 for a round trip.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-ningbo-e532/",
-      "source": "Fly4free.com",
-      "date": "2026-12-05T10:00:22+00:00",
-      "dateLabel": "5. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-ningbo-e532/",
-      "firstSeen": "2026-12-05T10:00:24.820752+00:00",
-      "priceOrig": {
-        "amount": 532,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Letenky do Malagy z Prahy za 2667 Kč, z Brna za 1212 Kč",
-      "summary": "Malaga je andaluské město, které toho skrývá víc, než by se čekalo – maurská pevnost Alcazaba, katedrála La Manquita s věčně nedostavěnou věží a rodiště Pabla Picassa jsou jen začátek. Kdo chce z Malagy vyrazit dál po Andalusii, má to blízk",
-      "url": "https://www.levneletenkyzprahy.cz/2779_letenky-do-malagy-z-prahy-za-2667-kc,-z-brna-za-1212-kc",
-      "source": "Levné letenky z Prahy",
-      "date": "2026-12-05T09:18:13+00:00",
-      "dateLabel": "5. 12. 2026",
-      "price": 2667,
-      "image": "",
-      "id": "https://www.levneletenkyzprahy.cz/2779_letenky-do-malagy-z-prahy-za-2667-kc,-z-brna-za-1212-kc",
-      "firstSeen": "2026-12-05T10:00:24.820752+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "HIGH SEASON ☀️ 🌴 Etihad Airways flights from several European cities to Sri Lanka from €547",
-      "summary": "Jet off to Colombo from just €547 for a round trip! Etihad Airways are offering affordable flights to Sri Lanka, an island of dazzling contrasts and epic adventures.",
-      "url": "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-sri-lanka-e547/",
-      "source": "Fly4free.com",
-      "date": "2026-12-05T09:00:19+00:00",
-      "dateLabel": "5. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-sri-lanka-e547/",
-      "firstSeen": "2026-12-05T10:00:24.820752+00:00",
-      "priceOrig": {
-        "amount": 547,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Zimní dovolená na Fuerteventuře ve skvěle hodnoceném 4* resortu s polopenzí z Prahy za 13 790 Kč",
-      "summary": "Užijte si týden na Fuerteventuře za 13 790 Kč. Čeká vás skvěle hodnocený 4* resort s výhledem na oceán, polopenzí a odletem z Prahy.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/zimni-dovolena-na-fuerteventure-ve-skvele-hodnocenem-4-resortu-s-polopenzi-z-prahy-za-13-790-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-05T08:48:55+00:00",
-      "dateLabel": "5. 12. 2026",
-      "price": 13790,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/zimni-dovolena-na-fuerteventure-ve-skvele-hodnocenem-4-resortu-s-polopenzi-z-prahy-za-13-790-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-05T10:00:24.820752+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Full-service flights from Frankfurt to Idaho, USA 🏔️ for €456",
-      "summary": "Dreaming of dramatic mountain scenery, pristine lakes, and unforgettable outdoor adventures? Idaho is an incredible destination for nature lovers looking to explore a different side of the United States. Condor & Alaska Airlines are offerin",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-boise-e456-2/",
-      "source": "Fly4free.com",
-      "date": "2026-12-05T08:00:54+00:00",
-      "dateLabel": "5. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-boise-e456-2/",
-      "firstSeen": "2026-12-05T10:00:24.820752+00:00",
-      "priceOrig": {
-        "amount": 456,
-        "cur": "EUR"
       }
     }
   ]
