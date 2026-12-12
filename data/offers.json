@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-12T06:00:48.444938+00:00",
+  "updated": "2026-12-12T08:00:44.838184+00:00",
   "offers": [
+    {
+      "title": "Buzz: Bratislava - Malta - 830 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-12T07:00:00+00:00",
+      "dateLabel": "12. 12. 2026",
+      "price": 830,
+      "image": "",
+      "id": "809",
+      "firstSeen": "2026-12-12T08:00:44.838184+00:00",
+      "priceOrig": null
+    },
     {
       "title": "✨ 5-star Warsaw stay with indoor pool for €81/double",
       "summary": "If you want a touch of luxury in Warsaw without paying typical 5-star prices, this is a very attractive option. Expect spacious rooms, elegant interiors, wellness facilities and a peaceful atmosphere, all in a quieter part of the city close",
