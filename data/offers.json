@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-13T16:00:46.322661+00:00",
+  "updated": "2026-12-13T18:00:45.469876+00:00",
   "offers": [
+    {
+      "title": "Levně do BERGAMA - 856 Kč",
+      "summary": "Za výhodnou cenu pořídíme letenky na sever Itálie. Zpáteční letenky z Prahy do Bergama pořídíme už za 856 Kč. Nejlevnější letenky pořídíme na zimní termíny, v únoru najdeme i pěkně časové polohy třeba kolem víkendu. V ceně základního tarifu",
+      "url": "https://honzovyletenky.cz/levne-do-bergama-5/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-13T18:52:42+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": 856,
+      "image": "",
+      "id": "https://honzovyletenky.cz/levne-do-bergama-5/",
+      "firstSeen": "2026-12-13T18:00:45.469876+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Discover Vietnam 🤩 🇻🇳 Qatar Airways flights from Berlin to Hanoi & Ho Chi Minh from €569",
+      "summary": "Discover the magic of Vietnam with discounted Qatar Airways flights from just €569 return! This deal is perfect for travellers looking for an affordable long-haul adventure filled with culture, food, history, and unforgettable landscapes.",
+      "url": "https://www.fly4free.com/flight-deals/europe/qatar-airways-flights-from-berlin-to-vietnam-e569/",
+      "source": "Fly4free.com",
+      "date": "2026-12-13T18:00:26+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/qatar-airways-flights-from-berlin-to-vietnam-e569/",
+      "firstSeen": "2026-12-13T18:00:45.469876+00:00",
+      "priceOrig": {
+        "amount": 569,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "BEST SEASON 🌴 🥥 B&B stay at 4* beach resort & spa on the Indonesian island of Lombok for €34/double",
+      "summary": "Great hotel deal for an exotic break in Indonesia! Book a double room at the 4* hotel with a priviliged beachfront location for only €34 per night.",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lombok-e34/",
+      "source": "Fly4free.com",
+      "date": "2026-12-13T17:00:30+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lombok-e34/",
+      "firstSeen": "2026-12-13T18:00:45.469876+00:00",
+      "priceOrig": {
+        "amount": 34,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Levný zájezd do KENI z Ostravy přes VÁNOCE - 17 990 Kč",
       "summary": "Levné zájezdy do Keni koupíme u Čedoku. U cestovní kanceláře Čedok najdeme levný last minute zájezd do Keni přes Vánoce. Za týdenní zájezd z Ostravy do 4* hotelu s polopenzí zaplatíme 17 990 Kč. Po cestě nás čeká rychlé mezipřistání v Hurgh",
@@ -13,6 +58,22 @@
       "id": "https://honzovyletenky.cz/levny-zajezd-do-keni-z-ostravy-pres-vanoce/",
       "firstSeen": "2026-12-13T16:00:46.322661+00:00",
       "priceOrig": null
+    },
+    {
+      "title": "Cheap full-service flights from Manchester to Singapore for £495",
+      "summary": "Escape to the vibrant heart of Southeast Asia with this unbeatable deal: fly Gulf Air to Singapore from just £495 return! A world of culture, cuisine, and adventure is just one flight away — don’t miss your chance to explore it for less.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-singapore-p495/",
+      "source": "Fly4free.com",
+      "date": "2026-12-13T16:00:10+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-singapore-p495/",
+      "firstSeen": "2026-12-13T18:00:45.469876+00:00",
+      "priceOrig": {
+        "amount": 495,
+        "cur": "GBP"
+      }
     },
     {
       "title": "Zájezd do Keni přes Vánoce z Ostravy: 4* resort u pláže s polopenzí za 17 990 Kč",
@@ -3882,64 +3943,6 @@
         "amount": 477,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Cheap full-service flights from Vienna to South East Asia from €474",
-      "summary": "Fantastic chance to fly to Thailand on a budget! Saudia is offering discounted flights to Kuala Lumpur, Singapore, Phuket and Bangkok starting at only €474 for a round trip.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-singapore-thailand-e474/",
-      "source": "Fly4free.com",
-      "date": "2026-12-06T18:00:20+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-singapore-thailand-e474/",
-      "firstSeen": "2026-12-06T18:00:26.722080+00:00",
-      "priceOrig": {
-        "amount": 474,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Prosincový týden na ostrově věčného jara: Madeira s polopenzí z Prahy za 8 890 Kč",
-      "summary": "Objevte kouzlo adventní Madeiry za8 890 Kč. Čeká vás týden ve Funchalu v dobře hodnoceném hotelu s polopenzí a odletem z Prahy.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/prosincovy-tyden-na-ostrove-vecneho-jara-madeira-s-polopenzi-z-prahy-za-8-890-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-06T17:48:50+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": 8890,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/prosincovy-tyden-na-ostrove-vecneho-jara-madeira-s-polopenzi-z-prahy-za-8-890-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-06T18:00:26.722080+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Highly rated 4* Grotthuss Boutique Hotel Vilnius 🫶 for €68/double",
-      "summary": "Experience the magic of a city break in Lithuania's capital! Stay at a centrally located 4-star hotel in the heart of the city for just €68 per double room.",
-      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vilnius-e68/",
-      "source": "Fly4free.com",
-      "date": "2026-12-06T17:00:34+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vilnius-e68/",
-      "firstSeen": "2026-12-06T18:00:26.722080+00:00",
-      "priceOrig": {
-        "amount": 68,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Gran Canaria za 13 490 Kč – Týden s All Inclusive v hotelu nad pláží Amadores",
-      "summary": "Vyrazte s Čedokem na týden na Kanárské ostrovy. Užijte si All Inclusive v hotelu Palmera Mar s bazénem a výhledem na Atlantik, kousek od krásné pláže Amadores.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/gran-canaria-za-13-490-kc-tyden-s-all-inclusive-v-hotelu-nad-plazi-amadores?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-06T16:14:54+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": 13490,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/gran-canaria-za-13-490-kc-tyden-s-all-inclusive-v-hotelu-nad-plazi-amadores?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-06T18:00:26.722080+00:00",
-      "priceOrig": null
     }
   ]
 }
