@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-13T18:00:45.469876+00:00",
+  "updated": "2026-12-13T20:00:44.812029+00:00",
   "offers": [
+    {
+      "title": "Full-service flights from Manchester to Tokyo, Japan for £574",
+      "summary": "Dreaming of Japan? Discover the perfect opportunity to explore the incredible city of Tokyo with discounted Juneyao Airways flights from Manchester starting from just £574 return. A summer trip to Japan offers the ideal mix of futuristic ci",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-tokyo-p574/",
+      "source": "Fly4free.com",
+      "date": "2026-12-13T19:00:22+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-tokyo-p574/",
+      "firstSeen": "2026-12-13T20:00:44.812029+00:00",
+      "priceOrig": {
+        "amount": 574,
+        "cur": "GBP"
+      }
+    },
+    {
+      "title": "Poznávací zájezd: Zimní krajinou fjordů z Osla do Bergenu za 16 990 Kč",
+      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 16. – 20. prosinec 2026 Hotely: Zimní krajinou z Osla do Bergenu – Snídaně | 16 990 Kč O akci Zasněžené horské vrcholky, majestátní norské fjordy a ces",
+      "url": "https://zaletsi.cz/zajezdy/poznavaci-zajezd-zimni-krajinou-z-osla-do-bergenu/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-13T18:55:13+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": 16990,
+      "image": "",
+      "id": "https://zaletsi.cz/zajezdy/poznavaci-zajezd-zimni-krajinou-z-osla-do-bergenu/",
+      "firstSeen": "2026-12-13T20:00:44.812029+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Levně do BERGAMA - 856 Kč",
       "summary": "Za výhodnou cenu pořídíme letenky na sever Itálie. Zpáteční letenky z Prahy do Bergama pořídíme už za 856 Kč. Nejlevnější letenky pořídíme na zimní termíny, v únoru najdeme i pěkně časové polohy třeba kolem víkendu. V ceně základního tarifu",
@@ -12,6 +41,19 @@
       "image": "",
       "id": "https://honzovyletenky.cz/levne-do-bergama-5/",
       "firstSeen": "2026-12-13T18:00:45.469876+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Vánoční dovolená v Dominikánské republice přímým letem z Prahy za 29 990 Kč ve 4* resortu s All Inclusive",
+      "summary": "Zažijte Štědrý večer v Karibiku! Odleťte přes Vánoce přímým letem z Prahy do Dominikánské republiky. Týden ve 4* resortu s all inclusive jen za 29 990 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/vanocni-dovolena-v-dominikanske-republice-primym-letem-z-prahy-za-29-990-kc-ve-4-resortu-s-all-inclusive?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-13T18:01:28+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": 29990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/vanocni-dovolena-v-dominikanske-republice-primym-letem-z-prahy-za-29-990-kc-ve-4-resortu-s-all-inclusive?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-13T20:00:44.812029+00:00",
       "priceOrig": null
     },
     {
@@ -3898,51 +3940,6 @@
       "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-v-thajsku-za-19-990-kc-primy-let-z-prahy-5-resort-a-pokoj-s-vyhledem-na-more?utm_source=rss&utm_medium=feed",
       "firstSeen": "2026-12-06T21:54:44.079368+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "🏝️ CARIBBEAN DEAL! Cheap direct flights from Amsterdam to Aruba, Curacao & Bonaire from €463",
-      "summary": "Swap grey Dutch weather for turquoise water, coral reefs and slow Caribbean days! TUI is offering discounted direct flights to Bonaire and Curacao from just €463 return, making this one of the easiest ways to reach a quieter side of the Dut",
-      "url": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-amsterdam-to-bonaire-curacao/",
-      "source": "Fly4free.com",
-      "date": "2026-12-06T19:52:54+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-amsterdam-to-bonaire-curacao/",
-      "firstSeen": "2026-12-06T21:54:44.079368+00:00",
-      "priceOrig": {
-        "amount": 463,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "One of the world’s largest low-cost carriers is facing a financial crisis. What is happening at AirAsia?",
-      "summary": "Billions in liabilities, flight cuts, aircraft returns to lessors and a share price plunge of more than 70% since the beginning of the year – Malaysia’s AirAsia is facing another financial crisis. The aviation group is seeking to raise USD",
-      "url": "https://www.fly4free.com/flight-deals/europe/one-of-the-worlds-largest-low-cost-carriers-is-facing-a-financial-crisis-what-is-happening-at-airasia/",
-      "source": "Fly4free.com",
-      "date": "2026-12-06T19:15:05+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/one-of-the-worlds-largest-low-cost-carriers-is-facing-a-financial-crisis-what-is-happening-at-airasia/",
-      "firstSeen": "2026-12-06T20:00:24.766666+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Fantastic last-minute fares 🔥 Full-service direct charter flights from several Polish cities to Zanzibar 🏝️ from €477",
-      "summary": "Check out these affordable Enter Air direct flights to the island of Zanzibar, Tanzania. Book tickets starting at €477 for a round trip!",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e477/",
-      "source": "Fly4free.com",
-      "date": "2026-12-06T18:45:01+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e477/",
-      "firstSeen": "2026-12-06T20:00:24.766666+00:00",
-      "priceOrig": {
-        "amount": 477,
-        "cur": "EUR"
-      }
     }
   ]
 }
