@@ -1,6 +1,64 @@
 {
-  "updated": "2026-12-13T20:00:44.812029+00:00",
+  "updated": "2026-12-13T22:00:46.761390+00:00",
   "offers": [
+    {
+      "title": "Full-service flights from London to Bali, Indonesia 🌴 🥥 for £503",
+      "summary": "Famous for its beautiful beaches, volcanic landscapes, Hindu temples and welcoming atmosphere, Bali is an excellent destination for both adventure and relaxation! Discover this stunning island with round-trip Xiamen Airlines flights to Denp",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-bali-p503/",
+      "source": "Fly4free.com",
+      "date": "2026-12-13T21:00:53+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-bali-p503/",
+      "firstSeen": "2026-12-13T22:00:46.761390+00:00",
+      "priceOrig": {
+        "amount": 503,
+        "cur": "GBP"
+      }
+    },
+    {
+      "title": "Týden na Tenerife přes silvestra: Let z Prahy i 4* hotel s All Inclusive za 16 990 Kč",
+      "summary": "Zažijte silvestr a první dny nového roku u Atlantiku! Týdenní dovolená na Tenerife s odletem z Prahy, 4* hotelem a all inclusive vychází na 16 990 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-na-tenerife-pres-silvestra-let-z-prahy-i-4-hotel-s-all-inclusive-za-16-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-13T21:00:39+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": 16990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-na-tenerife-pres-silvestra-let-z-prahy-i-4-hotel-s-all-inclusive-za-16-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-13T22:00:46.761390+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Fuerteventura na týden s all inclusive. Od 14 590 Kč.",
+      "summary": "Fuerteventura na týden s all inclusive za 14 590 Kč.",
+      "url": "https://www.obletsvet.cz/akcni-letenka/fuerteventura-na-tyden-s-all-inclusive",
+      "source": "Obletsvet.cz",
+      "date": "2026-12-13T20:01:35+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": 14590,
+      "image": "",
+      "id": "https://www.obletsvet.cz/akcni-letenka/fuerteventura-na-tyden-s-all-inclusive",
+      "firstSeen": "2026-12-13T22:00:46.761390+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Cheap non-stop flights from Paris to New York for €423",
+      "summary": "Experience the magic of NYC — Broadway lights, Central Park strolls, and skyline views await! Book discounted Jetblue flights starting at only €423 for a round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-new-york-e423/",
+      "source": "Fly4free.com",
+      "date": "2026-12-13T20:00:51+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-new-york-e423/",
+      "firstSeen": "2026-12-13T22:00:46.761390+00:00",
+      "priceOrig": {
+        "amount": 423,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Full-service flights from Manchester to Tokyo, Japan for £574",
       "summary": "Dreaming of Japan? Discover the perfect opportunity to explore the incredible city of Tokyo with discounted Juneyao Airways flights from Manchester starting from just £574 return. A summer trip to Japan offers the ideal mix of futuristic ci",
@@ -3898,48 +3956,6 @@
         "amount": 438,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Z Prahy přímo na Maledivy: Týden v 5* plážové vile s All Inclusive za 36 990 Kč",
-      "summary": "Užijte si 7 nocí v plážové vile v 5* Royal Island Resort & Spa na Maledivách. Přímý let z Prahy a all inclusive soft za 36 990 Kč na osobu.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/z-prahy-primo-na-maledivy-tyden-v-5-plazove-vile-s-all-inclusive-za-36-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-06T21:44:00+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": 36990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/z-prahy-primo-na-maledivy-tyden-v-5-plazove-vile-s-all-inclusive-za-36-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-06T21:54:44.079368+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Cheap full-service flights from London to Sri Lanka 🌴 from £477",
-      "summary": "It’s your moment to discover paradise! Take advantage of discounted Gulf Air flights to Colombo starting at just £477 return. Step into a world of adventure, history, and natural beauty.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-sri-lanka-p477/",
-      "source": "Fly4free.com",
-      "date": "2026-12-06T21:03:33+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-sri-lanka-p477/",
-      "firstSeen": "2026-12-06T21:54:44.079368+00:00",
-      "priceOrig": {
-        "amount": 477,
-        "cur": "GBP"
-      }
-    },
-    {
-      "title": "Týden v Thajsku za 19 990 Kč: Přímý let z Prahy, 5* resort a pokoj s výhledem na moře",
-      "summary": "Vyrazte s Čedokem na last minute dovolenou na ostrov Phuket. Přímý let z Prahy, 5* resort u pláže Mai Khao, prostorný pokoj s výhledem na moře a snídaně v ceně.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-v-thajsku-za-19-990-kc-primy-let-z-prahy-5-resort-a-pokoj-s-vyhledem-na-more?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-06T20:48:48+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": 19990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-v-thajsku-za-19-990-kc-primy-let-z-prahy-5-resort-a-pokoj-s-vyhledem-na-more?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-06T21:54:44.079368+00:00",
-      "priceOrig": null
     }
   ]
 }
