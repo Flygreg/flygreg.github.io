@@ -1,6 +1,77 @@
 {
-  "updated": "2026-12-13T10:00:45.887701+00:00",
+  "updated": "2026-12-13T12:00:44.917669+00:00",
   "offers": [
+    {
+      "title": "Well-rated 4* hotel & spa in Florence, Tuscany 💕🍷 for €68/double",
+      "summary": "Explore Florence without stretching your travel budget! Ideally suited for a city break in Tuscany, this modern hotel provides a welcoming base for discovering Florence's incredible architecture, world-famous museums and charming streets. T",
+      "url": "https://www.fly4free.com/hotel/4-star-hotel-in-florence-e68-2/",
+      "source": "Fly4free.com",
+      "date": "2026-12-13T12:00:02+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/hotel/4-star-hotel-in-florence-e68-2/",
+      "firstSeen": "2026-12-13T12:00:44.917669+00:00",
+      "priceOrig": {
+        "amount": 68,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Předvánoční Madeira z Prahy na 8 dní do 4* Vila Galé Santa Cruz se snídaní za 8 690 Kč",
+      "summary": "Utečte adventnímu shonu na Madeiru za 8 690 Kč! Týden z Prahy ve skvěle hodnoceném 4* hotelu Vila Galé Santa Cruz u oceánu se snídaní i bazény.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/predvanocni-madeira-z-prahy-na-8-dni-do-4-vila-gale-santa-cruz-se-snidani-za-8-690-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-13T11:10:53+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": 8690,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/predvanocni-madeira-z-prahy-na-8-dni-do-4-vila-gale-santa-cruz-se-snidani-za-8-690-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-13T12:00:44.917669+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Collection of cheap flights from many European cities to Fortaleza, Brazil 😎 🍹 from €486",
+      "summary": "New dates are available now! Escape the European cold with these cheap Iberia flights to Fortaleza, one of Brazil’s most exciting beach destinations, from just €486 return. Fortaleza is famous for its long sandy beaches, warm temperatures,",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-fortaleza-e486-2/",
+      "source": "Fly4free.com",
+      "date": "2026-12-13T11:00:03+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-fortaleza-e486-2/",
+      "firstSeen": "2026-12-13T12:00:44.917669+00:00",
+      "priceOrig": {
+        "amount": 486,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Ryanair: Praha - Palermo - 978 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-13T11:00:00+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": 978,
+      "image": "",
+      "id": "812",
+      "firstSeen": "2026-12-13T12:00:44.917669+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Keňa přes Vánoce z Ostravy do 4* hotelu u pláže s polopenzí za 21 990 Kč",
+      "summary": "Oslavte Vánoce u Indického oceánu. Týden v Keni (Bamburi Beach) z Ostravy ve 4* resortu Travellers Beach s polopenzí za 21 990 Kč. Bazény i pláž.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/kena-pres-vanoce-z-ostravy-do-4-hotelu-u-plaze-s-polopenzi-za-21-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-13T10:30:01+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": 21990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/kena-pres-vanoce-z-ostravy-do-4-hotelu-u-plaze-s-polopenzi-za-21-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-13T12:00:44.917669+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Full-service flights from Frankfurt to Vietnam for €512",
       "summary": "Dreaming of exploring Vietnam? This China Southern Airlines flight deal to Ho Chi Minh and Hanoi starts at just €512 round trip, offering an excellent opportunity to discover one of Southeast Asia’s most fascinating capitals without paying",
@@ -3843,93 +3914,6 @@
       "id": "https://honzovyletenky.cz/levne-palermo-z-prahy-2/",
       "firstSeen": "2026-12-06T12:00:25.438454+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "HIGH SEASON 🌴 🥥 4* The Phu Beach Hotel in Krabi, Thailand for €57/double",
-      "summary": "Hotel bargain for your tropical escape! Book a bed and breakfast stay at the 4* resort starting at only €57 per night.",
-      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krabi-e57-3/",
-      "source": "Fly4free.com",
-      "date": "2026-12-06T12:00:09+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krabi-e57-3/",
-      "firstSeen": "2026-12-06T12:00:25.438454+00:00",
-      "priceOrig": {
-        "amount": 57,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Last minute Thajsko: Skvěle hodnocený 5* resort v Khao Lak z Prahy za 25 490 Kč",
-      "summary": "Vyrazte do exotického Thajska za 25 490 Kč. Užijte si týden v luxusním 5* resortu Pullman Khao Lak přímo u pláže s polopenzí a odletem z Prahy.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/last-minute-thajsko-skvele-hodnoceny-5-resort-v-khao-lak-z-prahy-za-25-490-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-06T11:17:08+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": 25490,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/last-minute-thajsko-skvele-hodnoceny-5-resort-v-khao-lak-z-prahy-za-25-490-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-06T12:00:25.438454+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "LM Thajsko na týden se snídaní. Od 21 990 Kč.",
-      "summary": "LM Thajsko na týden se snídaní za 21 990 Kč.",
-      "url": "https://www.obletsvet.cz/akcni-letenka/lm-thajsko-na-tyden-se-snidani",
-      "source": "Obletsvet.cz",
-      "date": "2026-12-06T11:08:12+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": 21990,
-      "image": "",
-      "id": "https://www.obletsvet.cz/akcni-letenka/lm-thajsko-na-tyden-se-snidani",
-      "firstSeen": "2026-12-06T12:00:25.438454+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Cheap full-service flights from Germany to Taiwan 🍜 from €468",
-      "summary": "Looking for an affordable way to travel to Asia? These discounted Air China flights to Taipei could be the perfect opportunity! For only €468 return, you can plan an unforgettable getaway to an island packed with cultural treasures, spectac",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-taiwan-e468/",
-      "source": "Fly4free.com",
-      "date": "2026-12-06T11:00:52+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-taiwan-e468/",
-      "firstSeen": "2026-12-06T12:00:25.438454+00:00",
-      "priceOrig": {
-        "amount": 468,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Předvánoční Maledivy: Týden v 5* plážové vile s All Inclusive z Prahy za 38 490 Kč",
-      "summary": "Splňte si sen o Maledivách za 38 490 Kč. Užijte si pobyt v plážové vile luxusního 5* resortu s all inclusive soft a přímým letem z Prahy.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/predvanocni-maledivy-tyden-v-5-plazove-vile-s-all-inclusive-z-prahy-za-38-490-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-06T10:03:47+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": 38490,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/predvanocni-maledivy-tyden-v-5-plazove-vile-s-all-inclusive-z-prahy-za-38-490-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-06T12:00:25.438454+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "LOT flights from Prague to Vietnam & Thailand 😍 from €523",
-      "summary": "Explore the wonders of Southeast Asia with these affordable LOT flights to Bangkok and Hanoi starting at just €523 return! Whether you want to discover the bustling streets of Bangkok, cruise through Ha Long Bay or explore the lantern-lit s",
-      "url": "https://www.fly4free.com/flight-deals/europe/lot-flights-from-prague-to-vietnam-thailand-e523/",
-      "source": "Fly4free.com",
-      "date": "2026-12-06T10:00:51+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/lot-flights-from-prague-to-vietnam-thailand-e523/",
-      "firstSeen": "2026-12-06T12:00:25.438454+00:00",
-      "priceOrig": {
-        "amount": 523,
-        "cur": "EUR"
-      }
     }
   ]
 }
