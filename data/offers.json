@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-13T12:00:44.917669+00:00",
+  "updated": "2026-12-13T14:00:46.528999+00:00",
   "offers": [
+    {
+      "title": "Holiday in Zanzibar from €792 p.p. 😎 🏝️ Flights from several European cities + car hire + 9-night B&B stay at top-rated bungalow hotel",
+      "summary": "Discover one of the Indian Ocean's most beautiful islands with this great-value 9-night holiday from just €792 per person (based on 2 people sharing). The package includes cheap return Condor flights, car hire and accommodation at a well-ra",
+      "url": "https://www.fly4free.com/flight-deals/europe/holiday-in-zanzibar-from-europe-e792/",
+      "source": "Fly4free.com",
+      "date": "2026-12-13T14:00:29+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-zanzibar-from-europe-e792/",
+      "firstSeen": "2026-12-13T14:00:46.528999+00:00",
+      "priceOrig": {
+        "amount": 792,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Good deal 😉 Full-service flights from Berlin to Bangkok, Thailand for €537",
+      "summary": "Discounted Royal Jordanian fares from Berlin to Bangkok make it surprisingly affordable to escape to one of the world’s most exciting travel destinations — where island hopping, street food, golden temples, and warm ocean sunsets all become",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-berlin-to-bangkok-e537/",
+      "source": "Fly4free.com",
+      "date": "2026-12-13T13:00:40+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-berlin-to-bangkok-e537/",
+      "firstSeen": "2026-12-13T14:00:46.528999+00:00",
+      "priceOrig": {
+        "amount": 537,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "7 dní na Kapverdách z Prahy: 5* resort u pláže s All Inclusive za 22 990 Kč",
+      "summary": "Odleťte z Prahy na týden na ostrov Sal do 5* resortu Meliá Dunas Beach s all inclusive za 22 990 Kč. Slunce, oceán i pohodlí bez starostí s jídlem.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/7-dni-na-kapverdach-z-prahy-5-resort-u-plaze-s-all-inclusive-za-22-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-13T12:33:47+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": 22990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/7-dni-na-kapverdach-z-prahy-5-resort-u-plaze-s-all-inclusive-za-22-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-13T14:00:46.528999+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Well-rated 4* hotel & spa in Florence, Tuscany 💕🍷 for €68/double",
       "summary": "Explore Florence without stretching your travel budget! Ideally suited for a city break in Tuscany, this modern hotel provides a welcoming base for discovering Florence's incredible architecture, world-famous museums and charming streets. T",
@@ -3855,64 +3900,6 @@
       "image": "",
       "id": "https://levnocestovani.cz/akcni-zajezdy/8-dni-na-tenerife-ve-4resortu-v-puerto-de-la-cruz-s-all-inclusive-a-odletem-z-prahy-za-14-690-kc?utm_source=rss&utm_medium=feed",
       "firstSeen": "2026-12-06T16:00:25.962528+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "HIGH SEASON ☀️ Full-service 2-in-1 flights from Frankfurt to Singapore & Oman for €531",
-      "summary": "Whether you're a foodie, nature lover, or city explorer, Singapore offers a dynamic mix of modern marvels and rich traditions! Book discounted Oman Air flights starting at €531 for a round trip.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-singapore-oman-e531/",
-      "source": "Fly4free.com",
-      "date": "2026-12-06T14:00:03+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-singapore-oman-e531/",
-      "firstSeen": "2026-12-06T14:00:27.966871+00:00",
-      "priceOrig": {
-        "amount": 531,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "CHEAP 💥 Non-stop flights from Barcelona to New York for €349",
-      "summary": "Level by Iberia is offering discounted non-stop flights from to New York (JFK)! Tickets available from only €349 for a round trip.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-barcelona-to-new-york-e349-2/",
-      "source": "Fly4free.com",
-      "date": "2026-12-06T13:00:11+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-barcelona-to-new-york-e349-2/",
-      "firstSeen": "2026-12-06T13:35:51.069820+00:00",
-      "priceOrig": {
-        "amount": 349,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Týden v Egyptě za 7 990 Kč. Z Prahy do 4* resortu s aquaparkem a All Inclusive",
-      "summary": "Last minute Egypt s Čedokem – užijte si týden v Hurghadě ve 4* resortu Sphinx Aqua Park s bazény, aquaparkem, soukromou pláží a All Inclusive. Odlet z Prahy.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-v-egypte-za-7-990-kc-z-prahy-do-4-resortu-s-aquaparkem-a-all-inclusive?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-06T12:44:13+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": 7990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-v-egypte-za-7-990-kc-z-prahy-do-4-resortu-s-aquaparkem-a-all-inclusive?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-06T13:35:51.069820+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Levné PALERMO z Prahy - 1 078 Kč",
-      "summary": "V dnešní nabídce aerolinky Ryanair pořídíme levné letenky na Sicílii. Zpáteční letenky z Prahy do Palerma jsou v nabídce Ryanair dostupé už za 1 078 Kč. Nejvýhodnější letenky pořídíme na lednové termíny a to hlavně na delší týdenní termíny",
-      "url": "https://honzovyletenky.cz/levne-palermo-z-prahy-2/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-06T12:09:17+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": 1078,
-      "image": "",
-      "id": "https://honzovyletenky.cz/levne-palermo-z-prahy-2/",
-      "firstSeen": "2026-12-06T12:00:25.438454+00:00",
       "priceOrig": null
     }
   ]
