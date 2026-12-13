@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-13T08:00:45.277125+00:00",
+  "updated": "2026-12-13T10:00:45.887701+00:00",
   "offers": [
+    {
+      "title": "Full-service flights from Frankfurt to Vietnam for €512",
+      "summary": "Dreaming of exploring Vietnam? This China Southern Airlines flight deal to Ho Chi Minh and Hanoi starts at just €512 round trip, offering an excellent opportunity to discover one of Southeast Asia’s most fascinating capitals without paying",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-vietnam-e512/",
+      "source": "Fly4free.com",
+      "date": "2026-12-13T10:00:49+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-vietnam-e512/",
+      "firstSeen": "2026-12-13T10:00:45.887701+00:00",
+      "priceOrig": {
+        "amount": 512,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Discover the amazing Banff National Park! 🏔️ 🌲 Cheap non-stop flights from Paris to Calgary, Canada for €342",
+      "summary": "Swap the usual NYE celebrations for an unforgettable Canadian adventure and kick off the new year surrounded by nature! Westjet is offering discounted direct flights to Calgary for just €342 return. Calgary is the perfect gateway to the spe",
+      "url": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-paris-to-calgary-e342-3/",
+      "source": "Fly4free.com",
+      "date": "2026-12-13T09:00:14+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-paris-to-calgary-e342-3/",
+      "firstSeen": "2026-12-13T10:00:45.887701+00:00",
+      "priceOrig": {
+        "amount": 342,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Letenky Dublin v UK, Anglie z Prahy za 1422 Kč",
       "summary": "Dublin má pověst města, kde se dobře žije – a taky dobře pije. Templebarská čtvrť s hospodami plnými živé muziky, Trinity College s legendárním Book of Kells, červené dvoupatrové autobusy a ten nenapodobitelný irský přízvuk, který uslyšíte",
@@ -13,6 +45,22 @@
       "id": "https://www.levneletenkyzprahy.cz/2787_letenky-dublin-v-uk,-anglie-z-prahy-za-1422-kc",
       "firstSeen": "2026-12-13T08:00:45.277125+00:00",
       "priceOrig": null
+    },
+    {
+      "title": "Cheap direct flights from Amsterdam to the island of Sal, Cape Verde 🏝️ for €199",
+      "summary": "Sun, sea, and adventure await — don’t miss this excellent deal! Easyjet is offering discounted flights to the island of Sal starting at only €199 for a round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-cape-verde-e199-2/",
+      "source": "Fly4free.com",
+      "date": "2026-12-13T08:00:25+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-cape-verde-e199-2/",
+      "firstSeen": "2026-12-13T10:00:45.887701+00:00",
+      "priceOrig": {
+        "amount": 199,
+        "cur": "EUR"
+      }
     },
     {
       "title": "Vánoce na portugalské Madeiře za 11 990 Kč s pobytem ve 4* hotelu u Atlantiku",
@@ -3880,22 +3928,6 @@
       "firstSeen": "2026-12-06T12:00:25.438454+00:00",
       "priceOrig": {
         "amount": 523,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Australia is calling 🦘 Full-service flights from Frankfurt to Sydney for €665",
-      "summary": "China Southern Airlines has launched great-value fares to Sydney from just €665 return, making a long-haul trip to Australia more accessible than ever!",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-sydney-e665/",
-      "source": "Fly4free.com",
-      "date": "2026-12-06T09:00:42+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-sydney-e665/",
-      "firstSeen": "2026-12-06T10:00:25.754742+00:00",
-      "priceOrig": {
-        "amount": 665,
         "cur": "EUR"
       }
     }
