@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-13T06:28:21.089338+00:00",
+  "updated": "2026-12-13T08:00:45.277125+00:00",
   "offers": [
+    {
+      "title": "Letenky Dublin v UK, Anglie z Prahy za 1422 Kč",
+      "summary": "Dublin má pověst města, kde se dobře žije – a taky dobře pije. Templebarská čtvrť s hospodami plnými živé muziky, Trinity College s legendárním Book of Kells, červené dvoupatrové autobusy a ten nenapodobitelný irský přízvuk, který uslyšíte",
+      "url": "https://www.levneletenkyzprahy.cz/2787_letenky-dublin-v-uk,-anglie-z-prahy-za-1422-kc",
+      "source": "Levné letenky z Prahy",
+      "date": "2026-12-13T08:39:14+00:00",
+      "dateLabel": "13. 12. 2026",
+      "price": 1422,
+      "image": "",
+      "id": "https://www.levneletenkyzprahy.cz/2787_letenky-dublin-v-uk,-anglie-z-prahy-za-1422-kc",
+      "firstSeen": "2026-12-13T08:00:45.277125+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Vánoce na portugalské Madeiře za 11 990 Kč s pobytem ve 4* hotelu u Atlantiku",
       "summary": "Vánoce u Atlantiku? Čedok nabízí týdenní zájezd z Prahy za 11 990 Kč se snídaní ve 4* hotelu. Čekají vás vánoční trhy i krásná příroda. Prohlédněte si zájezd.",
@@ -3885,35 +3898,6 @@
         "amount": 665,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Fares down! 💥 Cheap flights from many European cities to Cape Town, South Africa 🦒 from €380",
-      "summary": "Escape to one of the world’s most spectacular destinations with discounted Condor flights to Cape Town from just €380 return. Framed by the iconic Table Mountain and surrounded by the Atlantic Ocean, Cape Town is a city where breathtaking l",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-cape-town-e380/",
-      "source": "Fly4free.com",
-      "date": "2026-12-06T08:00:00+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-cape-town-e380/",
-      "firstSeen": "2026-12-06T08:00:24.438640+00:00",
-      "priceOrig": {
-        "amount": 380,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Itálie: Treviso - Benátky – letenky z Prahy za 1096 Kč",
-      "summary": "Benátky jsou město, kde si na jídlo a pití přijdete opravdu zkrátka – v dobrém slova smyslu. Místní bacari (vinárničky) nabízejí cichetti, tedy malá sousta, u nichž se zastaví každý, kdo tuší, jak se Benátky správně jí. Treviso, odkud vás a",
-      "url": "https://www.levneletenkyzprahy.cz/2780_italie:-treviso-benatky-–-letenky-z-prahy-za-1096-kc",
-      "source": "Levné letenky z Prahy",
-      "date": "2026-12-06T07:31:13+00:00",
-      "dateLabel": "6. 12. 2026",
-      "price": 1096,
-      "image": "",
-      "id": "https://www.levneletenkyzprahy.cz/2780_italie:-treviso-benatky-–-letenky-z-prahy-za-1096-kc",
-      "firstSeen": "2026-12-06T08:00:24.438640+00:00",
-      "priceOrig": null
     }
   ]
 }
