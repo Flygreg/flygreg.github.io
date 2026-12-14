@@ -1,6 +1,90 @@
 {
-  "updated": "2026-12-14T06:00:51.889357+00:00",
+  "updated": "2026-12-14T08:00:46.684701+00:00",
   "offers": [
+    {
+      "title": "THAILAND’S PEAK SEASON 🌴 Cheap full-service flights from Brussels to Phuket & Bangkok from €508. Open-jaw for €526",
+      "summary": "Escape to the tropical wonders of Thailand with these discounted Juneyao Airlines flights from Belgium from €508 for a round trip!",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-thailand-e508/",
+      "source": "Fly4free.com",
+      "date": "2026-12-14T08:00:13+00:00",
+      "dateLabel": "14. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-thailand-e508/",
+      "firstSeen": "2026-12-14T08:00:46.684701+00:00",
+      "priceOrig": {
+        "amount": 508,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "SICÍLIE za pár stovek - 750 Kč",
+      "summary": "Levné letenky na Sicílii pořídíme také z Bratislavy a to na menší letiště na západě ostrova. Zpáteční letenky z Bratislavy do Trapani pořídíme už za 30 €, tedy asi 750 Kč. Za nejnižší cenu pořídíme letenky s odletem ve čtvrtek pozdě večer a",
+      "url": "https://honzovyletenky.cz/sicilie-za-par-stovek-3/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-14T07:52:51+00:00",
+      "dateLabel": "14. 12. 2026",
+      "price": 750,
+      "image": "",
+      "id": "https://honzovyletenky.cz/sicilie-za-par-stovek-3/",
+      "firstSeen": "2026-12-14T08:00:46.684701+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Levné letenky do Rigy, Lotyšsko – 1490 Kč z Prahy",
+      "summary": "Riga si v Pobaltí drží pověst města, které lidi překvapí způsobem, na který nebyli připraveni. Mluví se o secesní architektuře – a právem, protože taková hustota zdobených fasád na jednom místě se v Evropě hledá těžko. Staré město má razítk",
+      "url": "https://www.levneletenkyzprahy.cz/2788_levne-letenky-do-rigy,-lotyssko-–-1490-kc-z-prahy",
+      "source": "Levné letenky z Prahy",
+      "date": "2026-12-14T07:44:12+00:00",
+      "dateLabel": "14. 12. 2026",
+      "price": 1490,
+      "image": "",
+      "id": "https://www.levneletenkyzprahy.cz/2788_levne-letenky-do-rigy,-lotyssko-–-1490-kc-z-prahy",
+      "firstSeen": "2026-12-14T08:00:46.684701+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Z Mnichova na Tchaj-wan: akční letenky v zimě i na jaře (vč. odbaveného zavazadla) za 12 240 Kč",
+      "summary": "Rezervuj: přes náš vyhledávač Aerolinka: poletíš s Air China Zavazadla: odbavený bágl do 23 kg + příručák Dostupnost: leden a únor + květen a červen 2027 Termíny v lednu od 12 240 Kč → Zobrazit kalendář v květnu a červnu od 12 974 Kč → Zobr",
+      "url": "https://zaletsi.cz/akce/z-mnichova-na-tchaj-wan-akcni-letenky-v-zime-i-na-jare-vc-odbaveneho-zavazadla/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-14T07:05:11+00:00",
+      "dateLabel": "14. 12. 2026",
+      "price": 12240,
+      "image": "",
+      "id": "https://zaletsi.cz/akce/z-mnichova-na-tchaj-wan-akcni-letenky-v-zime-i-na-jare-vc-odbaveneho-zavazadla/",
+      "firstSeen": "2026-12-14T08:00:46.684701+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Full-service flights from many European cities to the Philippines 🏝️ from £417/€510",
+      "summary": "Fancy an adventure in Southeast Asia? Fly to Manila with these China Southern Airlines flights starting at only £417/€510 return. Explore one of the world's most beautiful tropical destinations, home to more than 7,000 islands, pristine bea",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-philippines-p417/",
+      "source": "Fly4free.com",
+      "date": "2026-12-14T07:00:11+00:00",
+      "dateLabel": "14. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-philippines-p417/",
+      "firstSeen": "2026-12-14T08:00:46.684701+00:00",
+      "priceOrig": {
+        "amount": 417,
+        "cur": "GBP"
+      }
+    },
+    {
+      "title": "Lauda: Vídeň - Kypr - 900 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-14T06:00:00+00:00",
+      "dateLabel": "14. 12. 2026",
+      "price": 900,
+      "image": "",
+      "id": "814",
+      "firstSeen": "2026-12-14T08:00:46.684701+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Full-service flights from London to Bali, Indonesia 🌴 🥥 for £503",
       "summary": "Famous for its beautiful beaches, volcanic landscapes, Hindu temples and welcoming atmosphere, Bali is an excellent destination for both adventure and relaxation! Discover this stunning island with round-trip Xiamen Airlines flights to Denp",
@@ -3911,51 +3995,6 @@
       "id": "https://levnocestovani.cz/akcni-zajezdy/vanoce-u-rudeho-more-15-dni-v-egyptskem-marsa-alam-s-all-inclusive-a-odletem-z-prahy-za-17-790-kc?utm_source=rss&utm_medium=feed",
       "firstSeen": "2026-12-07T10:00:31.227145+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "Last-minute deal to Cape Verde 🏝️ Cheap full-service direct charter flights from Warsaw to Sal for €298",
-      "summary": "New last minute date is available now! Discover a tropical paradise in the Atlantic Ocean, where golden beaches, turquoise waters and spectacular volcanic landscapes await. Enter Air is offering discounted direct flights to the sun-soaked i",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-cape-verde-e298/",
-      "source": "Fly4free.com",
-      "date": "2026-12-07T08:00:46+00:00",
-      "dateLabel": "7. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-cape-verde-e298/",
-      "firstSeen": "2026-12-07T10:00:31.227145+00:00",
-      "priceOrig": {
-        "amount": 298,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Zimní letenky z Prahy do Japonska s Korean Air od 16 938 Kč",
-      "summary": "Rezervuj: přes náš vyhledávač Zavazadla: odbavený bágl do 23 kg + příručák Dostupnost: leden – březen 2027 Destinace a termíny: ostrov Honšú Ósaka za 16 938 Kč → Zobrazit kalendář Tokio za 16 872 Kč → Zobrazit kalendář Nagoja za 16 931 Kč →",
-      "url": "https://zaletsi.cz/akce/cele-japonsko-z-prahy-na-palube-korean-air/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-07T07:21:41+00:00",
-      "dateLabel": "7. 12. 2026",
-      "price": 16938,
-      "image": "",
-      "id": "https://zaletsi.cz/akce/cele-japonsko-z-prahy-na-palube-korean-air/",
-      "firstSeen": "2026-12-07T10:00:31.227145+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Cheap full-service flights from Brussels & Helsinki to Hong Kong from €438",
-      "summary": "Dreaming of an exciting escape to Asia? Juneyao Airlines offering discounted flights to Hong Kong currently available from just €438 return, making it a great opportunity to explore one of the world’s most fascinating cities without spendin",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-helsinki-to-hong-kong-e438/",
-      "source": "Fly4free.com",
-      "date": "2026-12-07T07:00:21+00:00",
-      "dateLabel": "7. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-helsinki-to-hong-kong-e438/",
-      "firstSeen": "2026-12-07T08:00:26.592344+00:00",
-      "priceOrig": {
-        "amount": 438,
-        "cur": "EUR"
-      }
     }
   ]
 }
