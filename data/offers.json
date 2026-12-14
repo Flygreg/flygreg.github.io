@@ -1,6 +1,77 @@
 {
-  "updated": "2026-12-14T16:00:29.172143+00:00",
+  "updated": "2026-12-14T18:00:27.197380+00:00",
   "offers": [
+    {
+      "title": "Konec roku u Rudého moře – 14 dní v Egyptě s All Inclusive za 27 190 Kč",
+      "summary": "Čtrnáct dní slunce, šnorchlování a odpočinku v Marsa Alam. Sváteční pobyt ve 4* resortu Protels Crystal Beach s odletem z Prahy a all inclusive za 27 190 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/konec-roku-u-rudeho-more-14-dni-v-egypte-s-all-inclusive-za-27-190-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-14T17:53:44+00:00",
+      "dateLabel": "14. 12. 2026",
+      "price": 27190,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/konec-roku-u-rudeho-more-14-dni-v-egypte-s-all-inclusive-za-27-190-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-14T18:00:27.197380+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "HIGH SEASON 🌴 🥥 B&B stay at 4* Krabi Maritime Resort in Thailand for €62/double",
+      "summary": "Hotel bargain for your tropical escape! Book a bed and breakfast stay at the 4* resort starting at only €62 per night.",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krabi-e62/",
+      "source": "Fly4free.com",
+      "date": "2026-12-14T17:00:39+00:00",
+      "dateLabel": "14. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krabi-e62/",
+      "firstSeen": "2026-12-14T18:00:27.197380+00:00",
+      "priceOrig": {
+        "amount": 62,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Týdenní Madeira přes Vánoční svátky z Prahy: 4* hotel se snídaní za 11 990 Kč",
+      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 18. – 25. prosinec 2026 Hotely: 4* Hotel Vila Gale Santa Cruz – snídaně | 11 990 Kč O akci Štědrý den v příjemném jarním počasí, uprostřed zelené příro",
+      "url": "https://zaletsi.cz/zajezdy/tydenni-madeira-pres-vanocni-svatky-z-prahy-4-hotel-se-snidani/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-14T16:03:36+00:00",
+      "dateLabel": "14. 12. 2026",
+      "price": 11990,
+      "image": "",
+      "id": "https://zaletsi.cz/zajezdy/tydenni-madeira-pres-vanocni-svatky-z-prahy-4-hotel-se-snidani/",
+      "firstSeen": "2026-12-14T18:00:27.197380+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Brazilian Summer 😎 🍹 Flights from many European cities to Sao Paulo from €565",
+      "summary": "Discover the vibrant culture and stunning landscapes of Brazil! Book discounted flights to Sao Paulo with Iberia or Latam (available only from Madrid) starting at only €565 for a round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-sao-paulo-e565/",
+      "source": "Fly4free.com",
+      "date": "2026-12-14T16:00:26+00:00",
+      "dateLabel": "14. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-sao-paulo-e565/",
+      "firstSeen": "2026-12-14T18:00:27.197380+00:00",
+      "priceOrig": {
+        "amount": 565,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Smartwings: Praha - Hurghada - 5 490 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-14T16:00:00+00:00",
+      "dateLabel": "14. 12. 2026",
+      "price": 5490,
+      "image": "",
+      "id": "817",
+      "firstSeen": "2026-12-14T18:00:27.197380+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Nový rok u oceánu za 17 490 Kč: Týden ve 4* hotelu na Tenerife s All Inclusive",
       "summary": "Oslavte Nový rok u oceánu! Týdenní silvestrovský zájezd na Tenerife z Prahy do 4* hotelu Fergus s all inclusive nyní jen za 17 490 Kč. Rezervujte včas!",
@@ -3906,64 +3977,6 @@
       "firstSeen": "2026-12-07T20:00:30.004056+00:00",
       "priceOrig": {
         "amount": 391,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "8 dní v tropickém ráji na Maledivách s přímým letem z Prahy a ubytováním ve 4* resortu za 34 990 Kč",
-      "summary": "Exotika bez přestupů! Zaleťte si z Prahy na Maledivy a prožijte 8 dní v kouzelném ostrovním resortu Fihalhohi s bělostnými plážemi za 34 990 Kč.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/8-dni-v-tropickem-raji-na-maledivach-s-primym-letem-z-prahy-a-ubytovanim-ve-4-resortu-za-34-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-07T17:51:51+00:00",
-      "dateLabel": "7. 12. 2026",
-      "price": 34990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/8-dni-v-tropickem-raji-na-maledivach-s-primym-letem-z-prahy-a-ubytovanim-ve-4-resortu-za-34-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-07T18:00:27.892328+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Barcelona city break 🥰 Stay at well-rated 4* Acta CITY47 Hotel for €69/double",
-      "summary": "Fantastic opportunity to discover Barcelona with this modern 4-star hotel stay from just €69 per double room. Wander through atmospheric streets, admire Gaudí’s spectacular architecture, relax with tapas and sangria, or spend your days expl",
-      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-barcelona-e69-2/",
-      "source": "Fly4free.com",
-      "date": "2026-12-07T17:30:28+00:00",
-      "dateLabel": "7. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-barcelona-e69-2/",
-      "firstSeen": "2026-12-07T18:00:27.892328+00:00",
-      "priceOrig": {
-        "amount": 69,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Beyond the beach: 10 European islands worth planning a trip around",
-      "summary": "See a lake that seems to hang above the Atlantic, sit down to a lunch cooked by volcanic heat, swim in pools formed by lava or watch the sun set beside a temple left unfinished more than 2,500 years ago. Europe’s islands can still surprise",
-      "url": "https://www.fly4free.com/news/beyond-the-beach-10-european-islands-worth-planning-a-trip-around/",
-      "source": "Fly4free.com",
-      "date": "2026-12-07T16:42:39+00:00",
-      "dateLabel": "7. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/news/beyond-the-beach-10-european-islands-worth-planning-a-trip-around/",
-      "firstSeen": "2026-12-07T18:00:27.892328+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "CHEAP 💥 Flights from Portugal or Italy to New York or Boston from €307",
-      "summary": "Check out these super cheap Aer Lingus deal several cities in Italy or Portugal to New York or Boston! Tickets available from €307 for a round trip!",
-      "url": "https://www.fly4free.com/flight-deals/europe/cheap-flights-to-new-york-or-boston/",
-      "source": "Fly4free.com",
-      "date": "2026-12-07T16:30:58+00:00",
-      "dateLabel": "7. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/cheap-flights-to-new-york-or-boston/",
-      "firstSeen": "2026-12-07T18:00:27.892328+00:00",
-      "priceOrig": {
-        "amount": 307,
         "cur": "EUR"
       }
     }
