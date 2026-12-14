@@ -1,6 +1,77 @@
 {
-  "updated": "2026-12-14T08:00:46.684701+00:00",
+  "updated": "2026-12-14T10:00:49.167686+00:00",
   "offers": [
+    {
+      "title": "EGYPT lodí po Nilu s letenkami z Prahy - 19 990 Kč",
+      "summary": "Akční zájezd s plavbou po řece Nil najdeme u Čedoku. V nabídce CK Čedok najdeme také plavby. Za zájezd se zpátečními letenkami z Prahy, plavbou po řece Nil s plnou penzí a návštěvou Egyptských chrámu, pobytem u moře v hotelu s all inclusive",
+      "url": "https://honzovyletenky.cz/egypt-lodi-po-nilu-s-letenkami-z-prahy/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-14T10:10:45+00:00",
+      "dateLabel": "14. 12. 2026",
+      "price": 19990,
+      "image": "",
+      "id": "https://honzovyletenky.cz/egypt-lodi-po-nilu-s-letenkami-z-prahy/",
+      "firstSeen": "2026-12-14T10:00:49.167686+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Excellent last-minute fares 💥 Full-service direct charter flights from several Polish cities to Zanzibar 🏝️ from €477",
+      "summary": "Check out these affordable Enter Air direct flights to the island of Zanzibar, Tanzania. Book tickets starting at €477 for a round trip!",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e477-2/",
+      "source": "Fly4free.com",
+      "date": "2026-12-14T09:45:41+00:00",
+      "dateLabel": "14. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e477-2/",
+      "firstSeen": "2026-12-14T10:00:49.167686+00:00",
+      "priceOrig": {
+        "amount": 477,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Vánoce v Karibiku: Týden v Dominikánské republice přímým letem z Prahy v 5* resortu s All Inclusive za 31 990 Kč",
+      "summary": "Prožijte vánoční svátky pod palmami u tyrkysového moře! Týdenní zájezd do Dominikánské republiky přímým letem z Prahy s all inclusive jen za 31 990 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/vanoce-v-karibiku-tyden-v-dominikanske-republice-primym-letem-z-prahy-v-5-resortu-s-all-inclusive-za-31-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-14T09:43:33+00:00",
+      "dateLabel": "14. 12. 2026",
+      "price": 31990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/vanoce-v-karibiku-tyden-v-dominikanske-republice-primym-letem-z-prahy-v-5-resortu-s-all-inclusive-za-31-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-14T10:00:49.167686+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "PEAK SEASON 🌴 🥥 2-in-1 flights from many European cities to Oman & Sri Lanka from €532",
+      "summary": "Two countries, one amazing adventure! Take advantage of this combination of low cost flights to Muscat and onwards to Colombo for only €532. Experience Oman's unique blend of traditional Arabian culture, dramatic deserts and coastal scenery",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-oman-sri-lanka-e548/",
+      "source": "Fly4free.com",
+      "date": "2026-12-14T09:00:38+00:00",
+      "dateLabel": "14. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-oman-sri-lanka-e548/",
+      "firstSeen": "2026-12-14T10:00:49.167686+00:00",
+      "priceOrig": {
+        "amount": 532,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Lednový relax na kapverdském ostrově Boa Vista s all-inclusive a vánoční slevou. Zájezd od 22 390 Kč",
+      "summary": "Pokud už teď přemýšlíte, kam v lednu utéct za teplem, mrkněte na aktuální nabídku cestovních kanceláří EXIM tours a Fischer. Díky vánoční slevě vás týden na kapverdském ostrově Boa Vista v pětihvězdičkovém resortu vyjde na 22 390 Kč na osob",
+      "url": "https://www.cestujlevne.com/akcni-letenky/lednovy-relax-na-kapverdskem-ostrove-boa-vista-s-all-inclusive-a-vanocni-slevou",
+      "source": "CestujLevne.com",
+      "date": "2026-12-14T08:49:05+00:00",
+      "dateLabel": "14. 12. 2026",
+      "price": 22390,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/lednovy-relax-na-kapverdskem-ostrove-boa-vista-s-all-inclusive-a-vanocni-slevou",
+      "firstSeen": "2026-12-14T10:00:49.167686+00:00",
+      "priceOrig": null
+    },
     {
       "title": "THAILAND’S PEAK SEASON 🌴 Cheap full-service flights from Brussels to Phuket & Bangkok from €508. Open-jaw for €526",
       "summary": "Escape to the tropical wonders of Thailand with these discounted Juneyao Airlines flights from Belgium from €508 for a round trip!",
@@ -3909,90 +3980,6 @@
       "price": 7990,
       "image": "",
       "id": "https://honzovyletenky.cz/4-all-inclusive-egypt/",
-      "firstSeen": "2026-12-07T10:00:31.227145+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Good deal 😎 ✌️ Full-service flights from London to Zimbabwe for £568",
-      "summary": "Uganda Airlines are offering affordable flights from the UK to Harare with rates starting at £568 for a round trip!",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-zimbabwe-p568/",
-      "source": "Fly4free.com",
-      "date": "2026-12-07T10:00:46+00:00",
-      "dateLabel": "7. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-zimbabwe-p568/",
-      "firstSeen": "2026-12-07T12:00:32.162775+00:00",
-      "priceOrig": {
-        "amount": 568,
-        "cur": "GBP"
-      }
-    },
-    {
-      "title": "Řím, Itálie – letenky z Prahy za 1145 Kč",
-      "summary": "Z Prahy do Říma vás Ryanair dostane od 1 145 Kč, Wizz Air pak nabízí termíny od 1 853 Kč. Řím je jedno z těch měst, kde si připadáte trochu jako v živé učebnici dějepisu – jenže místo tichých síní tu kolem Kolosea projíždějí skútry, před Pa",
-      "url": "https://www.levneletenkyzprahy.cz/2781_rim,-italie-–-letenky-z-prahy-za-1145-kc",
-      "source": "Levné letenky z Prahy",
-      "date": "2026-12-07T09:45:14+00:00",
-      "dateLabel": "7. 12. 2026",
-      "price": 1145,
-      "image": "",
-      "id": "https://www.levneletenkyzprahy.cz/2781_rim,-italie-–-letenky-z-prahy-za-1145-kc",
-      "firstSeen": "2026-12-07T10:00:31.227145+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Cheap holiday in Phuket, Thailand for €623 p.p. 😎 🍹Flights from Prague + 10-night stay at well-rated 4* hotel",
-      "summary": "Jump at the chance to book a budget-friendly holiday in Thailand! The price includes discounted Air Arabia flights and accommodation at the highly rated 4* hotel for €623 per person (based on 2 people sharing).",
-      "url": "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e623/",
-      "source": "Fly4free.com",
-      "date": "2026-12-07T09:00:46+00:00",
-      "dateLabel": "7. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e623/",
-      "firstSeen": "2026-12-07T10:00:31.227145+00:00",
-      "priceOrig": {
-        "amount": 623,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Za sluncem a písečnými dunami na Gran Canarii s all-inclusive. Zájezd od 13 490 Kč",
-      "summary": "Za trochou sluníčka se můžete už tuto středu vydat na Gran Canarii s CK Čedok. Týdenní last minute zájezd s all-inclusive a odletem z Prahy pořídíte za parádních 13 490 Kč na osobu.",
-      "url": "https://www.cestujlevne.com/akcni-letenky/za-sluncem-a-pisecnymi-dunami-na-gran-canarii-s-all-inclusive",
-      "source": "CestujLevne.com",
-      "date": "2026-12-07T08:23:58+00:00",
-      "dateLabel": "7. 12. 2026",
-      "price": 13490,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/za-sluncem-a-pisecnymi-dunami-na-gran-canarii-s-all-inclusive",
-      "firstSeen": "2026-12-07T10:00:31.227145+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Levně z Prahy do ŘÍMA - 854 Kč",
-      "summary": "Za výhodnou cenu jsou dostupné letenky do italské metropole. Zpáteční letenky z Prahy do Říma pořídíme už za 854 Kč. Nejvýhodnější letenky jsou dostupné na lednové termíny 2027 a to na kratší i delší termíny. Za nejnižší cenu jsou obvykle v",
-      "url": "https://honzovyletenky.cz/levne-z-prahy-do-rima-7/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-07T08:08:24+00:00",
-      "dateLabel": "7. 12. 2026",
-      "price": 854,
-      "image": "",
-      "id": "https://honzovyletenky.cz/levne-z-prahy-do-rima-7/",
-      "firstSeen": "2026-12-07T08:00:26.592344+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Vánoce u Rudého moře: 15 dní v egyptském Marsa Alam s All Inclusive a odletem z Prahy za 17 790 Kč",
-      "summary": "Užijte si Vánoce u Rudého moře. Čeká vás 14 nocí v hotelu Wadi Lahmy v egyptském Marsa Alam s all inclusive a odletem z Prahy za 17 790 Kč na osobu.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/vanoce-u-rudeho-more-15-dni-v-egyptskem-marsa-alam-s-all-inclusive-a-odletem-z-prahy-za-17-790-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-07T08:07:21+00:00",
-      "dateLabel": "7. 12. 2026",
-      "price": 17790,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/vanoce-u-rudeho-more-15-dni-v-egyptskem-marsa-alam-s-all-inclusive-a-odletem-z-prahy-za-17-790-kc?utm_source=rss&utm_medium=feed",
       "firstSeen": "2026-12-07T10:00:31.227145+00:00",
       "priceOrig": null
     }
