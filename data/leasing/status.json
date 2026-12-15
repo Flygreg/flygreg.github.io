@@ -1,25 +1,62 @@
 {
- "updated": "2026-12-15T08:05:31Z",
+ "updated": "2026-12-15T10:00:29Z",
  "sources": [
   {
    "name": "Cartop",
-   "ok": false,
+   "ok": true,
    "complete": false,
-   "pages": 1,
-   "cards": 0,
+   "pages": 7,
+   "cards": 63,
    "noPrice": 0,
-   "requests": 2,
-   "note": "strana 1: web vrací kontrolu robota (bot ochrana), stahování zastaveno, nabídek může být víc než stažených",
-   "pageLog": [],
+   "requests": 8,
+   "note": "strana 7: web vrací kontrolu robota (bot ochrana), stahování zastaveno, nabídek může být víc než stažených",
+   "pageLog": [
+    [
+     1,
+     840824,
+     13,
+     13
+    ],
+    [
+     2,
+     810320,
+     13,
+     10
+    ],
+    [
+     3,
+     800787,
+     13,
+     10
+    ],
+    [
+     4,
+     808905,
+     13,
+     10
+    ],
+    [
+     5,
+     810641,
+     13,
+     10
+    ],
+    [
+     6,
+     814481,
+     13,
+     10
+    ]
+   ],
    "robots": "robots.txt přečten",
-   "blocked": 1
+   "blocked": 7
   },
   {
    "name": "Carhunt",
    "ok": true,
    "complete": false,
    "pages": 26,
-   "cards": 231,
+   "cards": 230,
    "noPrice": 0,
    "requests": 27,
    "note": "dosažen strop počtu stran",
@@ -98,7 +135,7 @@
     ],
     [
      13,
-     239834,
+     239840,
      9,
      9
     ],
@@ -122,63 +159,63 @@
     ],
     [
      17,
-     241018,
+     240747,
      9,
      9
     ],
     [
      18,
-     241515,
+     241497,
      9,
      9
     ],
     [
      19,
-     240487,
+     240466,
      9,
      9
     ],
     [
      20,
-     240160,
+     240205,
      9,
      9
     ],
     [
      21,
-     240163,
+     240184,
      9,
      9
     ],
     [
      22,
-     240368,
+     240334,
      9,
      9
     ],
     [
      23,
-     240266,
+     240269,
      9,
      9
     ],
     [
      24,
-     240687,
+     240568,
      9,
      9
     ],
     [
      25,
-     240073,
+     240173,
      9,
      9
     ],
     [
      26,
-     231776,
-     6,
-     6
+     229318,
+     5,
+     5
     ]
    ],
    "robots": "robots.txt přečten"
@@ -241,7 +278,7 @@
    "ok": true,
    "complete": true,
    "pages": 3,
-   "cards": 77,
+   "cards": 76,
    "noPrice": 0,
    "requests": 4,
    "note": "",
@@ -252,7 +289,7 @@
     ],
     [
      2,
-     27
+     26
     ],
     [
      3,
@@ -261,7 +298,7 @@
    ],
    "robots": "robots.txt přečten",
    "types": {
-    "Car": 77
+    "Car": 76
    }
   },
   {
