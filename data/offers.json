@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-15T20:00:25.928095+00:00",
+  "updated": "2026-12-15T22:00:26.486848+00:00",
   "offers": [
+    {
+      "title": "🌊 4-star Malta stay with infinity pool, spa & panoramic Mellieħa views for €36/double",
+      "summary": "If you want a Malta hotel that combines resort-style facilities with a more atmospheric village setting, this is a particularly nice option. Set on the hillside in Mellieħa, the hotel overlooks the village, Mellieħa Bay and, in the distance",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-spa-hotel-in-malta-e36/",
+      "source": "Fly4free.com",
+      "date": "2026-12-15T21:00:37+00:00",
+      "dateLabel": "15. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/4-star-spa-hotel-in-malta-e36/",
+      "firstSeen": "2026-12-15T22:00:26.486848+00:00",
+      "priceOrig": {
+        "amount": 36,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "🇹🇭 Cheap full-service flights from Dublin to Bangkok, Thailand for €454",
+      "summary": "Hainan Airlines are offering great fares on flights to Thailand from Dublin! Book your tickets starting at only €454 for a round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-bangkok-e454/",
+      "source": "Fly4free.com",
+      "date": "2026-12-15T20:00:56+00:00",
+      "dateLabel": "15. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-bangkok-e454/",
+      "firstSeen": "2026-12-15T22:00:26.486848+00:00",
+      "priceOrig": {
+        "amount": 454,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Akční NEW YORK z Prahy - 7 975 Kč",
       "summary": "V nabídce Condora najdeme opět ty nejlevnější letenky do New Yorku. Zpáteční letenky z Prahy do New Yorku pořídíme už za 7 975 Kč. Nejlevnější letenky jsou dostupné na delší termín vhodný na procestování východního pobřeží od 15.1.2027 do 2",
@@ -3973,64 +4005,6 @@
       "id": "799",
       "firstSeen": "2026-12-09T08:00:25.545722+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "Why travel could become more expensive in 2027: 10 compelling reasons",
-      "summary": "Aircraft shortages, rising aviation and tourist taxes, new environmental levies and paid entry authorisations. In 2027, travellers could face higher costs at almost every stage of their journey – from booking flights to paying for accommoda",
-      "url": "https://www.fly4free.com/news/why-travel-could-become-more-expensive-in-2027/",
-      "source": "Fly4free.com",
-      "date": "2026-12-08T21:31:49+00:00",
-      "dateLabel": "8. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/news/why-travel-could-become-more-expensive-in-2027/",
-      "firstSeen": "2026-12-08T22:00:26.836804+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "16 dní v Dominikáně přes Vánoce s All Inclusive a přímým letem z Prahy za 42 990 Kč",
-      "summary": "Prožijte Vánoce v Punta Caně. Čeká vás 16 dní v 5* resortu u pláže s all inclusive a přímým letem z Prahy za 42 990 Kč na osobu.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/16-dni-v-dominikane-pres-vanoce-s-all-inclusive-a-primym-letem-z-prahy-za-42-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-08T21:14:13+00:00",
-      "dateLabel": "8. 12. 2026",
-      "price": 42990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/16-dni-v-dominikane-pres-vanoce-s-all-inclusive-a-primym-letem-z-prahy-za-42-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-08T22:00:26.836804+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "🌿 4-star historic Madeira hideaway with panoramic Funchal views for €85/double with breakfast and pool",
-      "summary": "If you’d rather stay somewhere that feels unmistakably Madeiran than in a conventional resort, this is a particularly atmospheric choice. Set high in Monte above Funchal, the property combines a historic manor-house setting, mature tropical",
-      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-madeira-e85/",
-      "source": "Fly4free.com",
-      "date": "2026-12-08T21:00:01+00:00",
-      "dateLabel": "8. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-madeira-e85/",
-      "firstSeen": "2026-12-08T22:00:26.836804+00:00",
-      "priceOrig": {
-        "amount": 85,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "🔥Macau + Bangkok + one of Thailand’s most beautiful quiet islands from London for only £509 with flights and transfers",
-      "summary": "This 19-night itinerary from London combines the heritage and futuristic skyline of Macau, the temples and street-food energy of Bangkok, and a long tropical escape on one of Thailand’s quieter islands. And the timing works especially well",
-      "url": "https://www.fly4free.com/flight-deals/europe/macau-bangkok-island-p509/",
-      "source": "Fly4free.com",
-      "date": "2026-12-08T20:00:50+00:00",
-      "dateLabel": "8. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/macau-bangkok-island-p509/",
-      "firstSeen": "2026-12-08T22:00:26.836804+00:00",
-      "priceOrig": {
-        "amount": 509,
-        "cur": "GBP"
-      }
     }
   ]
 }
