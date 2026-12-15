@@ -1,62 +1,25 @@
 {
- "updated": "2026-12-15T08:00:29Z",
+ "updated": "2026-12-15T08:05:31Z",
  "sources": [
   {
    "name": "Cartop",
-   "ok": true,
+   "ok": false,
    "complete": false,
-   "pages": 7,
-   "cards": 63,
+   "pages": 1,
+   "cards": 0,
    "noPrice": 0,
-   "requests": 8,
-   "note": "strana 7: web vrací kontrolu robota (bot ochrana), stahování zastaveno, nabídek může být víc než stažených",
-   "pageLog": [
-    [
-     1,
-     840824,
-     13,
-     13
-    ],
-    [
-     2,
-     810320,
-     13,
-     10
-    ],
-    [
-     3,
-     800597,
-     13,
-     10
-    ],
-    [
-     4,
-     808905,
-     13,
-     10
-    ],
-    [
-     5,
-     810684,
-     13,
-     10
-    ],
-    [
-     6,
-     814714,
-     13,
-     10
-    ]
-   ],
+   "requests": 2,
+   "note": "strana 1: web vrací kontrolu robota (bot ochrana), stahování zastaveno, nabídek může být víc než stažených",
+   "pageLog": [],
    "robots": "robots.txt přečten",
-   "blocked": 7
+   "blocked": 1
   },
   {
    "name": "Carhunt",
    "ok": true,
    "complete": false,
    "pages": 26,
-   "cards": 230,
+   "cards": 231,
    "noPrice": 0,
    "requests": 27,
    "note": "dosažen strop počtu stran",
@@ -111,9 +74,9 @@
     ],
     [
      9,
-     240367,
+     240243,
      9,
-     8
+     9
     ],
     [
      10,
@@ -319,7 +282,7 @@
     ],
     [
      2,
-     343275,
+     343302,
      12,
      12
     ],
@@ -331,61 +294,61 @@
     ],
     [
      4,
-     343895,
+     343922,
      12,
      12
     ],
     [
      5,
-     343627,
+     343654,
      12,
      12
     ],
     [
      6,
-     342612,
+     342639,
      12,
      12
     ],
     [
      7,
-     344132,
+     344159,
      12,
      12
     ],
     [
      8,
-     342947,
+     342974,
      12,
      11
     ],
     [
      9,
-     329736,
+     329763,
      12,
      12
     ],
     [
      10,
-     326799,
+     326826,
      12,
      11
     ],
     [
      11,
-     330548,
+     330575,
      12,
      12
     ],
     [
      12,
-     319554,
+     319581,
      8,
      8
     ],
     [
      13,
-     283076,
+     283103,
      0,
      0
     ]
