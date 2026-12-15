@@ -1,6 +1,77 @@
 {
-  "updated": "2026-12-15T08:00:24.746448+00:00",
+  "updated": "2026-12-15T10:00:27.404944+00:00",
   "offers": [
+    {
+      "title": "Levně na RHODOS",
+      "summary": "Levné letenky na Rhodos koupíme u Ryanair. Nejlevnější letenky z Prahy na jarní Rhodos pořídíme u Ryanair za 1 713 Kč. Za tuto nebo mírně vyšší cenu najdeme termíny v dubnu, ideální k procestování ostrova. V ceně základního tarifu od aeroli",
+      "url": "https://honzovyletenky.cz/levne-na-rhodos-4/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-15T10:08:12+00:00",
+      "dateLabel": "15. 12. 2026",
+      "price": 1713,
+      "image": "",
+      "id": "https://honzovyletenky.cz/levne-na-rhodos-4/",
+      "firstSeen": "2026-12-15T10:00:27.404944+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Off to South East Asia 😎 ✈️ Flights from the Baltic countries to Singapore from €536",
+      "summary": "Whether you’re traveling for the food, the architecture, or just the energy of a world-class city, Singapore delivers a perfect mix of modern innovation and rich cultural heritage. With this Finnair and KLM deals, you can fly from just €536",
+      "url": "https://www.fly4free.com/flight-deals/europe/klm-flights-from-riga-and-vilnius-to-singapore-e536/",
+      "source": "Fly4free.com",
+      "date": "2026-12-15T09:04:52+00:00",
+      "dateLabel": "15. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/klm-flights-from-riga-and-vilnius-to-singapore-e536/",
+      "firstSeen": "2026-12-15T10:00:27.404944+00:00",
+      "priceOrig": {
+        "amount": 536,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Buzz: Bratislava - Alicante - 880 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-15T09:00:00+00:00",
+      "dateLabel": "15. 12. 2026",
+      "price": 880,
+      "image": "",
+      "id": "820",
+      "firstSeen": "2026-12-15T10:00:27.404944+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Vánoce v Kambodži s all-inclusive v novém 5* resortu na ostrově Koh Rong. Zájezd od 37 990 Kč",
+      "summary": "Vánoce na bílé písečné pláži v Kambodži si letos můžete užít za 37 990 Kč na osobu. EXIM tours a Fischer za tuto cenu nabízejí týdenní pobyt s all-inclusive v pětihvězdičkovém hotelu The Bay Resort.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/vanoce-v-kambodzi-s-all-inclusive-v-novem-5-resortu-na-ostrove-koh-rong",
+      "source": "CestujLevne.com",
+      "date": "2026-12-15T08:41:52+00:00",
+      "dateLabel": "15. 12. 2026",
+      "price": 37990,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/vanoce-v-kambodzi-s-all-inclusive-v-novem-5-resortu-na-ostrove-koh-rong",
+      "firstSeen": "2026-12-15T10:00:27.404944+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Tropical escape to Sri Lanka 🌴 🐘 Flights from Prague to Colombo for €535",
+      "summary": "Experience pure paradise with these Air Arabia flights to Colombo starting at €535 return! Switch city life for sugar-soft sands, crystal-clear seas, and tropical serenity where you can unwind, adventure, and indulge in a truly unforgettabl",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-sri-lanka-e535/",
+      "source": "Fly4free.com",
+      "date": "2026-12-15T08:07:06+00:00",
+      "dateLabel": "15. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-sri-lanka-e535/",
+      "firstSeen": "2026-12-15T10:00:27.404944+00:00",
+      "priceOrig": {
+        "amount": 535,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Nejlevnější SICÍLIE z Prahy",
       "summary": "Za nejnižší cenu pořídíme letenky z Prahy na Sicílii. Zpáteční letenky z Prahy do Palerma pořídíme u aerolinky Ryanair už za 978 Kč. Nejlevnější letenky jsou dostupné na kratší a delší termíny v průběhu ledna 2027. V ceně nejvýhodnějšího ta",
@@ -3906,90 +3977,6 @@
       "firstSeen": "2026-12-08T12:00:29.650363+00:00",
       "priceOrig": {
         "amount": 445,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Víkend v Neapoli. Od 1 066 Kč.",
-      "summary": "Víkend v Neapoli od 1 066 Kč.",
-      "url": "https://www.obletsvet.cz/akcni-letenka/vikend-v-neapoli-zima",
-      "source": "Obletsvet.cz",
-      "date": "2026-12-08T09:43:01+00:00",
-      "dateLabel": "8. 12. 2026",
-      "price": 1066,
-      "image": "",
-      "id": "https://www.obletsvet.cz/akcni-letenka/vikend-v-neapoli-zima",
-      "firstSeen": "2026-12-08T12:00:29.650363+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "LOT direct flights from Warsaw to Chicago & New York from €521",
-      "summary": "Looking for a great flight deal to the USA? Now’s your chance to book non-stop flights from Warsaw to Chicago or New York (EWR and JFK) for just €521 round-trip!",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-chicago-and-new-york-e521/",
-      "source": "Fly4free.com",
-      "date": "2026-12-08T09:00:12+00:00",
-      "dateLabel": "8. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-chicago-and-new-york-e521/",
-      "firstSeen": "2026-12-08T10:00:28.618401+00:00",
-      "priceOrig": {
-        "amount": 521,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Mezi písečné duny a palmy na Fuerteventuru. Týden v krásném resortu s polopenzí. Zájezd od 11 990 Kč",
-      "summary": "Za necelých 12 tisíc korun můžete strávit týden na Fuerteventuře, a to rovnou v krásném čtyřhvězdičkovém resortu R2 Rio Calma s polopenzí.",
-      "url": "https://www.cestujlevne.com/akcni-letenky/mezi-pisecne-duny-a-palmy-na-fuerteventuru-tyden-v-krasnem-resortu-s-polopenzi",
-      "source": "CestujLevne.com",
-      "date": "2026-12-08T08:55:42+00:00",
-      "dateLabel": "8. 12. 2026",
-      "price": 11990,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/mezi-pisecne-duny-a-palmy-na-fuerteventuru-tyden-v-krasnem-resortu-s-polopenzi",
-      "firstSeen": "2026-12-08T10:00:28.618401+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Akční letenky do Peru – open-jaw s odletem z Prahy a návratem do Mnichova za 13 253 Kč",
-      "summary": "Rezervuj: přes náš vyhledávač Aerolinka: United Airlines Zavazadla: odbavený bágl do 23 kg i příruční zavazadlo v ceně (56 × 35 × 22 cm) Dostupnost: leden – květen 2027 Termíny za 13 253 Kč → Zobrazit kalendář Uvedená cena platí při použití",
-      "url": "https://zaletsi.cz/akce/akcni-letenky-do-peru-open-jaw-s-odletem-z-prahy-a-navratem-do-mnichova/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-08T08:33:44+00:00",
-      "dateLabel": "8. 12. 2026",
-      "price": 13253,
-      "image": "",
-      "id": "https://zaletsi.cz/akce/akcni-letenky-do-peru-open-jaw-s-odletem-z-prahy-a-navratem-do-mnichova/",
-      "firstSeen": "2026-12-08T10:00:28.618401+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Letenky do Košic, Slovensko z Prahy za 1247 Kč",
-      "summary": "Zpáteční letenka z Prahy do Košic vychází u Ryanairu na 1 247 Kč – za hodinový let je to cena, se kterou se těžko hádá. Smartwings nabízejí alternativu od 2 990 Kč, zato s případně širší nabídkou termínů. Košice jsou druhé největší slovensk",
-      "url": "https://www.levneletenkyzprahy.cz/2782_letenky-do-kosic,-slovensko-z-prahy-za-1247-kc",
-      "source": "Levné letenky z Prahy",
-      "date": "2026-12-08T08:13:15+00:00",
-      "dateLabel": "8. 12. 2026",
-      "price": 1247,
-      "image": "",
-      "id": "https://www.levneletenkyzprahy.cz/2782_letenky-do-kosic,-slovensko-z-prahy-za-1247-kc",
-      "firstSeen": "2026-12-08T08:00:27.537636+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Holiday in Hurghada, Egypt for €345 p.p. 🌊 🐠 Flights from Budapest + 7-night All Inclusive stay at well-rated 4* resort",
-      "summary": "Plan a winter escape to sunny Red Sea coasts! Book direct Wizz Air flights and a stay at the 4* resort with all meals and drinks included from only €345 per person (based on 2 people sharing).",
-      "url": "https://www.fly4free.com/flight-deals/europe/holiday-in-hurghada-from-budapest-e345/",
-      "source": "Fly4free.com",
-      "date": "2026-12-08T08:00:26+00:00",
-      "dateLabel": "8. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-hurghada-from-budapest-e345/",
-      "firstSeen": "2026-12-08T08:00:27.537636+00:00",
-      "priceOrig": {
-        "amount": 345,
         "cur": "EUR"
       }
     }
