@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:00:25Z",
+ "updated": "2026-12-15T06:00:29Z",
  "sources": [
   {
    "name": "Cartop",
@@ -13,7 +13,7 @@
    "pageLog": [
     [
      1,
-     840591,
+     840824,
      13,
      13
     ],
@@ -31,7 +31,7 @@
     ],
     [
      4,
-     809138,
+     808905,
      13,
      10
     ],
@@ -43,7 +43,7 @@
     ],
     [
      6,
-     814671,
+     814714,
      13,
      10
     ]
@@ -105,13 +105,13 @@
     ],
     [
      8,
-     240119,
+     240243,
      9,
      9
     ],
     [
      9,
-     240367,
+     240243,
      9,
      9
     ],
@@ -275,31 +275,14 @@
   },
   {
    "name": "Birne",
-   "ok": true,
-   "complete": true,
-   "pages": 3,
-   "cards": 77,
+   "ok": false,
+   "complete": false,
+   "pages": 0,
+   "cards": 0,
    "noPrice": 0,
-   "requests": 4,
-   "note": "",
-   "pageLog": [
-    [
-     1,
-     50
-    ],
-    [
-     2,
-     27
-    ],
-    [
-     3,
-     0
-    ]
-   ],
-   "robots": "robots.txt přečten",
-   "types": {
-    "Car": 77
-   }
+   "requests": 1,
+   "note": "robots.txt nelze přečíst (HTTP 503), zdroj vynechán",
+   "pageLog": []
   },
   {
    "name": "IN LEASE",
@@ -313,7 +296,7 @@
    "pageLog": [
     [
      1,
-     346367,
+     345431,
      12,
      12
     ],
