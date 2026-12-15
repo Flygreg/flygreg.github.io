@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-15T16:00:32.037231+00:00",
+  "updated": "2026-12-15T18:00:29.091566+00:00",
   "offers": [
+    {
+      "title": "Na týden na Madeiru přes Vánoce za 10 590 Kč se snídaní ve skvěle hodnoceném 4* hotelu",
+      "summary": "Vánoční zájezd na Madeiru z Prahy za 10 590 Kč. Čedok nabízí týden ve 4* hotelu Vila Galé Santa Cruz se snídaní a možnostmi výletů po ostrově – více v článku.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/na-tyden-na-madeiru-pres-vanoce-za-10-590-kc-se-snidani-ve-skvele-hodnocenem-4-hotelu?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-15T17:13:32+00:00",
+      "dateLabel": "15. 12. 2026",
+      "price": 10590,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/na-tyden-na-madeiru-pres-vanoce-za-10-590-kc-se-snidani-ve-skvele-hodnocenem-4-hotelu?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-15T18:00:29.091566+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "🔥 Japan & South Korea from €425 return! Full-service flights from Athens",
+      "summary": "This is a seriously attractive fare for a long-haul Asia trip. Full-service return flights from Athens to Japan and South Korea start from just €425, making both destinations surprisingly accessible — whether you want to focus on one countr",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-athens-to-japan-south-korea-e425/",
+      "source": "Fly4free.com",
+      "date": "2026-12-15T16:30:12+00:00",
+      "dateLabel": "15. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-athens-to-japan-south-korea-e425/",
+      "firstSeen": "2026-12-15T18:00:29.091566+00:00",
+      "priceOrig": {
+        "amount": 425,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Zimní ATÉNY za poznávačkou na prodloužené víkendy",
       "summary": "Za výhodnou cenu pořídíme letenky do řeckého hlavního města. Akční letenky z Bratislavy do Atén pořídíme za 45 EUR, tedy asi 1 130 Kč. Cena je navíc stejná pro všechny i bez klubu. Tuto nebo mírně vyšší cenu najdeme u termínů v lednu a únor",
@@ -3986,61 +4015,6 @@
         "amount": 467,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Egypt přes Vánoce za 16 390 Kč – 15denní dovolená ve 4* resortu s All Inclusive",
-      "summary": "Vánoce u Rudého moře? Blue Style nabízí 15denní zájezd do Marsa Alam za 16 390 Kč včetně letenek z Prahy a All Inclusive. Zjistěte více a rezervujte si pobyt!",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/egypt-pres-vanoce-za-16-390-kc-15denni-dovolena-ve-4-resortu-s-all-inclusive?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-08T17:20:02+00:00",
-      "dateLabel": "8. 12. 2026",
-      "price": 16390,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/egypt-pres-vanoce-za-16-390-kc-15denni-dovolena-ve-4-resortu-s-all-inclusive?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-08T18:00:31.484463+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "🌎 South America from only €438! Open-jaw Lufthansa / United flights from Poland",
-      "summary": "This is a very interesting fare if you’re flexible with your departure and return cities. Flights start in Wrocław, Kraków, Poznań or Warsaw, but instead of returning to Poland, you fly back to Berlin, Vienna, Frankfurt or Munich. It’s stil",
-      "url": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-poland-to-south-america/",
-      "source": "Fly4free.com",
-      "date": "2026-12-08T17:00:29+00:00",
-      "dateLabel": "8. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-poland-to-south-america/",
-      "firstSeen": "2026-12-08T18:00:31.484463+00:00",
-      "priceOrig": {
-        "amount": 438,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Omán během ledna na týden s all inclusive. Od 19 990 Kč.",
-      "summary": "Omán během ledna na týden s all inclusive za 19 990 Kč.",
-      "url": "https://www.obletsvet.cz/akcni-letenka/oman-behem-ledna-na-tyden-s-all-inclusive",
-      "source": "Obletsvet.cz",
-      "date": "2026-12-08T16:38:40+00:00",
-      "dateLabel": "8. 12. 2026",
-      "price": 19990,
-      "image": "",
-      "id": "https://www.obletsvet.cz/akcni-letenka/oman-behem-ledna-na-tyden-s-all-inclusive",
-      "firstSeen": "2026-12-08T18:00:31.484463+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Levné letenky do BAKU - 1 180 Kč",
-      "summary": "V akci Wizz Air najdeme levné letenky do Ázerbájdžánu. Zpáteční letenky z Bratislavy do Baku jsou dostupné už za 47 EUR, tedy asi 1 180 Kč. Nejlevnější letenky jsou dostupné na lednové a únorové termíny, a to klidně na prodloužené víkendy.",
-      "url": "https://honzovyletenky.cz/levne-letenky-do-baku/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-08T16:01:01+00:00",
-      "dateLabel": "8. 12. 2026",
-      "price": 1180,
-      "image": "",
-      "id": "https://honzovyletenky.cz/levne-letenky-do-baku/",
-      "firstSeen": "2026-12-08T16:00:29.143774+00:00",
-      "priceOrig": null
     }
   ]
 }
