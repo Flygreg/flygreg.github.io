@@ -5,26 +5,25 @@
       "ok": true,
       "items": 10,
       "attempts": [
-        "FlightTipsFeedReader: HTTP 200, 115367 B"
+        "FlightTipsFeedReader: HTTP 200, 114623 B"
       ],
       "error": ""
     },
     {
       "name": "Levné letenky z Prahy",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 20,
       "attempts": [
-        "FlightTipsFeedReader: URLError: <urlopen error timed out>",
-        "browser: URLError: <urlopen error timed out>"
+        "FlightTipsFeedReader: HTTP 200, 15722 B"
       ],
-      "error": "URLError: <urlopen error timed out>"
+      "error": ""
     },
     {
       "name": "AkčníLetenky.com",
       "ok": true,
       "items": 60,
       "attempts": [
-        "FlightTipsFeedReader: HTTP 200, 177986 B"
+        "FlightTipsFeedReader: HTTP 200, 178193 B"
       ],
       "error": ""
     },
@@ -33,7 +32,7 @@
       "ok": true,
       "items": 10,
       "attempts": [
-        "FlightTipsFeedReader: HTTP 200, 13299 B"
+        "FlightTipsFeedReader: HTTP 200, 13018 B"
       ],
       "error": ""
     },
@@ -42,7 +41,7 @@
       "ok": true,
       "items": 20,
       "attempts": [
-        "FlightTipsFeedReader: HTTP 200, 45191 B"
+        "FlightTipsFeedReader: HTTP 200, 44142 B"
       ],
       "error": ""
     },
@@ -51,7 +50,7 @@
       "ok": true,
       "items": 50,
       "attempts": [
-        "FlightTipsFeedReader: HTTP 200, 68969 B"
+        "FlightTipsFeedReader: HTTP 200, 68717 B"
       ],
       "error": ""
     },
@@ -69,7 +68,7 @@
       "ok": true,
       "items": 50,
       "attempts": [
-        "FlightTipsFeedReader: HTTP 200, 52331 B"
+        "FlightTipsFeedReader: HTTP 200, 52348 B"
       ],
       "error": ""
     }
