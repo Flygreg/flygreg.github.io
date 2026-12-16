@@ -1,6 +1,90 @@
 {
-  "updated": "2026-12-16T08:00:27.606103+00:00",
+  "updated": "2026-12-16T10:00:28.130538+00:00",
   "offers": [
+    {
+      "title": "Týdenní zájezd na MADEIRU se snídaní",
+      "summary": "Levné zájezdy na Madeiru koupíme u Čedoku. CK Čedok nabízí levné zájezdy z Prahy na Madeiru. Za týdenní zájezd do 4* hotelu se snídaní zaplatíme 10 590 Kč, za 11 990 Kč pořídíme další zájezd do 3* hotelu s polopenzí. V ceně zájezdu je také",
+      "url": "https://honzovyletenky.cz/tydenni-zajezd-na-madeiru-se-snidani/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-16T10:02:17+00:00",
+      "dateLabel": "16. 12. 2026",
+      "price": 10590,
+      "image": "",
+      "id": "https://honzovyletenky.cz/tydenni-zajezd-na-madeiru-se-snidani/",
+      "firstSeen": "2026-12-16T10:00:28.130538+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Levně z Bratislavy do Maroka za sluncem a oceánem. Letenky od 1 497 Kč",
+      "summary": "Využijte aktuální akce Wizz Airu a naplánujte si dovolenou na marockém pobřeží Atlantiku. Zpáteční letenky z Bratislavy do Agadiru pořídíte na leden a únor za 61 EUR, členové WDC pak už za 45 EUR.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/levne-z-bratislavy-do-maroka-za-sluncem-a-oceanem",
+      "source": "CestujLevne.com",
+      "date": "2026-12-16T09:54:28+00:00",
+      "dateLabel": "16. 12. 2026",
+      "price": 1497,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/levne-z-bratislavy-do-maroka-za-sluncem-a-oceanem",
+      "firstSeen": "2026-12-16T10:00:28.130538+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Holiday in Fuerteventura for €362 p.p. 🏖️ Direct flights from Warsaw + 7-night stay at well-rated aparthotel",
+      "summary": "Great price for a sunny escape to the Canary Islands! Book cheap non-stop Wizz Air flights from Warsaw and secure your stay at the highly rated aparthotel for only €362 per person (based on 2 people sharing).",
+      "url": "https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-warsaw-e362/",
+      "source": "Fly4free.com",
+      "date": "2026-12-16T09:12:01+00:00",
+      "dateLabel": "16. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-warsaw-e362/",
+      "firstSeen": "2026-12-16T10:00:28.130538+00:00",
+      "priceOrig": {
+        "amount": 362,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Štědrý den v Egyptě: Týdenní dovolená z Prahy ve 4* resortu s All Inclusive za 14 190 Kč",
+      "summary": "Štědrý den na písečné pláži v Egyptě! Leťte na týden z Prahy do 4* resortu Protels Crystal Beach Resort s neomezeným all inclusive jen za 14 190 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/stedry-den-v-egypte-tydenni-dovolena-z-prahy-ve-4-resortu-s-all-inclusive-za-14-190-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-16T08:50:55+00:00",
+      "dateLabel": "16. 12. 2026",
+      "price": 14190,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/stedry-den-v-egypte-tydenni-dovolena-z-prahy-ve-4-resortu-s-all-inclusive-za-14-190-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-16T10:00:28.130538+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Od vánočního stromečku rovnou do Afriky – týden v Keni s all-inclusive z Ostravy. Zájezd od 25 990 Kč",
+      "summary": "Využijte volna mezi svátky a vyrazte za sluncem do Keni. U Čedoku se objevil parádní last minute v termínu 25. 12.–1. 1.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/od-vanocniho-stromecku-rovnou-do-afriky-tyden-v-keni-s-all-inclusive-z-ostravy",
+      "source": "CestujLevne.com",
+      "date": "2026-12-16T08:44:37+00:00",
+      "dateLabel": "16. 12. 2026",
+      "price": 25990,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/od-vanocniho-stromecku-rovnou-do-afriky-tyden-v-keni-s-all-inclusive-z-ostravy",
+      "firstSeen": "2026-12-16T10:00:28.130538+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Cheap flights from many European cities to New York 🗽 from €363",
+      "summary": "Icelandair is offering discounted flights to John F. Kennedy (JFK) and Newark Liberty (EWR) airports! Tickets available from only €363 for a round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-e399/",
+      "source": "Fly4free.com",
+      "date": "2026-12-16T08:15:01+00:00",
+      "dateLabel": "16. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-e399/",
+      "firstSeen": "2026-12-16T10:00:28.130538+00:00",
+      "priceOrig": {
+        "amount": 363,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "ŘÍM pod tisícovku - 911 Kč",
       "summary": "Za super cenu jsou v nabídce letenky do Říma od Wizz Air. Zpáteční letenky z Prahy do Říma (letiště Fiumicino) pořídíme už za 911 Kč. Nejlevnější letenky jsou dostupné pro členy klubu WDC, ostatní si připlatí asi 200 Kč na jednom směru. Ter",
@@ -12,6 +96,19 @@
       "image": "",
       "id": "https://honzovyletenky.cz/rim-pod-tisicovku-3/",
       "firstSeen": "2026-12-16T08:00:27.606103+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Jarní letenky na Balkán – Černá Hora z Bratislavy od 979 Kč",
+      "summary": "Rezervuj: přes náš vyhledávač nebo přímo na webu aerolinky Aerolinka: Wizz Air Zavazadla: malé příruční zavazadlo do 40 × 30 × 20 cm a 10 kg Dostupnost: duben – červen 2027 Termíny od 979 Kč: 1. 4. – 6. 4. → Zobrazit let 8. 4. – 13. 4. → Zo",
+      "url": "https://zaletsi.cz/akce/jarni-letenky-na-balkan-cerna-hora-z-bratislavy/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-16T08:01:36+00:00",
+      "dateLabel": "16. 12. 2026",
+      "price": 979,
+      "image": "",
+      "id": "https://zaletsi.cz/akce/jarni-letenky-na-balkan-cerna-hora-z-bratislavy/",
+      "firstSeen": "2026-12-16T10:00:28.130538+00:00",
       "priceOrig": null
     },
     {
@@ -3892,119 +3989,6 @@
       "id": "https://www.cestujlevne.com/akcni-letenky/za-krasami-zapadni-kanady-kvetnove-letenky-z-prahy-do-vancouveru",
       "firstSeen": "2026-12-09T12:00:29.759181+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "SUMMER ☀️ Austrian Airlines direct flights from Vienna to Chicago & Los Angeles from €537. Open-jaw for €571",
-      "summary": "Looking for a great flight deal to the USA? Now’s your chance to book non-stop flights to Chicago and Los Angeles from just €537 round-trip!",
-      "url": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-vienna-to-chicago-los-angeles-e537/",
-      "source": "Fly4free.com",
-      "date": "2026-12-09T10:00:02+00:00",
-      "dateLabel": "9. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-vienna-to-chicago-los-angeles-e537/",
-      "firstSeen": "2026-12-09T12:00:29.759181+00:00",
-      "priceOrig": {
-        "amount": 537,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Ryanair: Norimberk - Porto - 950 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-12-09T10:00:00+00:00",
-      "dateLabel": "9. 12. 2026",
-      "price": 950,
-      "image": "",
-      "id": "800",
-      "firstSeen": "2026-12-09T12:00:29.759181+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Za super cenu do NEW YORKU - 7 693 Kč",
-      "summary": "Hodně levné letenky do New Yorku koupíme u Condora. U aerolinky Condor najdeme levné letenky z Prahy do New Yorku. Nejlevnější zpáteční letenky pořídíme za 7 693 Kč, po cestě nás čeká jeden přestup ve Frankfurtu. Tento a několik dalších ter",
-      "url": "https://honzovyletenky.cz/za-super-cenu-do-new-yorku-2/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-09T09:50:45+00:00",
-      "dateLabel": "9. 12. 2026",
-      "price": 7693,
-      "image": "",
-      "id": "https://honzovyletenky.cz/za-super-cenu-do-new-yorku-2/",
-      "firstSeen": "2026-12-09T10:00:30.866306+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Adventure time in Africa 🤠 🇳🇦 Flights from many European cities to Namibia from €552",
-      "summary": "Pack your bags and prepare for the journey of a lifetime! Condor & FlySafair are offering affordable fares to Windhoek starting at €552 round trip. Explore the vast deserts, stunning wildlife, and unforgettable landscapes!",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-namibia-e552/",
-      "source": "Fly4free.com",
-      "date": "2026-12-09T09:00:01+00:00",
-      "dateLabel": "9. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-namibia-e552/",
-      "firstSeen": "2026-12-09T10:00:30.866306+00:00",
-      "priceOrig": {
-        "amount": 552,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Týden před Vánoci u moře v Keni s All Inclusive a odletem z Prahy za 19 990 Kč",
-      "summary": "Vyrazte před Vánoci do Keni. Čeká vás 7 nocí v Neptune Beach Resortu přímo u pláže Bamburi, all inclusive a odlet z Prahy za 19 990 Kč na osobu.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-pred-vanoci-u-more-v-keni-s-all-inclusive-a-odletem-z-prahy-za-19-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-09T08:55:33+00:00",
-      "dateLabel": "9. 12. 2026",
-      "price": 19990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-pred-vanoci-u-more-v-keni-s-all-inclusive-a-odletem-z-prahy-za-19-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-09T10:00:30.866306+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Lednové zájezdy do Ománu z Prahy: 4* hotel s all inclusive od 19 990 Kč",
-      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: leden 2026 Hotely: 4* Barcelo Mussanah Resort – all inclusive | od 21 990 Kč 19 990 Kč O akci EDIT 9.12.2026, 10:00: Cena zájezdů do hotelu Barcelo Mus",
-      "url": "https://zaletsi.cz/zajezdy/lednove-zajezdy-do-omanu-z-prahy-4-hotel-s-all-inclusive/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-09T08:50:23+00:00",
-      "dateLabel": "9. 12. 2026",
-      "price": 19990,
-      "image": "",
-      "id": "https://zaletsi.cz/zajezdy/lednove-zajezdy-do-omanu-z-prahy-4-hotel-s-all-inclusive/",
-      "firstSeen": "2026-12-09T10:00:30.866306+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Vánoce trochu jinak. Exotická Keňa s polopenzí z Ostravy. Zájezd od 24 990 Kč",
-      "summary": "Pokud přemýšlíte, že byste letošní Vánoce strávili někde v teple na pláži, mrkněte na aktuální nabídku Čedoku. Týden v Keni s polopenzí a odletem z Ostravy teď pořídíte za 24 990 Kč na osobu.",
-      "url": "https://www.cestujlevne.com/akcni-letenky/vanoce-trochu-jinak-exoticka-kena-s-polopenzi-z-ostravy",
-      "source": "CestujLevne.com",
-      "date": "2026-12-09T08:45:48+00:00",
-      "dateLabel": "9. 12. 2026",
-      "price": 24990,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/vanoce-trochu-jinak-exoticka-kena-s-polopenzi-z-ostravy",
-      "firstSeen": "2026-12-09T10:00:30.866306+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Cheap non-stop flights from Dusseldorf to Curaçao🦩 for €417",
-      "summary": "Trade grey skies for turquoise bays, warm Caribbean evenings and colorful waterfront streets. With discounted TUI and Corendon flights to Curaçao from €417 return, this is an easy way to turn winter into a proper tropical break.",
-      "url": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-dusseldorf-to-curacao-e417/",
-      "source": "Fly4free.com",
-      "date": "2026-12-09T08:00:40+00:00",
-      "dateLabel": "9. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-dusseldorf-to-curacao-e417/",
-      "firstSeen": "2026-12-09T10:00:30.866306+00:00",
-      "priceOrig": {
-        "amount": 417,
-        "cur": "EUR"
-      }
     }
   ]
 }
