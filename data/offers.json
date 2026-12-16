@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-16T18:57:54.104864+00:00",
+  "updated": "2026-12-16T20:00:28.828771+00:00",
   "offers": [
+    {
+      "title": "🌴🦁 Red Sea + African safari in one trip! Hurghada & Kenya from Budapest for €452 with direct flights",
+      "summary": "This itinerary combines two completely different holidays: start with a few easy days of Red Sea sunshine in Hurghada, then continue to Kenya for nine nights of city life, wildlife and proper safari experiences.",
+      "url": "https://www.fly4free.com/flight-deals/europe/budapest-to-kenya-and-hurghada/",
+      "source": "Fly4free.com",
+      "date": "2026-12-16T19:00:34+00:00",
+      "dateLabel": "16. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/budapest-to-kenya-and-hurghada/",
+      "firstSeen": "2026-12-16T20:00:28.828771+00:00",
+      "priceOrig": {
+        "amount": 452,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Air Arabia: Praha - Phuket - 12 289 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-16T19:00:00+00:00",
+      "dateLabel": "16. 12. 2026",
+      "price": 12289,
+      "image": "",
+      "id": "826",
+      "firstSeen": "2026-12-16T20:00:28.828771+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Dubnová Barcelona z Prahy. Od 1 801 Kč.",
       "summary": "Dubnová Barcelona z Prahy od 1 801 Kč.",
@@ -3901,22 +3930,6 @@
       "priceOrig": {
         "amount": 559,
         "cur": "EUR"
-      }
-    },
-    {
-      "title": "Cheap full-service direct flights from London to Chongqing, China for £457",
-      "summary": "Explore ancient culture, fiery cuisine, and breathtaking mountain views in one of China’s most vibrant cities! Tianjin Airlines are offering cheap flights to Chongqing starting at only £457 for a round trip.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-chongqing-p457/",
-      "source": "Fly4free.com",
-      "date": "2026-12-09T19:00:49+00:00",
-      "dateLabel": "9. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-chongqing-p457/",
-      "firstSeen": "2026-12-09T20:00:27.632979+00:00",
-      "priceOrig": {
-        "amount": 457,
-        "cur": "GBP"
       }
     }
   ]
