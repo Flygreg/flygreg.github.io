@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:00:30Z",
+ "updated": "2026-12-16T14:00:28Z",
  "sources": [
   {
    "name": "Cartop",
@@ -13,19 +13,19 @@
    "pageLog": [
     [
      1,
-     844225,
+     843769,
      13,
      13
     ],
     [
      2,
-     813721,
+     813911,
      13,
      10
     ],
     [
      3,
-     803955,
+     803775,
      13,
      10
     ],
@@ -43,7 +43,7 @@
     ],
     [
      6,
-     818115,
+     817882,
      13,
      10
     ]
@@ -55,11 +55,11 @@
    "name": "Carhunt",
    "ok": true,
    "complete": false,
-   "pages": 25,
-   "cards": 218,
+   "pages": 26,
+   "cards": 226,
    "noPrice": 0,
    "requests": 27,
-   "note": "https://carhunt.cz/nabidka-vozu/page/15/: TimeoutError dosažen strop počtu stran",
+   "note": "dosažen strop počtu stran",
    "pageLog": [
     [
      1,
@@ -135,7 +135,7 @@
     ],
     [
      13,
-     242927,
+     243282,
      9,
      9
     ],
@@ -143,41 +143,47 @@
      14,
      243594,
      9,
+     8
+    ],
+    [
+     15,
+     244331,
+     9,
      9
     ],
     [
      16,
-     243925,
+     243904,
      9,
      9
     ],
     [
      17,
-     244321,
+     244288,
      9,
      9
     ],
     [
      18,
-     244049,
+     243784,
      9,
      9
     ],
     [
      19,
-     243864,
+     243644,
      9,
      9
     ],
     [
      20,
-     243442,
+     243610,
      9,
      9
     ],
     [
      21,
-     243604,
+     243605,
      9,
      9
     ],
@@ -231,7 +237,7 @@
    "ok": true,
    "complete": true,
    "pages": 6,
-   "cards": 239,
+   "cards": 241,
    "noPrice": 4,
    "requests": 7,
    "note": "",
@@ -254,7 +260,7 @@
     ],
     [
      5,
-     39
+     41
     ],
     [
      6,
@@ -263,7 +269,7 @@
    ],
    "robots": "robots.txt přečten",
    "types": {
-    "Operativní leasing": 239
+    "Operativní leasing": 241
    },
    "unavailable": 4
   },
@@ -272,7 +278,7 @@
    "ok": true,
    "complete": true,
    "pages": 3,
-   "cards": 66,
+   "cards": 65,
    "noPrice": 0,
    "requests": 4,
    "note": "",
@@ -283,7 +289,7 @@
     ],
     [
      2,
-     16
+     15
     ],
     [
      3,
@@ -292,7 +298,7 @@
    ],
    "robots": "robots.txt přečten",
    "types": {
-    "Car": 66
+    "Car": 65
    }
   },
   {
