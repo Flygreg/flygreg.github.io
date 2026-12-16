@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-16T06:59:21.535060+00:00",
+  "updated": "2026-12-16T08:00:27.606103+00:00",
   "offers": [
+    {
+      "title": "ŘÍM pod tisícovku - 911 Kč",
+      "summary": "Za super cenu jsou v nabídce letenky do Říma od Wizz Air. Zpáteční letenky z Prahy do Říma (letiště Fiumicino) pořídíme už za 911 Kč. Nejlevnější letenky jsou dostupné pro členy klubu WDC, ostatní si připlatí asi 200 Kč na jednom směru. Ter",
+      "url": "https://honzovyletenky.cz/rim-pod-tisicovku-3/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-16T08:04:27+00:00",
+      "dateLabel": "16. 12. 2026",
+      "price": 911,
+      "image": "",
+      "id": "https://honzovyletenky.cz/rim-pod-tisicovku-3/",
+      "firstSeen": "2026-12-16T08:00:27.606103+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "HIGH SEASON ☀️ Full-service Lufthansa direct flights from Frankfurt to Malaysia for €624",
+      "summary": "Whether you crave the bustling streets of Kuala Lumpur, the beaches of Langkawi, or the rainforests of Borneo – your Southeast Asian adventure begins now. Lufthansa is offering discounted flights to Kuala Lumpur starting at €624 for a round",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-malaysia-e624/",
+      "source": "Fly4free.com",
+      "date": "2026-12-16T07:21:35+00:00",
+      "dateLabel": "16. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-malaysia-e624/",
+      "firstSeen": "2026-12-16T08:00:27.606103+00:00",
+      "priceOrig": {
+        "amount": 624,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Litva: Vilnius – letenky za 1468 Kč",
       "summary": "Z Prahy do Vilniusu letíte s Wizz Airem od 1 468 Kč – a to je na hlavní město Litvy cena, které se těžko odolává. Vilnius je místo, kde barokní staré město zapsané na seznam UNESCO plynule přechází do čtvrtí plných kaváren, street artu a re",
@@ -12,6 +41,19 @@
       "image": "",
       "id": "https://www.levneletenkyzprahy.cz/2790_litva:-vilnius-–-letenky-za-1468-kc",
       "firstSeen": "2026-12-16T06:59:21.535060+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Buzz: Bratislava - Barcelona - 910 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-16T07:00:00+00:00",
+      "dateLabel": "16. 12. 2026",
+      "price": 910,
+      "image": "",
+      "id": "822",
+      "firstSeen": "2026-12-16T08:00:27.606103+00:00",
       "priceOrig": null
     },
     {
@@ -134,7 +176,7 @@
       }
     },
     {
-      "title": "Zimní ATÉNY za poznávačkou na prodloužené víkendy",
+      "title": "Zimní ATÉNY za poznávačkou na prodloužené víkendy - 1 130 Kč",
       "summary": "Za výhodnou cenu pořídíme letenky do řeckého hlavního města. Akční letenky z Bratislavy do Atén pořídíme za 45 EUR, tedy asi 1 130 Kč. Cena je navíc stejná pro všechny i bez klubu. Tuto nebo mírně vyšší cenu najdeme u termínů v lednu a únor",
       "url": "https://honzovyletenky.cz/zimni-ateny-za-poznavackou-na-prodlouzene-vikendy/",
       "source": "Honzovy letenky",
@@ -241,7 +283,7 @@
       "priceOrig": null
     },
     {
-      "title": "Levné letenky do KATARU z Prahy",
+      "title": "Levné letenky do KATARU z Prahy - 3 945 Kč",
       "summary": "V dnešní akci pořídíme levné letenky do Dauhá. V nabídce aerolinky Pegasus najdeme levné letenky z Prahy do Dauhá v Kataru. Za zpáteční letenky zaplatíme 157 EUR, tedy asi 3 945 Kč. Po cestě nás čeká jeden přestup v Istanbule. Nejvýhodnější",
       "url": "https://honzovyletenky.cz/levne-letenky-do-kataru-z-prahy/",
       "source": "Honzovy letenky",
@@ -348,7 +390,7 @@
       "priceOrig": null
     },
     {
-      "title": "Silvestr na Krabi v 4* hotelu s polopenzí",
+      "title": "Silvestr na Krabi v 4* hotelu s polopenzí - 26 990 Kč",
       "summary": "Prožijte Nový rok pod palmami díky zájezdu od Čedoku. CK Čedok má ve své nabídce zájezd z Prahy na Krabi přes Silvestr. Za zájezd do 4* hotelu s polopenzí zaplatíme 26 990 Kč. V ceně zájezdu je odbavené zavazadlo a transfer na hotel. Časy l",
       "url": "https://honzovyletenky.cz/silvestr-na-krabi-v-4-hotelu-s-polopenzi/",
       "source": "Honzovy letenky",
@@ -455,7 +497,7 @@
       "priceOrig": null
     },
     {
-      "title": "Levně na RHODOS",
+      "title": "Levně na RHODOS - 1 713 Kč",
       "summary": "Levné letenky na Rhodos koupíme u Ryanair. Nejlevnější letenky z Prahy na jarní Rhodos pořídíme u Ryanair za 1 713 Kč. Za tuto nebo mírně vyšší cenu najdeme termíny v dubnu, ideální k procestování ostrova. V ceně základního tarifu od aeroli",
       "url": "https://honzovyletenky.cz/levne-na-rhodos-4/",
       "source": "Honzovy letenky",
@@ -3963,61 +4005,6 @@
         "amount": 417,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Levně do DUBLINU - 1 366 Kč",
-      "summary": "Levné letenky do Dublinu koupíme u Ryanair. V nabídce aerolinky Ryanair najdeme levné letenky z Prahy do Dublinu. Nejlevnější zpáteční letenky pořídíme za 1 366 Kč. Za tuto cenu pořídíme buď na týdenní a delší termíny v únoru, nebo krátké t",
-      "url": "https://honzovyletenky.cz/levne-do-dublinu-4/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-09T07:54:53+00:00",
-      "dateLabel": "9. 12. 2026",
-      "price": 1366,
-      "image": "",
-      "id": "https://honzovyletenky.cz/levne-do-dublinu-4/",
-      "firstSeen": "2026-12-09T08:00:25.545722+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Z Prahy do Benátek se Smartwings na víkendy i letní prázdniny za 2 996 Kč",
-      "summary": "Rezervuj: přes náš vyhledávač Aerolinka: Smartwings Zavazadla: příruční kufr do 55 × 40 × 23 cm (8 kg) Dostupnost: březen – srpen 2027 Termíny od 2 996 Kč → Zobrazit kalendář Uvedená cena platí při použití kódu „ZALETSI“ v posledním kroku r",
-      "url": "https://zaletsi.cz/akce/z-prahy-do-benatek-se-smartwings-na-vikendy-i-letni-prazdniny/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-09T07:54:38+00:00",
-      "dateLabel": "9. 12. 2026",
-      "price": 2996,
-      "image": "",
-      "id": "https://zaletsi.cz/akce/z-prahy-do-benatek-se-smartwings-na-vikendy-i-letni-prazdniny/",
-      "firstSeen": "2026-12-09T08:00:25.545722+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Last-minute holiday in Cape Verde for €801 p.p. 🌴 🥥 Cheap direct flights from Warsaw + 7-night All-Inclusive stay at 4* Melià resort",
-      "summary": "Exotic escape to the island of Sal! Book a stay at the highly rated hotel and non-stop Enter Air flights from Warsaw for just €801 per person (based on 2 people sharing).",
-      "url": "https://www.fly4free.com/flight-deals/europe/holiday-in-cape-verde-from-warsaw-e801/",
-      "source": "Fly4free.com",
-      "date": "2026-12-09T07:00:14+00:00",
-      "dateLabel": "9. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-cape-verde-from-warsaw-e801/",
-      "firstSeen": "2026-12-09T08:00:25.545722+00:00",
-      "priceOrig": {
-        "amount": 801,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Ryanair: Praha - Palermo - 975 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-12-09T07:00:00+00:00",
-      "dateLabel": "9. 12. 2026",
-      "price": 975,
-      "image": "",
-      "id": "799",
-      "firstSeen": "2026-12-09T08:00:25.545722+00:00",
-      "priceOrig": null
     }
   ]
 }
