@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-16T15:40:12Z",
+ "updated": "2026-12-16T16:00:27Z",
  "sources": [
   {
    "name": "Cartop",
    "ok": true,
    "complete": false,
    "pages": 7,
-   "cards": 64,
+   "cards": 63,
    "noPrice": 0,
    "requests": 8,
    "note": "strana 7: web vrací kontrolu robota (bot ochrana), stahování zastaveno, nabídek může být víc než stažených",
    "pageLog": [
     [
      1,
-     843769,
+     844974,
      13,
      13
     ],
     [
      2,
-     814703,
+     814470,
      13,
-     11
+     10
     ],
     [
      3,
@@ -31,19 +31,19 @@
     ],
     [
      4,
-     812539,
+     812832,
      13,
      10
     ],
     [
      5,
-     815067,
+     814791,
      13,
      10
     ],
     [
      6,
-     816955,
+     818864,
      13,
      10
     ]
@@ -56,7 +56,7 @@
    "ok": true,
    "complete": false,
    "pages": 26,
-   "cards": 227,
+   "cards": 226,
    "noPrice": 0,
    "requests": 27,
    "note": "dosažen strop počtu stran",
@@ -135,7 +135,7 @@
     ],
     [
      13,
-     243282,
+     242927,
      9,
      9
     ],
@@ -143,7 +143,7 @@
      14,
      243239,
      9,
-     9
+     8
     ],
     [
      15,
