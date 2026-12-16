@@ -1,6 +1,77 @@
 {
-  "updated": "2026-12-16T20:00:28.828771+00:00",
+  "updated": "2026-12-16T22:00:26.798851+00:00",
   "offers": [
+    {
+      "title": "✨ Recently renovated 4-star hotel in Milan — contemporary design in a historic palazzo for €87/double",
+      "summary": "If you’re looking for a fresh, design-focused base in Milan, this is a particularly interesting option. The property reopened in its current form in October 2026, bringing a completely renewed contemporary look to a historic Milanese buildi",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-milan-e87/",
+      "source": "Fly4free.com",
+      "date": "2026-12-16T21:00:23+00:00",
+      "dateLabel": "16. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-milan-e87/",
+      "firstSeen": "2026-12-16T22:00:26.798851+00:00",
+      "priceOrig": {
+        "amount": 87,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "11 dní na Kapverdách přes Silvestra s All Inclusive ve skvěle hodnoceném 4* resortu za 34 490 Kč",
+      "summary": "Přivítejte nový rok na pláži ostrova Sal. EXIM tours a Fischer nabízí 11denní zájezd na Kapverdy z Prahy, 4* resort u oceánu a All Inclusive. Více v článku.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/11-dni-na-kapverdach-pres-silvestra-s-all-inclusive-ve-skvele-hodnocenem-4-resortu-za-34-490-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-16T20:28:17+00:00",
+      "dateLabel": "16. 12. 2026",
+      "price": 34490,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/11-dni-na-kapverdach-pres-silvestra-s-all-inclusive-ve-skvele-hodnocenem-4-resortu-za-34-490-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-16T22:00:26.798851+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Belize to get its first-ever scheduled flights to Europe",
+      "summary": "Caribbean islands, one of the world’s largest coral reefs, ancient Maya cities and tropical rainforests – from next winter, European travellers will find it easier to reach this lesser-known Central American destination. German carrier Disc",
+      "url": "https://www.fly4free.com/flight-deals/europe/belize-to-get-its-first-ever-scheduled-flights-to-europe/",
+      "source": "Fly4free.com",
+      "date": "2026-12-16T20:02:21+00:00",
+      "dateLabel": "16. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/belize-to-get-its-first-ever-scheduled-flights-to-europe/",
+      "firstSeen": "2026-12-16T22:00:26.798851+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "🌊🐠 Maldives from €513 return! Etihad flights from several European cities",
+      "summary": "Swap city life for turquoise lagoons, white-sand beaches and some of the clearest water in the Indian Ocean. Etihad Airways is offering return flights to Malé from just €513, making the Maldives a very tempting option for a proper tropical",
+      "url": "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-maldives-e513/",
+      "source": "Fly4free.com",
+      "date": "2026-12-16T20:00:36+00:00",
+      "dateLabel": "16. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-maldives-e513/",
+      "firstSeen": "2026-12-16T22:00:26.798851+00:00",
+      "priceOrig": {
+        "amount": 513,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Fuerteventura na konci ledna s polopenzí. Od 14 590 Kč.",
+      "summary": "Fuerteventura na konci ledna s polopenzí za 14 590 Kč.",
+      "url": "https://www.obletsvet.cz/akcni-letenka/fuerteventura-na-konci-ledna-s-polopenzi",
+      "source": "Obletsvet.cz",
+      "date": "2026-12-16T19:49:09+00:00",
+      "dateLabel": "16. 12. 2026",
+      "price": 14590,
+      "image": "",
+      "id": "https://www.obletsvet.cz/akcni-letenka/fuerteventura-na-konci-ledna-s-polopenzi",
+      "firstSeen": "2026-12-16T22:00:26.798851+00:00",
+      "priceOrig": null
+    },
     {
       "title": "🌴🦁 Red Sea + African safari in one trip! Hurghada & Kenya from Budapest for €452 with direct flights",
       "summary": "This itinerary combines two completely different holidays: start with a few easy days of Red Sea sunshine in Hurghada, then continue to Kenya for nine nights of city life, wildlife and proper safari experiences.",
@@ -3873,64 +3944,6 @@
       "id": "803",
       "firstSeen": "2026-12-10T08:00:26.082368+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "Cheap flights from London to Calgary – gateway to amazing Banff National Park in Canada 🍁 from £356 or non-stop for £381",
-      "summary": "Admire the scenic landscapes of Western Canada! Air Canada is offering cheap airfares to Calgary starting at only £381 for a round trip.",
-      "url": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-calgary-p390/",
-      "source": "Fly4free.com",
-      "date": "2026-12-09T21:00:37+00:00",
-      "dateLabel": "9. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-calgary-p390/",
-      "firstSeen": "2026-12-09T22:00:27.365134+00:00",
-      "priceOrig": {
-        "amount": 356,
-        "cur": "GBP"
-      }
-    },
-    {
-      "title": "Last minute Tenerife na 15 dní za 19 990 Kč. 4* resort s All Inclusive a letenky z Prahy",
-      "summary": "Last minute zájezd na Kanárské ostrovy – Čedok nabízí 14 nocí ve 4* resortu s All Inclusive a letenkami z Prahy. Zbývá poslední volný pokoj. Zjistěte více.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/last-minute-tenerife-na-15-dni-za-19-990-kc-4-resort-s-all-inclusive-a-letenky-z-prahy?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-09T20:14:38+00:00",
-      "dateLabel": "9. 12. 2026",
-      "price": 19990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/last-minute-tenerife-na-15-dni-za-19-990-kc-4-resort-s-all-inclusive-a-letenky-z-prahy?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-09T21:10:59.304193+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Zanzibar na týden před Vánoci. Od 20 990 Kč.",
-      "summary": "Zanzibar na týden před Vánoci za 20 990 Kč.",
-      "url": "https://www.obletsvet.cz/akcni-letenka/zanzibar-na-tyden-pred-vanoci",
-      "source": "Obletsvet.cz",
-      "date": "2026-12-09T20:10:06+00:00",
-      "dateLabel": "9. 12. 2026",
-      "price": 20990,
-      "image": "",
-      "id": "https://www.obletsvet.cz/akcni-letenka/zanzibar-na-tyden-pred-vanoci",
-      "firstSeen": "2026-12-09T21:10:59.304193+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "PEAK SEASON 🌴 Turkish Airlines flights from major German cities to Malaysia from €559",
-      "summary": "Whether you crave the bustling streets of Kuala Lumpur, the beaches of Langkawi, or the rainforests of Borneo – your Southeast Asian adventure begins now. Turkish Airlines are offering discounted flights to Kuala Lumpur starting at €559 for",
-      "url": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-to-malaysia-e559/",
-      "source": "Fly4free.com",
-      "date": "2026-12-09T20:00:48+00:00",
-      "dateLabel": "9. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-to-malaysia-e559/",
-      "firstSeen": "2026-12-09T21:10:59.304193+00:00",
-      "priceOrig": {
-        "amount": 559,
-        "cur": "EUR"
-      }
     }
   ]
 }
