@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T18:00:25.436692+00:00",
+  "updated": "2026-12-17T20:00:28.413323+00:00",
   "offers": [
+    {
+      "title": "Full-service fligths from London to Xi’an (Terracotta Army), China for £424",
+      "summary": "Fly direct to Xi’an — home of the legendary Terracotta Army — for just £424 return! Enjoy full-service comfort as you journey to one of China’s most breathtaking historic cities.",
+      "url": "https://www.fly4free.com/flight-deals/europe/fligths-from-london-to-xian-p424/",
+      "source": "Fly4free.com",
+      "date": "2026-12-17T19:00:33+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/fligths-from-london-to-xian-p424/",
+      "firstSeen": "2026-12-17T20:00:28.413323+00:00",
+      "priceOrig": {
+        "amount": 424,
+        "cur": "GBP"
+      }
+    },
     {
       "title": "Bucharest Getaway 💕 Well-rated 4* hotel for €52/double",
       "summary": "Discover Bucharest, Romania’s charming capital, with a budget-friendly getaway at the well-rated 4-star Villa Boutique Lafayette for just €52 per double room! Known for its elegant architecture, lively cafés, beautiful parks and vibrant nig",
@@ -3942,38 +3958,6 @@
       "firstSeen": "2026-12-10T22:00:27.580166+00:00",
       "priceOrig": {
         "amount": 1298,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "PRICE DROP 💥 Cheap full-service flights from several European cities to Bali, Indonesia from €499",
-      "summary": "Escape to paradise without breaking the bank — discover stunning Bali with round-trip China Southern Airlines flights to Denpasar starting at just £497/€499. Your tropical adventure awaits!",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-bali-e499/",
-      "source": "Fly4free.com",
-      "date": "2026-12-10T19:18:57+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-bali-e499/",
-      "firstSeen": "2026-12-10T20:00:34.975069+00:00",
-      "priceOrig": {
-        "amount": 499,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Excellent deal to Mexico’s Pacific Coast 😎 ✌️ Full-service direct LOT charter flights from Poland to Puerto Vallarta for €511",
-      "summary": "LOT is offering great airfares from the UK to Mexico's Pacific Coast. Book your return flights to Puerto Vallarta from €511 for a round trip!",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-puerto-vallarta/",
-      "source": "Fly4free.com",
-      "date": "2026-12-10T18:22:23+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-puerto-vallarta/",
-      "firstSeen": "2026-12-10T20:00:34.975069+00:00",
-      "priceOrig": {
-        "amount": 511,
         "cur": "EUR"
       }
     }
