@@ -1,6 +1,90 @@
 {
-  "updated": "2026-12-17T12:00:30.976720+00:00",
+  "updated": "2026-12-17T14:00:32.626586+00:00",
   "offers": [
+    {
+      "title": "Dvě brazilské metropole během jedné cesty s odletem z Prahy a návratem do Německa či Rakouska. Letenky od 11 770 Kč",
+      "summary": "São Paulo i Rio de Janeiro můžete navštívit během jedné dovolené díky levným letenkám od United Airlines. Nejlevněji vychází kombinace s odletem z Prahy do São Paula a návratem z Ria de Janeira do Mnichova za 11 770 Kč.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/dve-brazilske-metropole-behem-jedne-cesty-s-odletem-z-prahy-a-navratem-do-nemecka-ci-rakouska",
+      "source": "CestujLevne.com",
+      "date": "2026-12-17T13:51:23+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": 11770,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/dve-brazilske-metropole-behem-jedne-cesty-s-odletem-z-prahy-a-navratem-do-nemecka-ci-rakouska",
+      "firstSeen": "2026-12-17T14:00:32.626586+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Winter escape in the UAE 😎 ☀️ Cheap full-service flights from Rome, Zurich & Vienna to Abu Dhabi from €281",
+      "summary": "Whether you're craving warm sunshine, luxury shopping, or stunning desert landscapes, Abu Dhabi is the perfect destination for your next adventure. Royal Jordanian is offering discounted flights to the UAE starting at only €281 for a round",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-rome-vienna-to-abu-dhabi-e281/",
+      "source": "Fly4free.com",
+      "date": "2026-12-17T13:00:05+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-rome-vienna-to-abu-dhabi-e281/",
+      "firstSeen": "2026-12-17T14:00:32.626586+00:00",
+      "priceOrig": {
+        "amount": 281,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Thailand will charge tourists to enter. Here’s how much, and when",
+      "summary": "Travelling to Thailand is set to become more expensive. The Thai government has approved a new tourist fee of 450 baht (around €12.40) per person. The fee will initially apply to tourists arriving by air before being extended to those enter",
+      "url": "https://www.fly4free.com/news/thailand-to-introduce-new-tourist-fee/",
+      "source": "Fly4free.com",
+      "date": "2026-12-17T12:48:36+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/news/thailand-to-introduce-new-tourist-fee/",
+      "firstSeen": "2026-12-17T14:00:32.626586+00:00",
+      "priceOrig": {
+        "amount": 12,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Fuerteventura na 8 dní z Prahy – pobyt na poloostrově Jandía s All Inclusive za 15 490 Kč",
+      "summary": "Užijte si jarní teploty na poloostrově Jandía. Osmidenní zájezd z Prahy na Fuerteventuru s programem all inclusive pořídíte za 15 490 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/fuerteventura-na-8-dni-z-prahy-pobyt-na-poloostrove-jandia-s-all-inclusive-za-15-490-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-17T12:47:32+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": 15490,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/fuerteventura-na-8-dni-z-prahy-pobyt-na-poloostrove-jandia-s-all-inclusive-za-15-490-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-17T14:00:32.626586+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Irák: Bagdád i Erbíl z Bratislavy a Prahy v akci Pegasus Airlines za 3 411 Kč",
+      "summary": "Rezervuj: přes náš vyhledávač Aerolinka: Pegasus Airlines Zavazadla: příruční zavazadlo pod sedadlo 40 × 30 × 15 cm Dostupnost: leden až březen 2027 Termíny: z Bratislavy Erbíl za 3 411 Kč: 13. 1. – 22. 1. → Zobrazit let 22. 1. – 31. 1. → Z",
+      "url": "https://zaletsi.cz/akce/irak-bagdad-i-erbil-z-bratislavy-a-prahy-v-akci-pegasus-airlines/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-17T12:44:49+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": 3411,
+      "image": "",
+      "id": "https://zaletsi.cz/akce/irak-bagdad-i-erbil-z-bratislavy-a-prahy-v-akci-pegasus-airlines/",
+      "firstSeen": "2026-12-17T14:00:32.626586+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Lednová dovolená na Madeiře: týden přímo u oceánu se snídaní. Zájezd od 9 790 Kč",
+      "summary": "Za méně než 10 tisíc korun můžete v lednu vyrazit objevovat krásy ostrova věčného jara. Čedok aktuálně nabízí týdenní zájezd na Madeiru za 9 790 Kč na osobu, a to včetně snídaně.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/lednova-dovolena-na-madeire-tyden-primo-u-oceanu-se-snidani",
+      "source": "CestujLevne.com",
+      "date": "2026-12-17T12:14:19+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": 9790,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/lednova-dovolena-na-madeire-tyden-primo-u-oceanu-se-snidani",
+      "firstSeen": "2026-12-17T14:00:32.626586+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Norwegian bude létat do BILLUNDU - 2 480 Kč",
       "summary": "Novou linku do Dánska otevře aerolinka Norwegian. V rezervačním systému aerolinky Norwegian se objevila nová linka z Prahy do Billundu v Dánsku. Do města známé hlavně svým Legolandem se začne létat od 3.6.2027 2x týdně, a to ve čtvrtky a ne",
@@ -13,6 +97,22 @@
       "id": "https://honzovyletenky.cz/norwegian-bude-letat-do-billundu/",
       "firstSeen": "2026-12-17T12:00:30.976720+00:00",
       "priceOrig": null
+    },
+    {
+      "title": "Top-rated 4🌟 Spark by Hilton Vienna Donaustadt for €63/double",
+      "summary": "Check out this bargain offer! If you plan to visit the capital of Austria consider booking a double room at the highly rated 4* hotel at a discounted price of only €63/night.",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e63-3/",
+      "source": "Fly4free.com",
+      "date": "2026-12-17T11:55:15+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e63-3/",
+      "firstSeen": "2026-12-17T14:00:32.626586+00:00",
+      "priceOrig": {
+        "amount": 63,
+        "cur": "EUR"
+      }
     },
     {
       "title": "Po Vánocích za sluncem do Egypta: Lednový týden z Prahy s All Inclusive v 5* resortu za 11 490 Kč",
@@ -3885,116 +3985,6 @@
       "image": "",
       "id": "https://honzovyletenky.cz/zimni-katanie-z-prahy/",
       "firstSeen": "2026-12-10T14:00:28.605774+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Vánoce v Karibiku: 5* resort v Dominikánské republice s All Inclusive a odletem z Prahy za 26 990 Kč",
-      "summary": "Stravte Vánoce v Karibiku! Týden v Dominikánské republice s odletem z Prahy (18.–25. 12.) v 5* resortu Melia Caribe Beach s All Inclusive za 26 990 Kč.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/vanoce-v-karibiku-5-resort-v-dominikanske-republice-s-all-inclusive-a-odletem-z-prahy-za-26-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-10T13:57:50+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 26990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/vanoce-v-karibiku-5-resort-v-dominikanske-republice-s-all-inclusive-a-odletem-z-prahy-za-26-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-10T14:00:28.605774+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Vánoce v exotice v pětihvězdičkovém resortu v Dominikáně s all-inclusive. Zájezd od 26 990 Kč",
-      "summary": "V nabídce cestovních kanceláří Exim Tours a Fischer se objevil parádní last minute zájezd do Dominikánské republiky.",
-      "url": "https://www.cestujlevne.com/akcni-letenky/vanoce-v-exotice-v-petihvezdickovem-resortu-v-dominikane-s-all-inclusive",
-      "source": "CestujLevne.com",
-      "date": "2026-12-10T13:49:49+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 26990,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/vanoce-v-exotice-v-petihvezdickovem-resortu-v-dominikane-s-all-inclusive",
-      "firstSeen": "2026-12-10T14:00:28.605774+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "HIGH SEASON 🌴 🥥 Full-service flights from Prague to the tropical island of Hainan, China for €550",
-      "summary": "Discover China like never before: fly SCAT Air to the tropical paradise of Hainan with full-service comfort—starting from just €550 return with checked bags included. Your next adventure awaits!",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-sanya-e550/",
-      "source": "Fly4free.com",
-      "date": "2026-12-10T13:42:15+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-sanya-e550/",
-      "firstSeen": "2026-12-10T14:00:28.605774+00:00",
-      "priceOrig": {
-        "amount": 550,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Na týden do Egypta ještě před Vánocemi za 8 890 Kč. 4* resort s All Inclusive",
-      "summary": "Týden v Egyptě pod 9 tisíc Kč? Čedok nabízí last minute zájezd z Prahy do 4* resortu u Rudého moře s All Inclusive a aquaparkem. Podívejte se na podrobnosti!",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/na-tyden-do-egypta-jeste-pred-vanocemi-za-8-890-kc-4-resort-s-all-inclusive?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-10T12:47:34+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 8890,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/na-tyden-do-egypta-jeste-pred-vanocemi-za-8-890-kc-4-resort-s-all-inclusive?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-10T14:00:28.605774+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Rome city break 🥰 🍝 B&B stay at 4* hotel near the Vatican for €69/double",
-      "summary": "A quiet residential setting, rooftop views toward St. Peter’s dome, a seasonal outdoor pool and breakfast included — all from just €69 per night. For Rome, that’s a very attractive combination if you want something more comfortable than a b",
-      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-rome-e69/",
-      "source": "Fly4free.com",
-      "date": "2026-12-10T12:46:30+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-rome-e69/",
-      "firstSeen": "2026-12-10T14:00:28.605774+00:00",
-      "priceOrig": {
-        "amount": 69,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Neapol a Amalfi: přímé lety z Bratislavy za pár kaček – od 855 Kč",
-      "summary": "Rezervuj: přes náš vyhledávač nebo přímo na webu aerolinky Aerolinka: Wizz Air Zavazadla: příruční zavazadlo do 40 × 30 × 20 cm Dostupnost: leden – březen 2027 Termíny od 855 Kč: 9. 1. – 12. 1. → Zobrazit let 14. 1. – 19. 1. → Zobrazit let",
-      "url": "https://zaletsi.cz/akce/neapol-a-amalfi-prime-lety-z-bratislavy-za-par-kacek/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-10T12:28:53+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 855,
-      "image": "",
-      "id": "https://zaletsi.cz/akce/neapol-a-amalfi-prime-lety-z-bratislavy-za-par-kacek/",
-      "firstSeen": "2026-12-10T14:00:28.605774+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Zimní dobrodružství na ostrově věčného jara. Letenky z Katovic na Madeiru. Letenky od 2 949 Kč",
-      "summary": "Pokud máte polské Katovice na dosah, máme pro vás tip, kam v lednu vyrazit za přírodou a příjemnějšími teplotami. Wizz Air v rámci aktuální akce nabízí zpáteční letenky na Madeiru za 537 PLN, členové WDC je pořídí za 457 PLN.",
-      "url": "https://www.cestujlevne.com/akcni-letenky/zimni-dobrodruzstvi-na-ostrove-vecneho-jara-letenky-z-katovic-na-madeiru",
-      "source": "CestujLevne.com",
-      "date": "2026-12-10T12:20:07+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 2949,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/zimni-dobrodruzstvi-na-ostrove-vecneho-jara-letenky-z-katovic-na-madeiru",
-      "firstSeen": "2026-12-10T14:00:28.605774+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Levně do KANADY z Prahy - 11 838 Kč",
-      "summary": "Levné letenky do Vancouveru najdeme u Condora. U aerolinky Condor najdeme levné letenky z Prahy do Vancouveru. Za zpáteční letenky zaplatíme 11 838 Kč. Po cestě máme jeden rychlý přestup ve Frankfurtu. Za tuto cenu najdeme letenky na spoust",
-      "url": "https://honzovyletenky.cz/levne-do-kanady-z-prahy/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-10T12:08:26+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 11838,
-      "image": "",
-      "id": "https://honzovyletenky.cz/levne-do-kanady-z-prahy/",
-      "firstSeen": "2026-12-10T12:00:28.732848+00:00",
       "priceOrig": null
     }
   ]
