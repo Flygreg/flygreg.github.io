@@ -1,6 +1,103 @@
 {
-  "updated": "2026-12-17T08:30:16.797474+00:00",
+  "updated": "2026-12-17T10:00:28.042343+00:00",
   "offers": [
+    {
+      "title": "Full-service flights from Budapest & Warsaw to Macau 🇲🇴 from €514",
+      "summary": "This fascinating destination blends Portuguese heritage with Chinese traditions, creating a unique atmosphere you won't find anywhere else in Asia. Book now these discounted China Eastern, China Southern, or Air China & Air Macau flights to",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-warsaw-to-macau-e514/",
+      "source": "Fly4free.com",
+      "date": "2026-12-17T10:00:07+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-warsaw-to-macau-e514/",
+      "firstSeen": "2026-12-17T10:00:28.042343+00:00",
+      "priceOrig": {
+        "amount": 514,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Norwegian zavádí novou linku z Prahy do Billundu k dánskému Legolandu. Letenky od 2 429 Kč",
+      "summary": "Praha po 3,5 letech opět získá přímou leteckou linku s dánským městem Billund. Na trase bude létat aerolinka Norwegian.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/norwegian-zavadi-novou-linku-z-prahy-do-billundu-k-danskemu-legolandu",
+      "source": "CestujLevne.com",
+      "date": "2026-12-17T09:58:04+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": 2429,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/norwegian-zavadi-novou-linku-z-prahy-do-billundu-k-danskemu-legolandu",
+      "firstSeen": "2026-12-17T10:00:28.042343+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "All inclusive KEŇA z Ostravy - 24 490 Kč",
+      "summary": "Levné zájezdy do Keni koupíme u Čedoku. U cestovní kanceláře Čedok najdeme levné zájezdy do Watamu v Keni. Za týdenní zájezd z Ostravy do 4* hotelu s all inclusive zaplatíme 24 490 Kč, další zájezd je o pár stovek dražší. Po cestě nás čeká",
+      "url": "https://honzovyletenky.cz/all-inclusive-kena-z-ostravy/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-17T09:46:30+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": 24490,
+      "image": "",
+      "id": "https://honzovyletenky.cz/all-inclusive-kena-z-ostravy/",
+      "firstSeen": "2026-12-17T10:00:28.042343+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Akční letenky do Ománu z Bratislavy i Prahy za 3 485 Kč",
+      "summary": "Rezervuj: přes náš vyhledávač Aerolinka: Pegasus Airlines Zavazadla: příruční zavazadlo pod sedadlo 40 × 30 × 15 cm Dostupnost: únor a březen 2027 Termíny: z Bratislavy za 3 485 Kč 7. 2. – 17. 2. → Zobrazit let 21. 2. – 28. 2. → Zobrazit le",
+      "url": "https://zaletsi.cz/akce/akcni-letenky-do-omanu-z-bratislavy-i-prahy/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-17T09:28:05+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": 3485,
+      "image": "",
+      "id": "https://zaletsi.cz/akce/akcni-letenky-do-omanu-z-bratislavy-i-prahy/",
+      "firstSeen": "2026-12-17T10:00:28.042343+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Alicante v únoru. Od 1 124 Kč.",
+      "summary": "Alicante v únoru o 1 124 Kč.",
+      "url": "https://www.obletsvet.cz/akcni-letenka/alicante-v-unoru",
+      "source": "Obletsvet.cz",
+      "date": "2026-12-17T09:19:53+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": 1124,
+      "image": "",
+      "id": "https://www.obletsvet.cz/akcni-letenka/alicante-v-unoru",
+      "firstSeen": "2026-12-17T10:00:28.042343+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Turkish Airlines flights from many European cities to Bangkok, Thailand from €518",
+      "summary": "Turkish Airlines are offering discounted flights to Thailand with checked bags included! Book tickets starting at only €518 for a round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-europe-to-bangkok-e518/",
+      "source": "Fly4free.com",
+      "date": "2026-12-17T09:00:14+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-europe-to-bangkok-e518/",
+      "firstSeen": "2026-12-17T10:00:28.042343+00:00",
+      "priceOrig": {
+        "amount": 518,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Austrian Airlines: Vídeň - Ibiza - 2 990 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-17T09:00:00+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": 2990,
+      "image": "",
+      "id": "828",
+      "firstSeen": "2026-12-17T10:00:28.042343+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Londýn, Anglie – akční letenky z Prahy za 1234 Kč, z Brna za 1020 Kč",
       "summary": "Z Prahy seženete letenku do Londýna s Ryanairem od 1 234 Kč, s Wizz Airem od 1 686 Kč nebo s easyJetem od 2 274 Kč. Z Brna i Ostravy Ryanair nabízí letenky dokonce od 1 020 Kč – za takovou cenu se prostě neváhá. Londýn je město, kde procház",
@@ -12,6 +109,19 @@
       "image": "",
       "id": "https://www.levneletenkyzprahy.cz/2791_londyn,-anglie-–-akcni-letenky-z-prahy-za-1234-kc,-z-brna-za-1020-kc",
       "firstSeen": "2026-12-17T08:00:32.780581+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "MEGA akce Pegasus Airlines: Omán, Emiráty i Egypt z Prahy a Bratislavy. Letenky od 3 062 Kč",
+      "summary": "Turecká nízkonákladová společnost Pegasus Airlines se dnes vytáhla s parádními cenami letenek. Levně se můžete vydat za poznáním Ománu, za sluncem do Emirátů nebo k egyptským pyramidám. Zajímavé ceny najdete i u letenek do iráckého Kurdistá",
+      "url": "https://www.cestujlevne.com/akcni-letenky/mega-akce-pegasus-airlines-oman-emiraty-i-egypt-z-prahy-a-bratislavy",
+      "source": "CestujLevne.com",
+      "date": "2026-12-17T08:56:06+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": 3062,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/mega-akce-pegasus-airlines-oman-emiraty-i-egypt-z-prahy-a-bratislavy",
+      "firstSeen": "2026-12-17T10:00:28.042343+00:00",
       "priceOrig": null
     },
     {
@@ -57,7 +167,7 @@
       }
     },
     {
-      "title": "HIGH SEASON ☀️ 🌊 Full-service flights from Amsterdam to Phuket, Thailand for €548",
+      "title": "HIGH SEASON ☀️ 🌊 Full-service flights from Amsterdam to Bangkok & Phuket, Thailand from €548",
       "summary": "Sun-soaked beaches, turquoise waters, and unforgettable adventures are just one flight away. Book now discounted China Southern Airlines & Air India flights to Thailand starting at €548 for a round trip - your dream getaway awaits!",
       "url": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-phuket-e548/",
       "source": "Fly4free.com",
@@ -3889,61 +3999,6 @@
         "amount": 521,
         "cur": "GBP"
       }
-    },
-    {
-      "title": "Před Vánoci do Thajska na týden do 5* plážového resortu v Khao Laku za 26 490 Kč s All Inclusive a odletem z Prahy",
-      "summary": "Vyrazte před Vánoci z Prahy do Thajska. Čeká vás týden v 5* plážovém resortu v Khao Laku se stravováním All Inclusive jen za 26 490 Kč. Zjistěte více!",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/pred-vanoci-do-thajska-na-tyden-do-5-plazoveho-resortu-v-khao-laku-za-26-490-kc-s-all-inclusive-a-odletem-z-prahy?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-10T09:48:01+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 26490,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/pred-vanoci-do-thajska-na-tyden-do-5-plazoveho-resortu-v-khao-laku-za-26-490-kc-s-all-inclusive-a-odletem-z-prahy?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-10T10:00:28.426699+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Sicílie během zimy z Prahy. Od 1 173 Kč.",
-      "summary": "Sicílie během zimy z Prahy od 1 173 Kč.",
-      "url": "https://www.obletsvet.cz/akcni-letenka/sicilie-behem-zimy-z-prahy",
-      "source": "Obletsvet.cz",
-      "date": "2026-12-10T09:25:32+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 1173,
-      "image": "",
-      "id": "https://www.obletsvet.cz/akcni-letenka/sicilie-behem-zimy-z-prahy",
-      "firstSeen": "2026-12-10T10:00:28.426699+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Holiday in Langkawi, Malaysia for €696 p.p. 🌴 🥥 Flights from Vienna + 9-night stay at highly rated 4* hotel",
-      "summary": "Jump at the chance to book a budget-friendly holiday in Malaysia! The price includes discounted Scoot flights and accommodation at the well-rated 4* hotel for €696 per person (based on 2 people sharing).",
-      "url": "https://www.fly4free.com/flight-deals/europe/holiday-in-langkawi-from-vienna-e696/",
-      "source": "Fly4free.com",
-      "date": "2026-12-10T09:00:09+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-langkawi-from-vienna-e696/",
-      "firstSeen": "2026-12-10T10:00:28.426699+00:00",
-      "priceOrig": {
-        "amount": 696,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Buy & Fly: Kapverdy s all-inclusive přímo u nejhezčí pláže na Salu. Zájezd od 18 990 Kč",
-      "summary": "Další povedený last minute zájezd na Kapverdy najdete tentokrát u CK Exim Tours a Fischer. Týdenní dovolenou v resortu OA Belorizonte **** s all-inclusive pořídíte v termínu 11.–18.12. za 18 990 Kč na osobu. Z Prahy se odlétá už zítra v 9:0",
-      "url": "https://www.cestujlevne.com/akcni-letenky/buy-fly-tyden-na-kapverdach-u-nejkrasnejsi-plaze-ostrova-sal-s-all-inclusive",
-      "source": "CestujLevne.com",
-      "date": "2026-12-10T08:55:42+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 18990,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/buy-fly-tyden-na-kapverdach-u-nejkrasnejsi-plaze-ostrova-sal-s-all-inclusive",
-      "firstSeen": "2026-12-10T10:00:28.426699+00:00",
-      "priceOrig": null
     }
   ]
 }
