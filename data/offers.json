@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-17T06:00:26.184689+00:00",
+  "updated": "2026-12-17T08:00:32.780581+00:00",
   "offers": [
+    {
+      "title": "Londýn, Anglie – akční letenky z Prahy za 1234 Kč, z Brna za 1020 Kč",
+      "summary": "Z Prahy seženete letenku do Londýna s Ryanairem od 1 234 Kč, s Wizz Airem od 1 686 Kč nebo s easyJetem od 2 274 Kč. Z Brna i Ostravy Ryanair nabízí letenky dokonce od 1 020 Kč – za takovou cenu se prostě neváhá. Londýn je město, kde procház",
+      "url": "https://www.levneletenkyzprahy.cz/2791_londyn,-anglie-–-akcni-letenky-z-prahy-za-1234-kc,-z-brna-za-1020-kc",
+      "source": "Levné letenky z Prahy",
+      "date": "2026-12-17T08:58:16+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": 1234,
+      "image": "",
+      "id": "https://www.levneletenkyzprahy.cz/2791_londyn,-anglie-–-akcni-letenky-z-prahy-za-1234-kc,-z-brna-za-1020-kc",
+      "firstSeen": "2026-12-17T08:00:32.780581+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "IRSKO levně z Prahy - 1 298 Kč",
+      "summary": "Levné letenky do Irska pořídíme i s odletem z Prahy. Zpáteční letenky z Prahy do Dublinu pořídíme u Ryanair už za 1 298 Kč. Nejlevnější letenky jsou dostupné na březnové temíny a to hlavně na týdenní pobyty ideální na procestování Irska. V",
+      "url": "https://honzovyletenky.cz/irsko-levne-z-prahy-2/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-17T08:01:21+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": 1298,
+      "image": "",
+      "id": "https://honzovyletenky.cz/irsko-levne-z-prahy-2/",
+      "firstSeen": "2026-12-17T08:00:32.780581+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "HIGH SEASON ☀️ 🌊 Full-service flights from Amsterdam to Phuket, Thailand for €548",
+      "summary": "Sun-soaked beaches, turquoise waters, and unforgettable adventures are just one flight away. Book now discounted China Southern Airlines & Air India flights to Thailand starting at €548 for a round trip - your dream getaway awaits!",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-phuket-e548/",
+      "source": "Fly4free.com",
+      "date": "2026-12-17T07:00:58+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-phuket-e548/",
+      "firstSeen": "2026-12-17T08:00:32.780581+00:00",
+      "priceOrig": {
+        "amount": 548,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Lauda: Vídeň - Kypr - 980 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-17T06:00:00+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": 980,
+      "image": "",
+      "id": "827",
+      "firstSeen": "2026-12-17T08:00:32.780581+00:00",
+      "priceOrig": null
+    },
     {
       "title": "✨ Recently renovated 4-star hotel in Milan — contemporary design in a historic palazzo for €87/double",
       "summary": "If you’re looking for a fresh, design-focused base in Milan, this is a particularly interesting option. The property reopened in its current form in October 2026, bringing a completely renewed contemporary look to a historic Milanese buildi",
@@ -44,7 +99,7 @@
       "priceOrig": null
     },
     {
-      "title": "🌊🐠 Maldives from €513 return! Etihad flights from several European cities",
+      "title": "🌊🐠 Maldives from €513! Etihad flights from several European cities",
       "summary": "Swap city life for turquoise lagoons, white-sand beaches and some of the clearest water in the Indian Ocean. Etihad Airways is offering return flights to Malé from just €513, making the Maldives a very tempting option for a proper tropical",
       "url": "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-maldives-e513/",
       "source": "Fly4free.com",
@@ -3871,77 +3926,6 @@
       "price": 915,
       "image": "",
       "id": "https://honzovyletenky.cz/benatky-z-prahy-5/",
-      "firstSeen": "2026-12-10T08:00:26.082368+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Full-service flights from Frankfurt to Port Elizabeth, South Africa for €521",
-      "summary": "Condor and FlySafair are offering discounted flights to Port Elizabeth at a very good price! Located along the beautiful Eastern Cape, Port Elizabeth is the perfect starting point for an unforgettable African adventure. Book tickets for €52",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-port-elizabeth-e521/",
-      "source": "Fly4free.com",
-      "date": "2026-12-10T08:00:07+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-port-elizabeth-e521/",
-      "firstSeen": "2026-12-10T10:00:28.426699+00:00",
-      "priceOrig": {
-        "amount": 521,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Přímé lety z Vídně na Korsiku na jaře i v létě za 4 999 Kč",
-      "summary": "Rezervuj: přes náš vyhledávač Aerolinka: Air Corsica Zavazadla: V ceně příruční i odbavené zavazadlo do 23 kg Dostupnost: květen – září 2027 Termíny Ajaccio za 4 999 Kč → Zobrazit kalendář Bastia za 5 016 Kč → Zobrazit kalendář Uvedená cena",
-      "url": "https://zaletsi.cz/akce/prime-lety-z-vidne-na-korsiku-na-jare-i-v-lete/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-10T07:48:50+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 4999,
-      "image": "",
-      "id": "https://zaletsi.cz/akce/prime-lety-z-vidne-na-korsiku-na-jare-i-v-lete/",
-      "firstSeen": "2026-12-10T08:00:26.082368+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Bergamo / Milán, Itálie | letenky z Prahy za 986 Kč",
-      "summary": "Cappella Colleoni v Bergamu je jedna z těch renesančních staveb, u kterých se zastavíte a chvíli vám trvá, než se vzpamatujete – zlaté ornamenty, mramor a výzdoba, která předčí leccos, co jste viděli v mnohem slavnějších italských městech.",
-      "url": "https://www.levneletenkyzprahy.cz/2784_bergamo-milan,-italie-|-letenky-z-prahy-za-986-kc",
-      "source": "Levné letenky z Prahy",
-      "date": "2026-12-10T07:35:14+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 986,
-      "image": "",
-      "id": "https://www.levneletenkyzprahy.cz/2784_bergamo-milan,-italie-|-letenky-z-prahy-za-986-kc",
-      "firstSeen": "2026-12-10T08:00:26.082368+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "XMAS & NYE🎄🎉 Air France/KLM flights from Bucharest to New York 🗽 for €491",
-      "summary": "Now’s your chance to experience the energy of NYC without breaking the bank! Take advantage of these discounted Air France/KLM flights to New York (JFK) starting at only €491 for a round trip.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-new-york-e491/",
-      "source": "Fly4free.com",
-      "date": "2026-12-10T07:00:08+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-new-york-e491/",
-      "firstSeen": "2026-12-10T08:00:26.082368+00:00",
-      "priceOrig": {
-        "amount": 491,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Ryanair: Praha - Londýn - 852 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-12-10T07:00:00+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 852,
-      "image": "",
-      "id": "803",
       "firstSeen": "2026-12-10T08:00:26.082368+00:00",
       "priceOrig": null
     }
