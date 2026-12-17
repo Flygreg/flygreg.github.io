@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:00:32.780581+00:00",
+  "updated": "2026-12-17T08:30:16.797474+00:00",
   "offers": [
     {
       "title": "Londýn, Anglie – akční letenky z Prahy za 1234 Kč, z Brna za 1020 Kč",
@@ -15,6 +15,19 @@
       "priceOrig": null
     },
     {
+      "title": "Vietnam s Qatar Airways: Hanoj i Ho Či Minovo Město z Berlína za 15 492 Kč",
+      "summary": "Rezervuj: přes náš vyhledávač Aerolinka: Qatar Airways Zavazadla: odbavené zavazadlo do 25 kg + příruční zavazadlo 50 × 37 × 25 cm Dostupnost: duben – červen 2027 Termíny: Hanoj (HAN) od 15 492 Kč: 20. 4. – 4. 5. → Zobrazit let 24. 4. – 6.",
+      "url": "https://zaletsi.cz/akce/vietnam-s-qatar-airways-hanoj-i-ho-ci-minovo-mesto-z-berlina/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-17T08:24:18+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": 15492,
+      "image": "",
+      "id": "https://zaletsi.cz/akce/vietnam-s-qatar-airways-hanoj-i-ho-ci-minovo-mesto-z-berlina/",
+      "firstSeen": "2026-12-17T08:30:16.797474+00:00",
+      "priceOrig": null
+    },
+    {
       "title": "IRSKO levně z Prahy - 1 298 Kč",
       "summary": "Levné letenky do Irska pořídíme i s odletem z Prahy. Zpáteční letenky z Prahy do Dublinu pořídíme u Ryanair už za 1 298 Kč. Nejlevnější letenky jsou dostupné na březnové temíny a to hlavně na týdenní pobyty ideální na procestování Irska. V",
       "url": "https://honzovyletenky.cz/irsko-levne-z-prahy-2/",
@@ -26,6 +39,22 @@
       "id": "https://honzovyletenky.cz/irsko-levne-z-prahy-2/",
       "firstSeen": "2026-12-17T08:00:32.780581+00:00",
       "priceOrig": null
+    },
+    {
+      "title": "Holiday in Bali, Indonesia for €693 p.p. 🌊 🌴 Flights from Vienna + 9-night stay at well-rated 4* hotel",
+      "summary": "Discover the enchanting island of Bali! Book cheap flights from Vienna to Denpasar and accommodation at the well-rated hotel for €693 per person (based on 2 people sharing).",
+      "url": "https://www.fly4free.com/flight-deals/europe/holiday-in-bali-from-vienna-e693/",
+      "source": "Fly4free.com",
+      "date": "2026-12-17T08:00:40+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-bali-from-vienna-e693/",
+      "firstSeen": "2026-12-17T08:30:16.797474+00:00",
+      "priceOrig": {
+        "amount": 693,
+        "cur": "EUR"
+      }
     },
     {
       "title": "HIGH SEASON ☀️ 🌊 Full-service flights from Amsterdam to Phuket, Thailand for €548",
@@ -3914,19 +3943,6 @@
       "image": "",
       "id": "https://www.cestujlevne.com/akcni-letenky/buy-fly-tyden-na-kapverdach-u-nejkrasnejsi-plaze-ostrova-sal-s-all-inclusive",
       "firstSeen": "2026-12-10T10:00:28.426699+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "BENÁTKY z Prahy - 915 Kč",
-      "summary": "Pokud se chcete vyhnout davům v Benátkám, je ideální do nich vyrazit po konání únorového festivalu. Zpáteční letenky z Prahy do Benátek/TSF pořídíme už za 915 Kč. Nejlevnější letenky pořídíme na kratší i delší prodloužený víkend během Valen",
-      "url": "https://honzovyletenky.cz/benatky-z-prahy-5/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-10T08:08:19+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 915,
-      "image": "",
-      "id": "https://honzovyletenky.cz/benatky-z-prahy-5/",
-      "firstSeen": "2026-12-10T08:00:26.082368+00:00",
       "priceOrig": null
     }
   ]
