@@ -1,6 +1,77 @@
 {
-  "updated": "2026-12-17T14:00:32.626586+00:00",
+  "updated": "2026-12-17T16:00:32.486349+00:00",
   "offers": [
+    {
+      "title": "V lednu do Thajska (Krabi) přímým letem z Prahy ve 4* resortu s polopenzí za 28 990 Kč",
+      "summary": "Naplánujte si lednový týden v Thajsku na Krabi. Přímý let z Prahy, 4* resort Deevana Plaza s polopenzí a tropická pohoda za 28 990 Kč na osobu.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/v-lednu-do-thajska-krabi-primym-letem-z-prahy-ve-4-resortu-s-polopenzi-za-28-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-17T15:48:47+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": 28990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/v-lednu-do-thajska-krabi-primym-letem-z-prahy-ve-4-resortu-s-polopenzi-za-28-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-17T16:00:32.486349+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "FINSKO za super cenu - 3 669 Kč",
+      "summary": "Levné letenky do hlavního města Finska koupíme u Lufthansy. V nabídce aerolinky Lufthansa najdeme levné letenky z Prahy do Finska. Za zpáteční letenky do Helsinek zaplatíme 3 669 Kč. Po cestě máme jeden hodně rychlý přestup v Mnichově nebo",
+      "url": "https://honzovyletenky.cz/finsko-za-super-cenu-2/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-17T15:02:38+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": 3669,
+      "image": "",
+      "id": "https://honzovyletenky.cz/finsko-za-super-cenu-2/",
+      "firstSeen": "2026-12-17T16:00:32.486349+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "PEGASUS SALE 🔥 Cheap flights from many European cities to many destinations across the Middle East, Egypt & Central Asia from €113",
+      "summary": "Looking for your next adventure? Pegasus Airlines is running a limited-time sale on flights to many exciting destinations — starting at only €113 round trip! Whether you’re chasing history, beaches, food, or culture, this is the perfect cha",
+      "url": "https://www.fly4free.com/flight-deals/europe/pegasus-sale-from-europe-to-middle-east-egypt-central-asia/",
+      "source": "Fly4free.com",
+      "date": "2026-12-17T15:00:34+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/pegasus-sale-from-europe-to-middle-east-egypt-central-asia/",
+      "firstSeen": "2026-12-17T16:00:32.486349+00:00",
+      "priceOrig": {
+        "amount": 113,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Novoroční dovolená na ostrově věčného jara. Madeira z Prahy na 8 dní s polopenzí za 12 990 Kč",
+      "summary": "Novoroční dovolená na Madeiře od 1. ledna. Leťte z Prahy na týden do hotelu Jardim do Atlântico s polopenzí a výhledy na Atlantik za 12 990 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/novorocni-dovolena-na-ostrove-vecneho-jara-madeira-z-prahy-na-8-dni-s-polopenzi-za-12-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-17T14:04:52+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": 12990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/novorocni-dovolena-na-ostrove-vecneho-jara-madeira-z-prahy-na-8-dni-s-polopenzi-za-12-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-17T16:00:32.486349+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Fares down💥 Cheap flights from Prague to Phuket & Bangkok, Thailand 🌴 from €462",
+      "summary": "Score an unbeatable travel bargain with discounted Air Arabia flights t starting from just €462 return — an incredible price for a long-haul adventure to one of Asia’s most exciting destinations. This limited flight deal is perfect for trav",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-thailand-e462/",
+      "source": "Fly4free.com",
+      "date": "2026-12-17T14:00:56+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-thailand-e462/",
+      "firstSeen": "2026-12-17T16:00:32.486349+00:00",
+      "priceOrig": {
+        "amount": 462,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Dvě brazilské metropole během jedné cesty s odletem z Prahy a návratem do Německa či Rakouska. Letenky od 11 770 Kč",
       "summary": "São Paulo i Rio de Janeiro můžete navštívit během jedné dovolené díky levným letenkám od United Airlines. Nejlevněji vychází kombinace s odletem z Prahy do São Paula a návratem z Ria de Janeira do Mnichova za 11 770 Kč.",
@@ -141,8 +212,8 @@
       "priceOrig": null
     },
     {
-      "title": "Tropical Xmas in Kenya 🎅 🌴 Full-service direct charter flights from Warsaw to Mombasa for €379",
-      "summary": "Swap winter coats for swimsuits with a tropical Christmas escape to Kenya! Enjoy full-service, direct charter flights from Warsaw to Mombasa for just €379 return with Enter Air. Discover Kenya’s beautiful coastline, palm-fringed beaches, wa",
+      "title": "Tropical Xmas in Kenya 🎅 🌴 Full-service direct charter flights from Warsaw to Mombasa for €331",
+      "summary": "Swap winter coats for swimsuits with a tropical Christmas escape to Kenya! Enjoy full-service, direct charter flights from Warsaw to Mombasa for just €331 return with Enter Air. Discover Kenya’s beautiful coastline, palm-fringed beaches, wa",
       "url": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e379/",
       "source": "Fly4free.com",
       "date": "2026-12-17T10:50:18+00:00",
@@ -152,7 +223,7 @@
       "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e379/",
       "firstSeen": "2026-12-17T12:00:30.976720+00:00",
       "priceOrig": {
-        "amount": 379,
+        "amount": 331,
         "cur": "EUR"
       }
     },
@@ -3901,90 +3972,6 @@
       "image": "",
       "id": "https://honzovyletenky.cz/zajezd-do-thajska-primym-letem-z-prahy/",
       "firstSeen": "2026-12-10T16:00:26.217517+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Týdenní zájezdy z Prahy do Thajska: 4* a 5* hotely se snídaní od 21 990 Kč",
-      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 14. – 22. prosinec 2026 Hotely: 5* Hotel Pullman Khao Lak Resort – snídaně | 21 990 Kč 4* Hotel Graceland Phuket Resort & Spa – snídaně | 22 490 Kč O a",
-      "url": "https://zaletsi.cz/zajezdy/tydenni-zajezdy-z-prahy-do-thajska-4-a-5-hotely-se-snidani/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-10T15:44:53+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 21990,
-      "image": "",
-      "id": "https://zaletsi.cz/zajezdy/tydenni-zajezdy-z-prahy-do-thajska-4-a-5-hotely-se-snidani/",
-      "firstSeen": "2026-12-10T16:00:26.217517+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Poland city break 💕 Highly rated 4🌟 Scandic Hotel Wroclaw for €51/double",
-      "summary": "Great hotel deal! Book a double room at the 4* hotel in the beautiful and picturesque city of Wroclaw from only €51 per night.",
-      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-wroclaw-e51/",
-      "source": "Fly4free.com",
-      "date": "2026-12-10T15:34:18+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-wroclaw-e51/",
-      "firstSeen": "2026-12-10T16:00:26.217517+00:00",
-      "priceOrig": {
-        "amount": 51,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Dovolená na Kanárských ostrovech: Týden na Gran Canarii s All Inclusive z Prahy za 13 990 Kč",
-      "summary": "Slunečný týden na Gran Canarii za 13 990 Kč. Odleťte z Prahy do letoviska Puerto Rico nedaleko pláže Amadores a užijte si dovolenou s All Inclusive.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/dovolena-na-kanarskych-ostrovech-tyden-na-gran-canarii-s-all-inclusive-z-prahy-za-13-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-10T15:22:00+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 13990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/dovolena-na-kanarskych-ostrovech-tyden-na-gran-canarii-s-all-inclusive-z-prahy-za-13-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-10T16:00:26.217517+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Xmas in Cape Verde 😎 🍹 🏝️ Cheap full-service direct charter flights from Warsaw to the island of Sal for €261",
-      "summary": "New last minute date is available now! Discover a tropical paradise in the Atlantic Ocean, where golden beaches, turquoise waters and spectacular volcanic landscapes await. Enter Air is offering discounted direct flights to the sun-soaked i",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-cape-verde-e261/",
-      "source": "Fly4free.com",
-      "date": "2026-12-10T14:38:15+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-cape-verde-e261/",
-      "firstSeen": "2026-12-10T16:00:26.217517+00:00",
-      "priceOrig": {
-        "amount": 261,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "16 hours on a budget airline? Jetstar weighs flights from Perth to Europe",
-      "summary": "Travelling non-stop between Europe and Australia on a low-cost airline could become a reality in the future. Australian carrier Jetstar is exploring the possibility of launching flights from Perth to Europe, with an upgrade of its long-haul",
-      "url": "https://www.fly4free.com/news/16-hours-on-a-budget-airline-jetstar-weighs-flights-from-perth-to-europe/",
-      "source": "Fly4free.com",
-      "date": "2026-12-10T14:16:24+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/news/16-hours-on-a-budget-airline-jetstar-weighs-flights-from-perth-to-europe/",
-      "firstSeen": "2026-12-10T16:00:26.217517+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Zimní KATÁNIE z Prahy - 941 Kč",
-      "summary": "V dnešní akci Wizz Air pořídíme levné letenky na Sicílii. Zpáteční letenky z Prahy do Katánie pořídíme v nabídce Wizz Air už za 941 Kč. Nejlevnější letenky jsou dostupné na delší termíny v průběhu ledna 2027. Na nejnižší cenu dosáhnou členo",
-      "url": "https://honzovyletenky.cz/zimni-katanie-z-prahy/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-10T14:03:01+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 941,
-      "image": "",
-      "id": "https://honzovyletenky.cz/zimni-katanie-z-prahy/",
-      "firstSeen": "2026-12-10T14:00:28.605774+00:00",
       "priceOrig": null
     }
   ]
