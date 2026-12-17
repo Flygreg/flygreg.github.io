@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-17T20:00:28.413323+00:00",
+  "updated": "2026-12-17T22:00:28.441743+00:00",
   "offers": [
+    {
+      "title": "🇷🇪 Indian Ocean adventure! Cheap non-stop flights from Paris to Réunion for €499",
+      "summary": "Corsair is offering direct flights to Saint-Denis from just €499 return — a very attractive fare for one of the most dramatic islands in the Indian Ocean!",
+      "url": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-paris-to-reunion-e499/",
+      "source": "Fly4free.com",
+      "date": "2026-12-17T21:00:28+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-paris-to-reunion-e499/",
+      "firstSeen": "2026-12-17T22:00:28.441743+00:00",
+      "priceOrig": {
+        "amount": 499,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Full-service flights from Budapest to Seoul, South Korea for €523",
+      "summary": "Ready for your next adventure? Discover the vibrant culture, delicious cuisine, and stunning landscapes of South Korea with this excellent Air China!",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-korea-e523/",
+      "source": "Fly4free.com",
+      "date": "2026-12-17T20:00:52+00:00",
+      "dateLabel": "17. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-korea-e523/",
+      "firstSeen": "2026-12-17T22:00:28.441743+00:00",
+      "priceOrig": {
+        "amount": 523,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Full-service fligths from London to Xi’an (Terracotta Army), China for £424",
       "summary": "Fly direct to Xi’an — home of the legendary Terracotta Army — for just £424 return! Enjoy full-service comfort as you journey to one of China’s most breathtaking historic cities.",
@@ -3871,93 +3903,6 @@
       "firstSeen": "2026-12-11T08:00:30.027350+00:00",
       "priceOrig": {
         "amount": 475,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "PEAK SEASON ☀️ 🌊 Direct flights from the UK to Cancun, Mexico 🌮 from £435",
-      "summary": "Explore the Yucatan Peninsula with cheap TUI flights for just £435 return! Soak on the white beaches of Cancun, swim in the turquoise waters of the Caribbean sea, and discover the Mayan culture.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-cancun-p435-3/",
-      "source": "Fly4free.com",
-      "date": "2026-12-10T21:10:27+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-cancun-p435-3/",
-      "firstSeen": "2026-12-10T22:00:27.580166+00:00",
-      "priceOrig": {
-        "amount": 435,
-        "cur": "GBP"
-      }
-    },
-    {
-      "title": "8 dní na Lanzarote ve skvěle hodnoceném hotelu s All Inclusive a odletem z Prahy za 14 990 Kč",
-      "summary": "Dovolená na slunném Lanzarote za 14 990 Kč. Čeká vás 8 dní s odletem z Prahy ve skvěle hodnoceném hotelu u pláže se stravováním All Inclusive v ceně.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/8-dni-na-lanzarote-ve-skvele-hodnocenem-hotelu-s-all-inclusive-a-odletem-z-prahy-za-14-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-10T21:03:54+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 14990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/8-dni-na-lanzarote-ve-skvele-hodnocenem-hotelu-s-all-inclusive-a-odletem-z-prahy-za-14-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-10T22:00:27.580166+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Cheap full-service flights from Frankfurt to Seoul, South Korea from €499",
-      "summary": "China Southern Airlines are offering affordable flights to Seoul starting at €499 for a round trip with checked bags included.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-seoul-e499-4/",
-      "source": "Fly4free.com",
-      "date": "2026-12-10T20:14:07+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-seoul-e499-4/",
-      "firstSeen": "2026-12-10T22:00:27.580166+00:00",
-      "priceOrig": {
-        "amount": 499,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "KYPR za super cenu - 920 Kč",
-      "summary": "Pokud se chcete během zimy trochu ohřát, vyrazte na Kypr. Zpáteční letenky z Bratislavy do Larnacy pořídíme už za 36,68 €, tedy asi 920 Kč. Nejlevnější letenky najdeme na únorové termíny 2027. Na nejnižší cenu dosáhnou členové klubu WDC, os",
-      "url": "https://honzovyletenky.cz/kypr-za-super-cenu-3/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-10T20:04:09+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 920,
-      "image": "",
-      "id": "https://honzovyletenky.cz/kypr-za-super-cenu-3/",
-      "firstSeen": "2026-12-10T22:00:27.580166+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "2v1 z Prahy: Apulie + Řím. Od 1 816 Kč.",
-      "summary": "2v1 z Prahy: Apulie + Řím od 1 816 Kč.",
-      "url": "https://www.obletsvet.cz/akcni-letenka/2v1-z-prahy-apulie-rim-zima",
-      "source": "Obletsvet.cz",
-      "date": "2026-12-10T20:02:20+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": 1816,
-      "image": "",
-      "id": "https://www.obletsvet.cz/akcni-letenka/2v1-z-prahy-apulie-rim-zima",
-      "firstSeen": "2026-12-10T22:00:27.580166+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "XMAS, NYE and Spring! Premium Economy non-stop flights from Madrid to Japan from €1298",
-      "summary": "An excellent deal for anyone looking to fly to Japan with significantly more comfort than in Economy Class. Iberia's Premium Economy offers considerably more legroom, two checked bags, greater seat recline, more comfortable seats, priority",
-      "url": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-sweden-to-japan-2/",
-      "source": "Fly4free.com",
-      "date": "2026-12-10T20:00:40+00:00",
-      "dateLabel": "10. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-sweden-to-japan-2/",
-      "firstSeen": "2026-12-10T22:00:27.580166+00:00",
-      "priceOrig": {
-        "amount": 1298,
         "cur": "EUR"
       }
     }
