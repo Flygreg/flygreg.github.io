@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:00:34.567889+00:00",
+  "updated": "2026-12-18T20:00:31.642560+00:00",
   "offers": [
     {
       "title": "Do DUBAJE na novoroční ohňostroje - 6 990 Kč",
@@ -12,6 +12,19 @@
       "image": "",
       "id": "https://honzovyletenky.cz/do-dubaje-na-novorocni-ohnostroje/",
       "firstSeen": "2026-12-18T18:00:34.567889+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Začněte rok 2027 v Keni! Týdenní exotika s all-inclusive z Ostravy. Zájezd od 22 990 Kč",
+      "summary": "V nabídce cestovní kanceláře Čedok najdete další várku akčních zájezdů do Keni z Ostravy.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/zacnete-rok-2027-v-keni-tydenni-exotika-s-all-inclusive-z-ostravy",
+      "source": "CestujLevne.com",
+      "date": "2026-12-18T18:11:02+00:00",
+      "dateLabel": "18. 12. 2026",
+      "price": 22990,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/zacnete-rok-2027-v-keni-tydenni-exotika-s-all-inclusive-z-ostravy",
+      "firstSeen": "2026-12-18T20:00:31.642560+00:00",
       "priceOrig": null
     },
     {
@@ -3872,51 +3885,6 @@
       "image": "",
       "id": "https://levnocestovani.cz/akcni-zajezdy/z-ostravy-na-7-noci-do-egypta-za-8-990-kc-skvele-hodnoceny-4-resort-s-all-inclusive?utm_source=rss&utm_medium=feed",
       "firstSeen": "2026-12-11T22:00:46.668022+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Cheap direct flights from Amsterdam to the Dominican Republic 🌴 🥥 from €475",
-      "summary": "Need an easy escape to the Caribbean? TUI is offering discounted direct flights from Amsterdam to Punta Cana from just €475 return — a great last-minute fare for anyone craving warm weather, palm trees and long beach days.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-punta-cana-e475/",
-      "source": "Fly4free.com",
-      "date": "2026-12-11T20:00:15+00:00",
-      "dateLabel": "11. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-punta-cana-e475/",
-      "firstSeen": "2026-12-11T20:00:46.433400+00:00",
-      "priceOrig": {
-        "amount": 475,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "🌏✈️ 3 continents, 3 incredible cities for €811: Istanbul + Seoul + Sydney from Frankfurt",
-      "summary": "For just €811 in total for all flights, this itinerary takes you across Europe, Asia and Australia in one trip: start with the history, food and Bosphorus views of Istanbul, continue to the palaces, shopping and nightlife of Seoul, then fin",
-      "url": "https://www.fly4free.com/flight-deals/europe/3-in-1-trip-korea-turkey-australia/",
-      "source": "Fly4free.com",
-      "date": "2026-12-11T18:30:23+00:00",
-      "dateLabel": "11. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/3-in-1-trip-korea-turkey-australia/",
-      "firstSeen": "2026-12-11T20:00:46.433400+00:00",
-      "priceOrig": {
-        "amount": 811,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Štědrý den na Zanzibaru s All Inclusive a odletem z Prahy za 26 990 Kč",
-      "summary": "Oslavte letošní Štědrý den na bělostné pláži Zanzibaru! Týdenní zájezd s odletem z Prahy ve skvěle hodnoceném 4* resortu s All Inclusive za 26 990 Kč.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/stedry-den-na-zanzibaru-s-all-inclusive-a-odletem-z-prahy-za-26-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-11T18:00:57+00:00",
-      "dateLabel": "11. 12. 2026",
-      "price": 26990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/stedry-den-na-zanzibaru-s-all-inclusive-a-odletem-z-prahy-za-26-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-11T20:00:46.433400+00:00",
       "priceOrig": null
     }
   ]
