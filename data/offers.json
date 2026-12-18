@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-18T06:00:31.858546+00:00",
+  "updated": "2026-12-18T08:00:33.054918+00:00",
   "offers": [
+    {
+      "title": "Jarní SARDINIE - 1 340 Kč",
+      "summary": "Levné letenky na Sardinii pořídíme po celý duben. Zpáteční letenky z Bratislavy do Alghera pořídíme u Ryanair už za 53 €, tedy asi 1 340 Kč. Letenky za tuto cenu nebo cenu okolo 60 EUR pořídíme na dubnové termíny a to jak na pár dní, tak i",
+      "url": "https://honzovyletenky.cz/jarni-sardinie-5/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-18T08:55:55+00:00",
+      "dateLabel": "18. 12. 2026",
+      "price": 1340,
+      "image": "",
+      "id": "https://honzovyletenky.cz/jarni-sardinie-5/",
+      "firstSeen": "2026-12-18T08:00:33.054918+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Full-service flights from Paris to Bali, Indonesia 🌴 for €576",
+      "summary": "Dreaming of the ultimate tropical getaway? China Southern Airlines are offering discounted flights to Denpasar, with roundtrip fares starting from just €576 - a superb value for travel to Indonesia’s premier island escape!",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bali-e576/",
+      "source": "Fly4free.com",
+      "date": "2026-12-18T07:42:41+00:00",
+      "dateLabel": "18. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bali-e576/",
+      "firstSeen": "2026-12-18T08:00:33.054918+00:00",
+      "priceOrig": {
+        "amount": 576,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Buzz: Vídeň - Bari - 810 Kč",
       "summary": "",
@@ -3876,48 +3905,6 @@
       "id": "https://honzovyletenky.cz/levne-na-jih-italie-6/",
       "firstSeen": "2026-12-11T08:00:30.027350+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "Buzz: Praha - Gdaňsk - 977 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-12-11T08:00:00+00:00",
-      "dateLabel": "11. 12. 2026",
-      "price": 977,
-      "image": "",
-      "id": "805",
-      "firstSeen": "2026-12-11T10:00:27.443998+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Káhira z Prahy s TAROM: za pyramidami, do pouště i muzea GEM. Letenky od 4 390 Kč",
-      "summary": "Snad poprvé, co jsem aktivní na Cestujlevne.com, píšu akční letenku s rumunskou národní aerolinkou TAROM.",
-      "url": "https://www.cestujlevne.com/akcni-letenky/kahira-z-prahy-s-tarom-za-pyramidami-do-pouste-i-muzea-gem",
-      "source": "CestujLevne.com",
-      "date": "2026-12-11T07:57:51+00:00",
-      "dateLabel": "11. 12. 2026",
-      "price": 4390,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/kahira-z-prahy-s-tarom-za-pyramidami-do-pouste-i-muzea-gem",
-      "firstSeen": "2026-12-11T08:00:30.027350+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Off to the West Coast! 🏄 Flights from many European cities to San Francisco, California from €475",
-      "summary": "Dreaming of California? Now’s your chance to make it happen with this Condor flight deal starting at only €475 return. This limited-time offer opens the door to one of the most iconic destinations in the United States, known for its breatht",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-san-francisco-e475/",
-      "source": "Fly4free.com",
-      "date": "2026-12-11T07:05:10+00:00",
-      "dateLabel": "11. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-san-francisco-e475/",
-      "firstSeen": "2026-12-11T08:00:30.027350+00:00",
-      "priceOrig": {
-        "amount": 475,
-        "cur": "EUR"
-      }
     }
   ]
 }
