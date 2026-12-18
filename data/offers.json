@@ -1,6 +1,64 @@
 {
-  "updated": "2026-12-18T16:17:56.836158+00:00",
+  "updated": "2026-12-18T18:00:34.567889+00:00",
   "offers": [
+    {
+      "title": "Do DUBAJE na novoroční ohňostroje - 6 990 Kč",
+      "summary": "Levné letenky do novoroční Dubaje najdeme u Smartwings. U aerolinky Smartwings najdeme levné letenky z Prahy do Dubaje. Za zpáteční letenky zaplatíme 6 990 Kč. Za tuto cenu najdeme termíny v lednu, kdy na dubajských plážích probíhají každý",
+      "url": "https://honzovyletenky.cz/do-dubaje-na-novorocni-ohnostroje/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-18T18:42:45+00:00",
+      "dateLabel": "18. 12. 2026",
+      "price": 6990,
+      "image": "",
+      "id": "https://honzovyletenky.cz/do-dubaje-na-novorocni-ohnostroje/",
+      "firstSeen": "2026-12-18T18:00:34.567889+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "🇳🇦 Namibia from €561 return with Lufthansa Group flights from Stockholm and Oslo",
+      "summary": "If Namibia has been sitting somewhere near the top of your travel wishlist, this is a very good excuse to finally make it happen. Lufthansa Group flights from Stockholm and Oslo to Windhoek start from around €561 return, with the itinerary",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-stockholm-oslo-to-namibia/",
+      "source": "Fly4free.com",
+      "date": "2026-12-18T18:00:16+00:00",
+      "dateLabel": "18. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-stockholm-oslo-to-namibia/",
+      "firstSeen": "2026-12-18T18:00:34.567889+00:00",
+      "priceOrig": {
+        "amount": 561,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Na týden do Funchalu – Madeira z Prahy v 5* resortu nad útesem s All Inclusive za 16 990 Kč",
+      "summary": "Objevte ostrov věčného jara v plném komfortu. Týdenní dovolená na Madeiře z Prahy v hotelu Pestana Royal nedaleko Funchalu s all inclusive za 16 990 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/na-tyden-do-funchalu-madeira-z-prahy-v-5-resortu-nad-utesem-s-all-inclusive-za-16-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-18T17:40:18+00:00",
+      "dateLabel": "18. 12. 2026",
+      "price": 16990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/na-tyden-do-funchalu-madeira-z-prahy-v-5-resortu-nad-utesem-s-all-inclusive-za-16-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-18T18:00:34.567889+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "SPRING 2027 🚢✨ Egypt → spectacular Suez Canal → Greek islands! 7-night cruise for €699 p.p.",
+      "summary": "This is one of those itineraries where the journey itself is part of the attraction. You start on Egypt’s Red Sea coast, spend two days making the legendary passage through the Suez Canal, get an unusually long day in Alexandria, and then f",
+      "url": "https://www.fly4free.com/flight-deals/europe/7-day-spring-cruise-2/",
+      "source": "Fly4free.com",
+      "date": "2026-12-18T16:30:53+00:00",
+      "dateLabel": "18. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/7-day-spring-cruise-2/",
+      "firstSeen": "2026-12-18T18:00:34.567889+00:00",
+      "priceOrig": {
+        "amount": 699,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Za citrony a cannoli z Bratislavy do Palerma během zimy. Letenky od 565 Kč",
       "summary": "Kromě Kalábrie s Ryanairem můžete super levně vyrazit z Bratislavy také na Sicílii.",
@@ -12,6 +70,19 @@
       "image": "",
       "id": "https://www.cestujlevne.com/akcni-letenky/za-citrony-a-cannoli-z-bratislavy-do-palerma-behem-zimy",
       "firstSeen": "2026-12-18T16:17:56.836158+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Malta přes Vánoce se snídaní. Od 12 989 Kč.",
+      "summary": "Malta přes Vánoce se snídaní za 12 989 Kč.",
+      "url": "https://www.obletsvet.cz/akcni-letenka/mata-pres-vanoce-se-snidani",
+      "source": "Obletsvet.cz",
+      "date": "2026-12-18T16:02:15+00:00",
+      "dateLabel": "18. 12. 2026",
+      "price": 12989,
+      "image": "",
+      "id": "https://www.obletsvet.cz/akcni-letenka/mata-pres-vanoce-se-snidani",
+      "firstSeen": "2026-12-18T18:00:34.567889+00:00",
       "priceOrig": null
     },
     {
@@ -3846,35 +3917,6 @@
       "image": "",
       "id": "https://levnocestovani.cz/akcni-zajezdy/stedry-den-na-zanzibaru-s-all-inclusive-a-odletem-z-prahy-za-26-990-kc?utm_source=rss&utm_medium=feed",
       "firstSeen": "2026-12-11T20:00:46.433400+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "🌞🇿🇦 High season in South Africa! Flights from Oslo to Cape Town from €524 return",
-      "summary": "If South Africa has been on your list, this is a great chance to plan a trip during one of the most popular times of year. Ethiopian Airlines is offering return flights from Oslo to Cape Town from €524, opening the door to a journey packed",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-oslo-to-cape-town-e524/",
-      "source": "Fly4free.com",
-      "date": "2026-12-11T17:00:46+00:00",
-      "dateLabel": "11. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-oslo-to-cape-town-e524/",
-      "firstSeen": "2026-12-11T18:00:47.828959+00:00",
-      "priceOrig": {
-        "amount": 524,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Royal Jordanian: Praha - Bangkok - 12 990 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-12-11T17:00:00+00:00",
-      "dateLabel": "11. 12. 2026",
-      "price": 12990,
-      "image": "",
-      "id": "808",
-      "firstSeen": "2026-12-11T18:00:47.828959+00:00",
       "priceOrig": null
     }
   ]

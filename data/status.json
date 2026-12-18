@@ -32,7 +32,7 @@
       "ok": true,
       "items": 10,
       "attempts": [
-        "FlightTipsFeedReader: HTTP 200, 12979 B"
+        "FlightTipsFeedReader: HTTP 200, 12995 B"
       ],
       "error": ""
     },
@@ -50,7 +50,7 @@
       "ok": true,
       "items": 50,
       "attempts": [
-        "FlightTipsFeedReader: HTTP 200, 75053 B"
+        "FlightTipsFeedReader: HTTP 200, 74505 B"
       ],
       "error": ""
     },
@@ -59,7 +59,7 @@
       "ok": true,
       "items": 10,
       "attempts": [
-        "FlightTipsFeedReader: HTTP 200, 8553 B"
+        "FlightTipsFeedReader: HTTP 200, 8505 B"
       ],
       "error": ""
     },
@@ -68,7 +68,7 @@
       "ok": true,
       "items": 50,
       "attempts": [
-        "FlightTipsFeedReader: HTTP 200, 52350 B"
+        "FlightTipsFeedReader: HTTP 200, 52342 B"
       ],
       "error": ""
     }
