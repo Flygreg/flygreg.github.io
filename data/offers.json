@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-18T04:00:29.048494+00:00",
+  "updated": "2026-12-18T06:00:31.858546+00:00",
   "offers": [
+    {
+      "title": "Buzz: Vídeň - Bari - 810 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-18T05:00:00+00:00",
+      "dateLabel": "18. 12. 2026",
+      "price": 810,
+      "image": "",
+      "id": "830",
+      "firstSeen": "2026-12-18T06:00:31.858546+00:00",
+      "priceOrig": null
+    },
     {
       "title": "🇷🇪 Indian Ocean adventure! Cheap non-stop flights from Paris to Réunion for €499",
       "summary": "Corsair is offering direct flights to Saint-Denis from just €499 return — a very attractive fare for one of the most dramatic islands in the Indian Ocean!",
