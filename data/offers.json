@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-19T06:00:29.189917+00:00",
+  "updated": "2026-12-19T07:58:29.829116+00:00",
   "offers": [
+    {
+      "title": "Buzz: Bratislava - Kypr - 910 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-19T06:00:00+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": 910,
+      "image": "",
+      "id": "834",
+      "firstSeen": "2026-12-19T07:58:29.829116+00:00",
+      "priceOrig": null
+    },
     {
       "title": "🏝️ Full Board Maldives stay at a 4-star sea-view hotel on the Dhiffushi island from €106/double",
       "summary": "White-sand beaches, turquoise water and the Indian Ocean just steps away — this is a lovely option if you want the Maldives without paying private-island resort prices. For around €106 per night for two people, you get a Full Board stay wit",
@@ -3889,19 +3902,6 @@
         "amount": 325,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Buzz: Bratislava - Malta - 830 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-12-12T07:00:00+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": 830,
-      "image": "",
-      "id": "809",
-      "firstSeen": "2026-12-12T08:00:44.838184+00:00",
-      "priceOrig": null
     }
   ]
 }
