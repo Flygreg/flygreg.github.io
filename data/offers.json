@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-19T12:00:32.328547+00:00",
+  "updated": "2026-12-19T14:00:30.274020+00:00",
   "offers": [
+    {
+      "title": "V lednu na Madeiru z Prahy – týdenní pobyt u Funchalu s polopenzí za 10 590 Kč",
+      "summary": "Týden na Madeiře v lednu z Prahy. Hotelový komplex Dorisol kousek od promenády a Funchalu s polopenzí za 10 590 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/v-lednu-na-madeiru-z-prahy-tydenni-pobyt-u-funchalu-s-polopenzi-za-10-590-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-19T13:47:33+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": 10590,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/v-lednu-na-madeiru-z-prahy-tydenni-pobyt-u-funchalu-s-polopenzi-za-10-590-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-19T14:00:30.274020+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "London city break 🇬🇧 Cheap stay at the well-rated hotel in Canary Wharf for €71/double",
+      "summary": "A tempting deal for your next UK escape! Stay at the well-rated Point A Hotel London Canary Wharf for only €71 per night for a double room! A great-value option for exploring the British capital, the hotel offers comfortable accommodation a",
+      "url": "https://www.fly4free.com/flight-deals/europe/cheap-hotel-in-london-e71/",
+      "source": "Fly4free.com",
+      "date": "2026-12-19T13:00:27+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/cheap-hotel-in-london-e71/",
+      "firstSeen": "2026-12-19T14:00:30.274020+00:00",
+      "priceOrig": {
+        "amount": 71,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "LYON na víkendy - 1 260 Kč",
       "summary": "Letenky na víkendové pobyty v Lyonu koupíme u Volotea. U aerolinky Volotea koupíme levné letenky z Prahy do Lyonu. Za zpáteční letenky zaplatíme 50 EUR, tedy asi 1 260 Kč, a to s využitím klubu Megavolotea (viz popis níže). Za tuto nebo vel",
@@ -12,6 +41,19 @@
       "image": "",
       "id": "https://honzovyletenky.cz/lyon-na-vikendy/",
       "firstSeen": "2026-12-19T12:00:32.328547+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Dovolená u pláže Matagorda na Lanzarote: Týden z Prahy ve skvěle hodnoceném hotelu s All Inclusive za 14 590 Kč",
+      "summary": "Lanzarote z Prahy na osm dní u pláže Matagorda. Čekají na vás dva bazény, prostorné apartmány Morromar The Home Collection a all inclusive za 14 590 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/dovolena-u-plaze-matagorda-na-lanzarote-tyden-z-prahy-ve-skvele-hodnocenem-hotelu-s-all-inclusive-za-14-590-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-19T12:23:59+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": 14590,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/dovolena-u-plaze-matagorda-na-lanzarote-tyden-z-prahy-ve-skvele-hodnocenem-hotelu-s-all-inclusive-za-14-590-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-19T14:00:30.274020+00:00",
       "priceOrig": null
     },
     {
@@ -29,6 +71,19 @@
         "amount": 469,
         "cur": "EUR"
       }
+    },
+    {
+      "title": "Pegasus Airlines: Praha - Sharm El Sheikh - 3 790 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-19T12:00:00+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": 3790,
+      "image": "",
+      "id": "836",
+      "firstSeen": "2026-12-19T14:00:30.274020+00:00",
+      "priceOrig": null
     },
     {
       "title": "Exotic combination of flights 😎 🌴 2-in-1 flights from many European cities to Cape Verde & Recife, Brazil from €575",
@@ -3790,106 +3845,6 @@
       "firstSeen": "2026-12-12T16:00:46.243626+00:00",
       "priceOrig": {
         "amount": 63,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Full-service flights from Vienna to South Korea for €566",
-      "summary": "Immerse yourself in a blend of ancient traditions and modern wonders with these Air China flights to Seoul from €566 for a round trip.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-seoul-e566/",
-      "source": "Fly4free.com",
-      "date": "2026-12-12T14:00:21+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-seoul-e566/",
-      "firstSeen": "2026-12-12T14:52:51.404985+00:00",
-      "priceOrig": {
-        "amount": 566,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Last minute Egypt za 9 990 Kč: Týden v 5* resortu s All Inclusive, odlet z Ostravy",
-      "summary": "Písečná pláž, šnorchlování u korálového útesu i aquapark. To vše nabízí 5* Lazuli Hotel & Resort v egyptské Marsa Alam. Více o dovolené s Čedokem v článku.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/last-minute-egypt-za-9-990-kc-tyden-v-5-resortu-s-all-inclusive-odlet-z-ostravy?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-12T14:00:11+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": 9990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/last-minute-egypt-za-9-990-kc-tyden-v-5-resortu-s-all-inclusive-odlet-z-ostravy?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-12T14:00:45.961748+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Cheap full-service flights from Manchester to several Chinese cities from £394. Open-jaw from £417",
-      "summary": "Juneyao Airlines are offering discounted flights to Guangzhou, Beijing, Shanghai, and Hong Kong starting at only £394 for a round trip with checked bag included.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-china-p394/",
-      "source": "Fly4free.com",
-      "date": "2026-12-12T13:00:31+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-china-p394/",
-      "firstSeen": "2026-12-12T14:00:45.961748+00:00",
-      "priceOrig": {
-        "amount": 394,
-        "cur": "GBP"
-      }
-    },
-    {
-      "title": "United Airlines: Praha - Bogota - 12 790 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-12-12T13:00:00+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": 12790,
-      "image": "",
-      "id": "811",
-      "firstSeen": "2026-12-12T14:00:45.961748+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Vánoční zájezdy do Dominikány: 5* resort s all inclusive za 28 990 Kč",
-      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 17. – 26. prosinec 2026 Hotely: 5* Bakour Punta Cana Suites – all inclusive | 28 990 Kč 5* Hotel Vista Sol Punta Cana Beach Resort & SPA – all inclusiv",
-      "url": "https://zaletsi.cz/zajezdy/vanocni-zajezdy-do-dominikany-5-resort-s-all-inclusive/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-12T12:39:45+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": 28990,
-      "image": "",
-      "id": "https://zaletsi.cz/zajezdy/vanocni-zajezdy-do-dominikany-5-resort-s-all-inclusive/",
-      "firstSeen": "2026-12-12T14:00:45.961748+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Týdenní exotika v Thajsku (Krabi) přes silvestra ve 4* hotelu z Prahy za 29 980 Kč",
-      "summary": "Vstupte do nového roku v Thajsku v Krabi přímým letem z Prahy za 29 980 Kč. Týdenní pobyt ve 4* hotelu s polopenzí, výlety lodí i večery u moře.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/tydenni-exotika-v-thajsku-krabi-pres-silvestra-ve-4-hotelu-z-prahy-za-29-980-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-12T12:29:50+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": 29980,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/tydenni-exotika-v-thajsku-krabi-pres-silvestra-ve-4-hotelu-z-prahy-za-29-980-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-12T14:00:45.961748+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "City break in Bavaria 🥨 🍻 Well-rated 4* hotel in Munich for €68/double",
-      "summary": "Discover the Bavarian capital’s lively beer halls, traditional beer gardens, historic squares, and fascinating museums while keeping your accommodation costs low.",
-      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-munich-e68/",
-      "source": "Fly4free.com",
-      "date": "2026-12-12T12:00:55+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-munich-e68/",
-      "firstSeen": "2026-12-12T14:00:45.961748+00:00",
-      "priceOrig": {
-        "amount": 68,
         "cur": "EUR"
       }
     }
