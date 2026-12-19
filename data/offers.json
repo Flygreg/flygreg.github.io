@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-19T20:00:30.247323+00:00",
+  "updated": "2026-12-19T22:00:31.228134+00:00",
   "offers": [
+    {
+      "title": "Lednová exotika na Zanzibaru za 30 490 Kč. Týden v 5* resortu s All Inclusive",
+      "summary": "Vyměňte lednovou zimu za bílé pláže Zanzibaru. Už 3. ledna můžete z Prahy odletět na týden do 5* resortu s All Inclusive. Podívejte se na nabídku.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/lednova-exotika-na-zanzibaru-za-30-490-kc-tyden-v-5-resortu-s-all-inclusive?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-19T21:06:52+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": 30490,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/lednova-exotika-na-zanzibaru-za-30-490-kc-tyden-v-5-resortu-s-all-inclusive?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-19T22:00:31.228134+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Cheap flights from Vienna to Mumbai, India for €385",
+      "summary": "Discover the vibrant energy of Mumbai with this exceptional AZAL flight deal from Vienna. Travelers can fly to India’s largest city from just €385 return, making it an excellent opportunity to experience one of Asia’s most dynamic destinati",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-mumbai-e385/",
+      "source": "Fly4free.com",
+      "date": "2026-12-19T20:53:48+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-mumbai-e385/",
+      "firstSeen": "2026-12-19T22:00:31.228134+00:00",
+      "priceOrig": {
+        "amount": 385,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "British Airways & Finnair flights from Warsaw to Toronto, Canada for €489 or €509 over Summer ☀️",
       "summary": "Ready to experience Canada's incredible natural wonders, vibrant cities, and stunning landscapes? Oneworld partners have launched an amazing sale with flights from Poland's capital at unbeatable prices.",
@@ -3819,35 +3848,6 @@
       "firstSeen": "2026-12-13T10:00:45.887701+00:00",
       "priceOrig": {
         "amount": 199,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Vánoce na portugalské Madeiře za 11 990 Kč s pobytem ve 4* hotelu u Atlantiku",
-      "summary": "Vánoce u Atlantiku? Čedok nabízí týdenní zájezd z Prahy za 11 990 Kč se snídaní ve 4* hotelu. Čekají vás vánoční trhy i krásná příroda. Prohlédněte si zájezd.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/vanoce-na-portugalske-madeire-za-11-990-kc-s-pobytem-ve-4-hotelu-u-atlantiku?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-12T21:07:56+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": 11990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/vanoce-na-portugalske-madeire-za-11-990-kc-s-pobytem-ve-4-hotelu-u-atlantiku?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-12T22:00:45.394341+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Xmas in Sri Lanka 🎅 🌴 Full-service direct charter flights from Poland to Colombo from €519",
-      "summary": "Enter Air is offering discounted flights to Colombo from just €519 return, making Sri Lanka an easy last-minute option for anyone craving beaches, jungle, tea country and a completely different climate.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e519/",
-      "source": "Fly4free.com",
-      "date": "2026-12-12T20:55:20+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e519/",
-      "firstSeen": "2026-12-12T22:00:45.394341+00:00",
-      "priceOrig": {
-        "amount": 519,
         "cur": "EUR"
       }
     }
