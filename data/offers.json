@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-19T18:34:31.202023+00:00",
+  "updated": "2026-12-19T20:00:30.247323+00:00",
   "offers": [
     {
+      "title": "British Airways & Finnair flights from Warsaw to Toronto, Canada for €489 or €509 over Summer ☀️",
+      "summary": "Ready to experience Canada's incredible natural wonders, vibrant cities, and stunning landscapes? Oneworld partners have launched an amazing sale with flights from Poland's capital at unbeatable prices.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-toronto-e489/",
+      "source": "Fly4free.com",
+      "date": "2026-12-19T19:30:26+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-toronto-e489/",
+      "firstSeen": "2026-12-19T20:00:30.247323+00:00",
+      "priceOrig": {
+        "amount": 489,
+        "cur": "EUR"
+      }
+    },
+    {
       "title": "Unbeatable fares! 💥 Cheap open-jaw full-service flights from Dublin to South Africa, returning to European cities from €243",
-      "summary": "Take advantage of these incredible British Airways, Aer Lingus & Virgin Atlantic deal with fares starting at just €243 return! Fly into South Africa and choose from numerous European cities for your return journey, making it easier to plan",
+      "summary": "Take advantage of these incredible British Airways, Aer Lingus & Virgin Atlantic deal with fares starting at just €243 return! Fly into South Africa and choose the destination you prefer for your return journey, making it easier to plan a m",
       "url": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-to-south-africa/",
       "source": "Fly4free.com",
       "date": "2026-12-19T18:30:01+00:00",
@@ -3832,38 +3848,6 @@
       "firstSeen": "2026-12-12T22:00:45.394341+00:00",
       "priceOrig": {
         "amount": 519,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "XMAS & NYE🎄 🍾 Cheap non-stop flights from Paris to Montreal, Canada from €352",
-      "summary": "Looking for an incredible escape to Canada? This limited-time flight deal makes it easier than ever! Air Transat is offering discounted direct flights to Montreal from just €352 return, offering one of the most affordable ways to experience",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-montreal-e353-3/",
-      "source": "Fly4free.com",
-      "date": "2026-12-12T19:50:18+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-montreal-e353-3/",
-      "firstSeen": "2026-12-12T20:00:44.919199+00:00",
-      "priceOrig": {
-        "amount": 352,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Fantastic last-minute fares to Malaysia! 😎 🌴 Cheap full-service direct charter flights from Warsaw to Penang for €497",
-      "summary": "Fancy swapping European autumn for street-food nights, tropical heat and one of Southeast Asia’s most atmospheric islands? LOT is offering direct return flights from Warsaw to Penang from just €497 — a rare chance to reach this Malaysian is",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-penang-e497-2/",
-      "source": "Fly4free.com",
-      "date": "2026-12-12T18:45:21+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-penang-e497-2/",
-      "firstSeen": "2026-12-12T20:00:44.919199+00:00",
-      "priceOrig": {
-        "amount": 497,
         "cur": "EUR"
       }
     }
