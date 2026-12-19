@@ -1,6 +1,77 @@
 {
-  "updated": "2026-12-19T10:00:29.719846+00:00",
+  "updated": "2026-12-19T12:00:32.328547+00:00",
   "offers": [
+    {
+      "title": "LYON na víkendy - 1 260 Kč",
+      "summary": "Letenky na víkendové pobyty v Lyonu koupíme u Volotea. U aerolinky Volotea koupíme levné letenky z Prahy do Lyonu. Za zpáteční letenky zaplatíme 50 EUR, tedy asi 1 260 Kč, a to s využitím klubu Megavolotea (viz popis níže). Za tuto nebo vel",
+      "url": "https://honzovyletenky.cz/lyon-na-vikendy/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-19T12:37:41+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": 1260,
+      "image": "",
+      "id": "https://honzovyletenky.cz/lyon-na-vikendy/",
+      "firstSeen": "2026-12-19T12:00:32.328547+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "HIGH SEASON ☀️ Cheap full-service flights from Italy to Cambodia from €469",
+      "summary": "Take advantage of an exceptional Air China long-haul deal and fly in comfort to the enchanting landscapes of Cambodia starting at only €469 return.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-cambodia-e469/",
+      "source": "Fly4free.com",
+      "date": "2026-12-19T12:00:17+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-cambodia-e469/",
+      "firstSeen": "2026-12-19T12:00:32.328547+00:00",
+      "priceOrig": {
+        "amount": 469,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Exotic combination of flights 😎 🌴 2-in-1 flights from many European cities to Cape Verde & Recife, Brazil from €575",
+      "summary": "Why settle for one tropical destination when you can explore two? This exotic flight combination lets you discover the beautiful beaches and volcanic landscapes of Cape Verde before heading to Recife, for a taste of South American culture,",
+      "url": "https://www.fly4free.com/flight-deals/europe/trip-from-europe-to-cape-verde-and-recife-e575/",
+      "source": "Fly4free.com",
+      "date": "2026-12-19T11:00:10+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/trip-from-europe-to-cape-verde-and-recife-e575/",
+      "firstSeen": "2026-12-19T12:00:32.328547+00:00",
+      "priceOrig": {
+        "amount": 575,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Silvestrovská plavba po Karibiku s českým delegátem - poznávací zájezd za 54 990 Kč",
+      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 27. prosinec 2026 – 7. leden 2027 Hotely: Silvestrovská plavba po Karibiku s českým delegátem – poznávací zájezd – plná penze | 54 990 Kč O akci Silves",
+      "url": "https://zaletsi.cz/zajezdy/silvestrovska-plavba-po-karibiku-s-ceskym-delegatem-poznavaci-zajezd/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-19T10:58:16+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": 54990,
+      "image": "",
+      "id": "https://zaletsi.cz/zajezdy/silvestrovska-plavba-po-karibiku-s-ceskym-delegatem-poznavaci-zajezd/",
+      "firstSeen": "2026-12-19T12:00:32.328547+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Z Prahy rovnou na pláže Ao Nang – týdenní dovolená v Thajsku ve 4* resortu s polopenzí za 27 990 Kč",
+      "summary": "Odleťte do Thajska bez přestupů. Týdenní dovolená v Krabi přímým letem z Prahy ve skvěle hodnoceném 4hvězdičkovém resortu s polopenzí za 27 990 Kč.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/z-prahy-rovnou-na-plaze-ao-nang-tydenni-dovolena-v-thajsku-ve-4-resortu-s-polopenzi-za-27-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-19T10:37:41+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": 27990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/z-prahy-rovnou-na-plaze-ao-nang-tydenni-dovolena-v-thajsku-ve-4-resortu-s-polopenzi-za-27-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-19T12:00:32.328547+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Levné letenky do Bristolu, Anglie – 1070 Kč z Prahy",
       "summary": "Bristol je město, kde každá ulice vypráví jiný příběh – gotické věže starého přístavu se tu mísí s industriálními budovami přeměněnými na galerie, kavárny a kluby, a celé to drží pohromadě Cliftonský visutý most tyčící se nad údolím řeky Av",
@@ -13,6 +84,22 @@
       "id": "https://www.levneletenkyzprahy.cz/2793_levne-letenky-do-bristolu,-anglie-–-1070-kc-z-prahy",
       "firstSeen": "2026-12-19T10:00:29.719846+00:00",
       "priceOrig": null
+    },
+    {
+      "title": "PEAK SEASON 🌴 🥥 Non-stop flights from Frankfurt to exotic Maldives for €578",
+      "summary": "Take advantage of this Condor flight deal with non-stop connections from Frankfurt to one of the world's most sought-after tropical destinations. The Maldives are at their best during this time of year, making this direct-flight offer an ex",
+      "url": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-frankfurt-to-the-maldives-e578/",
+      "source": "Fly4free.com",
+      "date": "2026-12-19T10:00:56+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-frankfurt-to-the-maldives-e578/",
+      "firstSeen": "2026-12-19T12:00:32.328547+00:00",
+      "priceOrig": {
+        "amount": 578,
+        "cur": "EUR"
+      }
     },
     {
       "title": "Emirates deal 😎 ✌️ Full-service flights from many European cities to South East Asia from €547",
@@ -3805,87 +3892,6 @@
         "amount": 68,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Vánoce v Keni přímým letem z Ostravy: zájezdy s all inclusive od 21 990 Kč",
-      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 18. – 25. prosinec 2026 Hotely: 4* Hotel Travellers Beach Hotel & Club polopenze | 24 990 Kč 21 990 Kč all inclusive | 27 490 Kč 5* Diamonds Malindi –",
-      "url": "https://zaletsi.cz/zajezdy/vanoce-v-keni-primym-letem-z-ostravy-zajezdy-s-all-inclusive/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-12T11:16:58+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": 21990,
-      "image": "",
-      "id": "https://zaletsi.cz/zajezdy/vanoce-v-keni-primym-letem-z-ostravy-zajezdy-s-all-inclusive/",
-      "firstSeen": "2026-12-08T18:37:23.020596+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Kodaň z Prahy během jara. Od 1 770 Kč.",
-      "summary": "Kodaň z Prahy během jara od 1 770 Kč.",
-      "url": "https://www.obletsvet.cz/akcni-letenka/praha-kodan-behem-jara",
-      "source": "Obletsvet.cz",
-      "date": "2026-12-12T11:11:36+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": 1770,
-      "image": "",
-      "id": "https://www.obletsvet.cz/akcni-letenka/praha-kodan-behem-jara",
-      "firstSeen": "2026-12-12T12:00:45.336478+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Off to Mexico’s Pacific Coast 🌊 🌵 Cheap flights from many European cities to Baja California from €451",
-      "summary": "If you want Mexico without the classic Caribbean-resort feel, Baja California is a very different kind of trip. Condor is offering return flights from several European cities to Baja California from just €451, opening the door to a road tri",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e451-2/",
-      "source": "Fly4free.com",
-      "date": "2026-12-12T11:00:34+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e451-2/",
-      "firstSeen": "2026-12-12T12:00:45.336478+00:00",
-      "priceOrig": {
-        "amount": 451,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Malaga, Španělsko – letenky z Prahy za 2495 Kč, z Ostravy za 1278 Kč",
-      "summary": "Malaga má v sobě něco, co vás přiměje chodit a chodit – a ani si nevšimnete, jak ubývají hodiny. Staré město se dá číst jako architektonická kniha: maurská Alcazaba tyčící se nad střechami, katedrála La Manquita s jednou věží čekající na do",
-      "url": "https://www.levneletenkyzprahy.cz/2786_malaga,-spanelsko-–-letenky-z-prahy-za-2495-kc,-z-ostravy-za-1278-kc",
-      "source": "Levné letenky z Prahy",
-      "date": "2026-12-12T10:52:14+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": 2495,
-      "image": "",
-      "id": "https://www.levneletenkyzprahy.cz/2786_malaga,-spanelsko-–-letenky-z-prahy-za-2495-kc,-z-ostravy-za-1278-kc",
-      "firstSeen": "2026-12-12T10:00:44.579762+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Týdenní vánoční dovolená v 5* resortu v Dominikánské republice s All Inclusive a přímým letem z Prahy za 28 990 Kč",
-      "summary": "Prožijte Vánoce v Karibiku! Týdenní dovolená v 5* resortu Bakour Punta Cana Suites s all inclusive a přímým letem z Prahy nyní zlevnila na 28 990 Kč.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/tydenni-vanocni-dovolena-v-5-resortu-v-dominikanske-republice-s-all-inclusive-a-primym-letem-z-prahy-za-28-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-12T10:50:09+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": 28990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/tydenni-vanocni-dovolena-v-5-resortu-v-dominikanske-republice-s-all-inclusive-a-primym-letem-z-prahy-za-28-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-12T12:00:45.336478+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Levně z Prahy do SKOTSKA - 1 580 Kč",
-      "summary": "Z Prahy do Skotska pořídíme levné letenky u Edinburghu. Zpáteční letenky z Prahy do Edinburghu pořídíme už za 1 580 Kč. Nejlevnější letenky jsou dostupné na únorové termíny a to hlavně na delší týdenní termíny. V ceně základního tarifu od a",
-      "url": "https://honzovyletenky.cz/levne-z-prahy-do-skotska-2/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-12T10:47:02+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": 1580,
-      "image": "",
-      "id": "https://honzovyletenky.cz/levne-z-prahy-do-skotska-2/",
-      "firstSeen": "2026-12-12T10:00:44.579762+00:00",
-      "priceOrig": null
     }
   ]
 }
