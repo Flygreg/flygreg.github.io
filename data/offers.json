@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-19T18:00:33.385193+00:00",
+  "updated": "2026-12-19T18:34:31.202023+00:00",
   "offers": [
+    {
+      "title": "Unbeatable fares! 💥 Cheap open-jaw full-service flights from Dublin to South Africa, returning to European cities from €243",
+      "summary": "Take advantage of these incredible British Airways, Aer Lingus & Virgin Atlantic deal with fares starting at just €243 return! Fly into South Africa and choose from numerous European cities for your return journey, making it easier to plan",
+      "url": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-to-south-africa/",
+      "source": "Fly4free.com",
+      "date": "2026-12-19T18:30:01+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-to-south-africa/",
+      "firstSeen": "2026-12-19T18:34:31.202023+00:00",
+      "priceOrig": {
+        "amount": 243,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Bargain fares 😎 Cheap full-service flights from Manchester to several Chinese cities from £393",
+      "summary": "Take advantage of these discounted Juneyao Airlines fares to discover Hong Kong's spectacular harbour, famous food markets, the Great Wall near Beijing, or head to Guangzhou for authentic Cantonese cuisine, fascinating temples and a taste o",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-china-p393/",
+      "source": "Fly4free.com",
+      "date": "2026-12-19T18:00:47+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-china-p393/",
+      "firstSeen": "2026-12-19T18:34:31.202023+00:00",
+      "priceOrig": {
+        "amount": 393,
+        "cur": "GBP"
+      }
+    },
     {
       "title": "Z Ostravy rovnou do Afriky: 8 dní v Keni s All Inclusive za 23 990 Kč",
       "summary": "Začněte nový rok u Indického oceánu! Odlet 1. ledna z Ostravy, 8 dní v Keni ve 4* hotelu AHG Lion Beach s All Inclusive za 23 990 Kč.",
@@ -3834,19 +3866,6 @@
         "amount": 497,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Záletník 246: Praha přijde o lety do Corku, SpiceJet bojuje o přežití",
-      "summary": "Do světa vylétá další díl našeho magazínu Záletník – na křídlech nese pořadové číslo 246. A na jaká témata si dnes posvítíme? Aer Lingus ukončí lety mezi Prahou a Corkem. Indická aerolinka SpiceJet bojuje o přežití. Skupina Air France-KLM m",
-      "url": "https://zaletsi.cz/magazin/zaletnik-246/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-12T18:10:48+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://zaletsi.cz/magazin/zaletnik-246/",
-      "firstSeen": "2026-12-12T22:00:45.394341+00:00",
-      "priceOrig": null
     }
   ]
 }

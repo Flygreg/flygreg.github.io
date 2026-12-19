@@ -14,10 +14,10 @@
       "ok": false,
       "items": 0,
       "attempts": [
-        "FlightTipsFeedReader: HTTP 200, 4581 B"
+        "FlightTipsFeedReader: URLError: <urlopen error timed out>",
+        "browser: URLError: <urlopen error timed out>"
       ],
-      "error": "ParseError: syntax error: line 2, column 0",
-      "body_start": "        \n<!doctype html>\n<html>\n  <head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <title>Delist portal</title> \n    <script src=\"https://"
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "name": "AkčníLetenky.com",
@@ -51,7 +51,7 @@
       "ok": true,
       "items": 50,
       "attempts": [
-        "FlightTipsFeedReader: HTTP 200, 75352 B"
+        "FlightTipsFeedReader: HTTP 200, 75918 B"
       ],
       "error": ""
     },
