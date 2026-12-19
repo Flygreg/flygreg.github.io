@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:00:28Z",
+ "updated": "2026-12-19T16:00:31Z",
  "sources": [
   {
    "name": "Cartop",
@@ -19,19 +19,19 @@
     ],
     [
      2,
-     814660,
+     814470,
      13,
      10
     ],
     [
      3,
-     804980,
+     804937,
      13,
      10
     ],
     [
      4,
-     813288,
+     813055,
      13,
      10
     ],
@@ -43,7 +43,7 @@
     ],
     [
      6,
-     818631,
+     818864,
      13,
      10
     ]
@@ -55,15 +55,21 @@
    "name": "Carhunt",
    "ok": true,
    "complete": false,
-   "pages": 25,
-   "cards": 220,
+   "pages": 26,
+   "cards": 229,
    "noPrice": 0,
    "requests": 27,
-   "note": "https://carhunt.cz/nabidka-vozu/page/2/: HTTPError 500 dosažen strop počtu stran",
+   "note": "dosažen strop počtu stran",
    "pageLog": [
     [
      1,
      242444,
+     9,
+     9
+    ],
+    [
+     2,
+     243097,
      9,
      9
     ],
@@ -307,19 +313,19 @@
    "pageLog": [
     [
      1,
-     345951,
+     345924,
      12,
      12
     ],
     [
      2,
-     343661,
+     343634,
      12,
      12
     ],
     [
      3,
-     344041,
+     344014,
      12,
      12
     ],
