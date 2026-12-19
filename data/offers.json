@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-19T14:15:06.463661+00:00",
+  "updated": "2026-12-19T16:00:31.278633+00:00",
   "offers": [
+    {
+      "title": "Lednový Egypt z Prahy za 10 690 Kč – 8 dní s All Inclusive u Rudého moře v Hurghadě",
+      "summary": "Dovolená v Egyptě z Prahy za 10 690 Kč na osobu. All Inclusive u Rudého moře, pozvolný vstup do vody a zázemí pro odpočinek i výlety.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/lednovy-egypt-z-prahy-za-10-690-kc-8-dni-s-all-inclusive-u-rudeho-more-v-hurghade?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-19T15:18:26+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": 10690,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/lednovy-egypt-z-prahy-za-10-690-kc-8-dni-s-all-inclusive-u-rudeho-more-v-hurghade?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-19T16:00:31.278633+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Romantic escape! 💕 🥂 Well-rated hotel in the heart of Venice for €69/double",
+      "summary": "This hotel is a beautiful choice for a romantic Venice trip: atmospheric enough to feel like part of the destination itself, exceptionally central, yet tucked away from the busiest pedestrian routes. If you want chandeliers, canals, histori",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-venice-e69/",
+      "source": "Fly4free.com",
+      "date": "2026-12-19T15:00:45+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-venice-e69/",
+      "firstSeen": "2026-12-19T16:00:31.278633+00:00",
+      "priceOrig": {
+        "amount": 69,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "HIGH SEASON 🌴 🥥 Flights from Czechia & Italy to Zanzibar from €484",
       "summary": "A very strong fare for a proper Indian Ocean beach trip: Air Cairo is offering affordable flights to Zanzibar from just €484 return.",
@@ -3832,35 +3861,6 @@
       "firstSeen": "2026-12-12T18:00:45.145724+00:00",
       "priceOrig": {
         "amount": 511,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Last minute na východní pobřeží Zanzibaru: Týden s All Inclusive v 5* resortu z Bratislavy za 21 990 Kč",
-      "summary": "Týdenní last minute zájezd na Zanzibar z Bratislavy nově jen za 21 990 Kč na osobu. Ubytování v 5* resortu Matemwe Sands s all inclusive. Odlet zítra!",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/last-minute-na-vychodni-pobrezi-zanzibaru-tyden-s-all-inclusive-v-5-resortu-z-bratislavy-za-21-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-12T15:20:13+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": 21990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/last-minute-na-vychodni-pobrezi-zanzibaru-tyden-s-all-inclusive-v-5-resortu-z-bratislavy-za-21-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-12T16:00:46.243626+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "London hotel deal 🇬🇧 Cheap stay at the well-rated Four Points Flex by Sheraton for €63/double",
-      "summary": "A tempting deal for your next UK escape! Stay at the well-rated Four Points Flex by Sheraton Hotel for only €63 per night for a double room! A great-value option for exploring the British capital, the hotel offers comfortable accommodation",
-      "url": "https://www.fly4free.com/flight-deals/europe/cheap-sheraton-hotel-in-london-e63/",
-      "source": "Fly4free.com",
-      "date": "2026-12-12T15:00:08+00:00",
-      "dateLabel": "12. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/cheap-sheraton-hotel-in-london-e63/",
-      "firstSeen": "2026-12-12T16:00:46.243626+00:00",
-      "priceOrig": {
-        "amount": 63,
         "cur": "EUR"
       }
     }
