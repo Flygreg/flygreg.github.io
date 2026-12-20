@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-20T18:29:26.776400+00:00",
+  "updated": "2026-12-20T20:00:31.809754+00:00",
   "offers": [
+    {
+      "title": "Cheap flights from many European cities to Vancouver, Western Canada 🍁 from €459",
+      "summary": "Breathe in the mountain air, stroll through Stanley Park, and soak up the vibes of one of Canada’s coolest cities! Book now discounted Condor flights starting at €459 return and let the journey begin.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-vancouver-e459/",
+      "source": "Fly4free.com",
+      "date": "2026-12-20T20:00:33+00:00",
+      "dateLabel": "20. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-vancouver-e459/",
+      "firstSeen": "2026-12-20T20:00:31.809754+00:00",
+      "priceOrig": {
+        "amount": 459,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "LOT non-stop flights from Warsaw to Kazakhstan for €376",
+      "summary": "Board a comfortable, LOT direct flight and arrive in one of Central Asia’s most captivating destinations. Kazakhstan invites you to discover its dramatic landscapes, from the snow-capped peaks of the Tian Shan mountains to the serene blue o",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-astana-e374/",
+      "source": "Fly4free.com",
+      "date": "2026-12-20T19:00:31+00:00",
+      "dateLabel": "20. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-astana-e374/",
+      "firstSeen": "2026-12-20T20:00:31.809754+00:00",
+      "priceOrig": {
+        "amount": 376,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Přímým letem do Punta Cany z Prahy – Dominikánská republika na 7 dní v 5* resortu s All Inclusive za 34 990 Kč",
       "summary": "7 dní v Dominikánské republice přímým letem z Prahy. Pětihvězdičkový resort Bakour Punta Cana Suites u pláže Cabeza de Toro, all inclusive a cena od 34 990 Kč.",
@@ -3844,48 +3876,6 @@
         "amount": 423,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Full-service flights from Manchester to Tokyo, Japan for £574",
-      "summary": "Dreaming of Japan? Discover the perfect opportunity to explore the incredible city of Tokyo with discounted Juneyao Airways flights from Manchester starting from just £574 return. A summer trip to Japan offers the ideal mix of futuristic ci",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-tokyo-p574/",
-      "source": "Fly4free.com",
-      "date": "2026-12-13T19:00:22+00:00",
-      "dateLabel": "13. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-tokyo-p574/",
-      "firstSeen": "2026-12-13T20:00:44.812029+00:00",
-      "priceOrig": {
-        "amount": 574,
-        "cur": "GBP"
-      }
-    },
-    {
-      "title": "Poznávací zájezd: Zimní krajinou fjordů z Osla do Bergenu za 16 990 Kč",
-      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 16. – 20. prosinec 2026 Hotely: Zimní krajinou z Osla do Bergenu – Snídaně | 16 990 Kč O akci Zasněžené horské vrcholky, majestátní norské fjordy a ces",
-      "url": "https://zaletsi.cz/zajezdy/poznavaci-zajezd-zimni-krajinou-z-osla-do-bergenu/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-13T18:55:13+00:00",
-      "dateLabel": "13. 12. 2026",
-      "price": 16990,
-      "image": "",
-      "id": "https://zaletsi.cz/zajezdy/poznavaci-zajezd-zimni-krajinou-z-osla-do-bergenu/",
-      "firstSeen": "2026-12-13T20:00:44.812029+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Levně do BERGAMA - 856 Kč",
-      "summary": "Za výhodnou cenu pořídíme letenky na sever Itálie. Zpáteční letenky z Prahy do Bergama pořídíme už za 856 Kč. Nejlevnější letenky pořídíme na zimní termíny, v únoru najdeme i pěkně časové polohy třeba kolem víkendu. V ceně základního tarifu",
-      "url": "https://honzovyletenky.cz/levne-do-bergama-5/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-13T18:52:42+00:00",
-      "dateLabel": "13. 12. 2026",
-      "price": 856,
-      "image": "",
-      "id": "https://honzovyletenky.cz/levne-do-bergama-5/",
-      "firstSeen": "2026-12-13T18:00:45.469876+00:00",
-      "priceOrig": null
     }
   ]
 }
