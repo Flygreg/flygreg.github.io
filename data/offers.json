@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-20T06:00:31.272137+00:00",
+  "updated": "2026-12-20T08:00:32.123289+00:00",
   "offers": [
+    {
+      "title": "HIGH SEASON ☀️ Full-service flights from Paris to Bangkok, Thailand for €570",
+      "summary": "China Eastern Airlines are offering discounted fares from France to the capital of Thailand! Book tickets starting at only €570 for a round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bangkok-e570/",
+      "source": "Fly4free.com",
+      "date": "2026-12-20T08:00:14+00:00",
+      "dateLabel": "20. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bangkok-e570/",
+      "firstSeen": "2026-12-20T08:00:32.123289+00:00",
+      "priceOrig": {
+        "amount": 570,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Ryanair: Norimberk - Porto - 950 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-20T07:00:00+00:00",
+      "dateLabel": "20. 12. 2026",
+      "price": 950,
+      "image": "",
+      "id": "837",
+      "firstSeen": "2026-12-20T08:00:32.123289+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Lednová exotika na Zanzibaru za 30 490 Kč. Týden v 5* resortu s All Inclusive",
       "summary": "Vyměňte lednovou zimu za bílé pláže Zanzibaru. Už 3. ledna můžete z Prahy odletět na týden do 5* resortu s All Inclusive. Podívejte se na nabídku.",
@@ -45,6 +74,19 @@
         "amount": 489,
         "cur": "EUR"
       }
+    },
+    {
+      "title": "Záletník 247: Nonstop lety z Vídně do Austrálie, konec Asiana Airlines",
+      "summary": "Do světa vylétá další díl našeho magazínu Záletník – na křídlech nese pořadové číslo 247. A na jaká témata si dnes posvítíme? Asiana Airlines po 38 letech končí. Austrian Airlines nabídnou lety z Vídně do Austrálie bez mezipřistání. Norwegi",
+      "url": "https://zaletsi.cz/magazin/zaletnik-247/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-19T18:31:02+00:00",
+      "dateLabel": "19. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://zaletsi.cz/magazin/zaletnik-247/",
+      "firstSeen": "2026-12-20T08:00:32.123289+00:00",
+      "priceOrig": null
     },
     {
       "title": "Unbeatable fares! 💥 Cheap open-jaw full-service flights from Dublin to South Africa, returning to European cities from €243",
@@ -3834,22 +3876,6 @@
       "id": "https://www.levneletenkyzprahy.cz/2787_letenky-dublin-v-uk,-anglie-z-prahy-za-1422-kc",
       "firstSeen": "2026-12-13T08:00:45.277125+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "Cheap direct flights from Amsterdam to the island of Sal, Cape Verde 🏝️ for €199",
-      "summary": "Sun, sea, and adventure await — don’t miss this excellent deal! Easyjet is offering discounted flights to the island of Sal starting at only €199 for a round trip.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-cape-verde-e199-2/",
-      "source": "Fly4free.com",
-      "date": "2026-12-13T08:00:25+00:00",
-      "dateLabel": "13. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-cape-verde-e199-2/",
-      "firstSeen": "2026-12-13T10:00:45.887701+00:00",
-      "priceOrig": {
-        "amount": 199,
-        "cur": "EUR"
-      }
     }
   ]
 }
