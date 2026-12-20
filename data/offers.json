@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-20T20:00:31.809754+00:00",
+  "updated": "2026-12-20T22:00:32.525528+00:00",
   "offers": [
+    {
+      "title": "BEST SEASON 🌴 British Airways direct flights from London to exotic Saint Lucia 🏝️ for £527",
+      "summary": "A beautiful Caribbean deal for anyone dreaming about something more scenic than a standard beach holiday: British Airways is showing direct flights from London to Saint Lucia from just £527 return.",
+      "url": "https://www.fly4free.com/flight-deals/europe/british-airways-flights-from-london-to-saint-lucia-p527/",
+      "source": "Fly4free.com",
+      "date": "2026-12-20T21:00:55+00:00",
+      "dateLabel": "20. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/british-airways-flights-from-london-to-saint-lucia-p527/",
+      "firstSeen": "2026-12-20T22:00:32.525528+00:00",
+      "priceOrig": {
+        "amount": 527,
+        "cur": "GBP"
+      }
+    },
+    {
+      "title": "V lednu na Kapverdy: Boa Vista a 5* resort s All Inclusive za 25 690 Kč",
+      "summary": "Lednové Kapverdy z Prahy! Užijte si týden na Boa Vistě v 5* resortu s all inclusive za 25 690 Kč na osobu. Rezervujte si svou dovolenou ještě dnes!",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/v-lednu-na-kapverdy-boa-vista-a-5-resort-s-all-inclusive-za-25-690-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-20T20:41:15+00:00",
+      "dateLabel": "20. 12. 2026",
+      "price": 25690,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/v-lednu-na-kapverdy-boa-vista-a-5-resort-s-all-inclusive-za-25-690-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-20T22:00:32.525528+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Cheap flights from many European cities to Vancouver, Western Canada 🍁 from €459",
       "summary": "Breathe in the mountain air, stroll through Stanley Park, and soak up the vibes of one of Canada’s coolest cities! Book now discounted Condor flights starting at €459 return and let the journey begin.",
@@ -3818,64 +3847,6 @@
       "id": "814",
       "firstSeen": "2026-12-14T08:00:46.684701+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "Full-service flights from London to Bali, Indonesia 🌴 🥥 for £503",
-      "summary": "Famous for its beautiful beaches, volcanic landscapes, Hindu temples and welcoming atmosphere, Bali is an excellent destination for both adventure and relaxation! Discover this stunning island with round-trip Xiamen Airlines flights to Denp",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-bali-p503/",
-      "source": "Fly4free.com",
-      "date": "2026-12-13T21:00:53+00:00",
-      "dateLabel": "13. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-bali-p503/",
-      "firstSeen": "2026-12-13T22:00:46.761390+00:00",
-      "priceOrig": {
-        "amount": 503,
-        "cur": "GBP"
-      }
-    },
-    {
-      "title": "Týden na Tenerife přes silvestra: Let z Prahy i 4* hotel s All Inclusive za 16 990 Kč",
-      "summary": "Zažijte silvestr a první dny nového roku u Atlantiku! Týdenní dovolená na Tenerife s odletem z Prahy, 4* hotelem a all inclusive vychází na 16 990 Kč.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-na-tenerife-pres-silvestra-let-z-prahy-i-4-hotel-s-all-inclusive-za-16-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-13T21:00:39+00:00",
-      "dateLabel": "13. 12. 2026",
-      "price": 16990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-na-tenerife-pres-silvestra-let-z-prahy-i-4-hotel-s-all-inclusive-za-16-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-13T22:00:46.761390+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Fuerteventura na týden s all inclusive. Od 14 590 Kč.",
-      "summary": "Fuerteventura na týden s all inclusive za 14 590 Kč.",
-      "url": "https://www.obletsvet.cz/akcni-letenka/fuerteventura-na-tyden-s-all-inclusive",
-      "source": "Obletsvet.cz",
-      "date": "2026-12-13T20:01:35+00:00",
-      "dateLabel": "13. 12. 2026",
-      "price": 14590,
-      "image": "",
-      "id": "https://www.obletsvet.cz/akcni-letenka/fuerteventura-na-tyden-s-all-inclusive",
-      "firstSeen": "2026-12-13T22:00:46.761390+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Cheap non-stop flights from Paris to New York for €423",
-      "summary": "Experience the magic of NYC — Broadway lights, Central Park strolls, and skyline views await! Book discounted Jetblue flights starting at only €423 for a round trip.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-new-york-e423/",
-      "source": "Fly4free.com",
-      "date": "2026-12-13T20:00:51+00:00",
-      "dateLabel": "13. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-new-york-e423/",
-      "firstSeen": "2026-12-13T22:00:46.761390+00:00",
-      "priceOrig": {
-        "amount": 423,
-        "cur": "EUR"
-      }
     }
   ]
 }
