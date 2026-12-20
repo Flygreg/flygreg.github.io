@@ -1,6 +1,103 @@
 {
-  "updated": "2026-12-20T10:00:31.371688+00:00",
+  "updated": "2026-12-20T12:00:29.468856+00:00",
   "offers": [
+    {
+      "title": "ŠPANĚLSKO za bezkonkurenční cenu - od 556 Kč",
+      "summary": "Po dlouhé době se objevily opravdu levné letenky do Španělska. Aerolinka Wizz Air má ve svém rezervačním systému za super cenu letenky z Bratislavy do Španělska. Nejlevnější letenky do Alicante pořídíme za 22 EUR (556 Kč), do Barcelony za 2",
+      "url": "https://honzovyletenky.cz/spanelsko-za-bezkonkurencni-cenu/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-20T12:57:40+00:00",
+      "dateLabel": "20. 12. 2026",
+      "price": 556,
+      "image": "",
+      "id": "https://honzovyletenky.cz/spanelsko-za-bezkonkurencni-cenu/",
+      "firstSeen": "2026-12-20T12:00:29.468856+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Týden v Egyptě s All Inclusive za 10 990 Kč: Oblast Abu Soma s odletem z Prahy",
+      "summary": "Týden v Egyptě s All Inclusive za 10 990 Kč z Prahy. Oblast Abu Soma, písčitá pláž, molo ke korálům, aquapark a příjemných cca 20 °C v lednu.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-v-egypte-s-all-inclusive-za-10-990-kc-oblast-abu-soma-s-odletem-z-prahy?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-20T11:30:05+00:00",
+      "dateLabel": "20. 12. 2026",
+      "price": 10990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-v-egypte-s-all-inclusive-za-10-990-kc-oblast-abu-soma-s-odletem-z-prahy?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-20T12:00:29.468856+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "HIGH SEASON ☀️ Cheap full-service flights from Frankfurt to Cambodia for €528",
+      "summary": "Take advantage of an exceptional China Southern Airlines deal and fly in comfort to the enchanting landscapes of Cambodia starting at only €528 return.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-cambodia-e528/",
+      "source": "Fly4free.com",
+      "date": "2026-12-20T11:00:41+00:00",
+      "dateLabel": "20. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-cambodia-e528/",
+      "firstSeen": "2026-12-20T12:00:29.468856+00:00",
+      "priceOrig": {
+        "amount": 528,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Maroko během ledna a února. Od 1 370 Kč.",
+      "summary": "Maroko během ledna a února od 1 370 Kč.",
+      "url": "https://www.obletsvet.cz/akcni-letenka/maroko-behem-ledna-a-unora",
+      "source": "Obletsvet.cz",
+      "date": "2026-12-20T10:28:05+00:00",
+      "dateLabel": "20. 12. 2026",
+      "price": 1370,
+      "image": "",
+      "id": "https://www.obletsvet.cz/akcni-letenka/maroko-behem-ledna-a-unora",
+      "firstSeen": "2026-12-20T12:00:29.468856+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Z Prahy kolem světa! Los Angeles, Nový Zéland, Fidži a Tokio na jedné letence. Letenky od 43 990 Kč",
+      "summary": "Pokud vám naše předchozí akce unikla nebo jste s koupí ještě váhali, letenky na cestu kolem světa z Prahy jsou stále k dispozici za 43 990 Kč.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/z-prahy-kolem-sveta-los-angeles-novy-zeland-fidzi-a-tokio-na-jedne-letence",
+      "source": "CestujLevne.com",
+      "date": "2026-12-20T10:04:16+00:00",
+      "dateLabel": "20. 12. 2026",
+      "price": 43990,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/z-prahy-kolem-sveta-los-angeles-novy-zeland-fidzi-a-tokio-na-jedne-letence",
+      "firstSeen": "2026-12-20T12:00:29.468856+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Full-service direct flights from Amsterdam to Mumbai, India from €491",
+      "summary": "Discover the vibrant colors and rich culture of India with these discounted Indigo flights to Mumbai from €491 for a round trip!",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-mumbai-e491/",
+      "source": "Fly4free.com",
+      "date": "2026-12-20T10:00:51+00:00",
+      "dateLabel": "20. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-mumbai-e491/",
+      "firstSeen": "2026-12-20T12:00:29.468856+00:00",
+      "priceOrig": {
+        "amount": 491,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Buzz: Bratislava - Malta - 810 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-20T10:00:00+00:00",
+      "dateLabel": "20. 12. 2026",
+      "price": 810,
+      "image": "",
+      "id": "838",
+      "firstSeen": "2026-12-20T12:00:29.468856+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Letenky do Budapešti z Prahy za 948 Kč",
       "summary": "Budapešť patří mezi evropská města, která zaujmou už při prvním pohledu z ulice – secesní fasády, kamenné mosty přes Dunaj a nábřeží s Parlamentem, které vypadá jako kulisa z jiného světa. Procházka po Budínském hradě nebo přes Řetězový mos",
@@ -3789,93 +3886,6 @@
       "id": "https://levnocestovani.cz/akcni-zajezdy/7-dni-na-kapverdach-z-prahy-5-resort-u-plaze-s-all-inclusive-za-22-990-kc?utm_source=rss&utm_medium=feed",
       "firstSeen": "2026-12-13T14:00:46.528999+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "Well-rated 4* hotel & spa in Florence, Tuscany 💕🍷 for €68/double",
-      "summary": "Explore Florence without stretching your travel budget! Ideally suited for a city break in Tuscany, this modern hotel provides a welcoming base for discovering Florence's incredible architecture, world-famous museums and charming streets. T",
-      "url": "https://www.fly4free.com/hotel/4-star-hotel-in-florence-e68-2/",
-      "source": "Fly4free.com",
-      "date": "2026-12-13T12:00:02+00:00",
-      "dateLabel": "13. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/hotel/4-star-hotel-in-florence-e68-2/",
-      "firstSeen": "2026-12-13T12:00:44.917669+00:00",
-      "priceOrig": {
-        "amount": 68,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Předvánoční Madeira z Prahy na 8 dní do 4* Vila Galé Santa Cruz se snídaní za 8 690 Kč",
-      "summary": "Utečte adventnímu shonu na Madeiru za 8 690 Kč! Týden z Prahy ve skvěle hodnoceném 4* hotelu Vila Galé Santa Cruz u oceánu se snídaní i bazény.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/predvanocni-madeira-z-prahy-na-8-dni-do-4-vila-gale-santa-cruz-se-snidani-za-8-690-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-13T11:10:53+00:00",
-      "dateLabel": "13. 12. 2026",
-      "price": 8690,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/predvanocni-madeira-z-prahy-na-8-dni-do-4-vila-gale-santa-cruz-se-snidani-za-8-690-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-13T12:00:44.917669+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Collection of cheap flights from many European cities to Fortaleza, Brazil 😎 🍹 from €486",
-      "summary": "New dates are available now! Escape the European cold with these cheap Iberia flights to Fortaleza, one of Brazil’s most exciting beach destinations, from just €486 return. Fortaleza is famous for its long sandy beaches, warm temperatures,",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-fortaleza-e486-2/",
-      "source": "Fly4free.com",
-      "date": "2026-12-13T11:00:03+00:00",
-      "dateLabel": "13. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-fortaleza-e486-2/",
-      "firstSeen": "2026-12-13T12:00:44.917669+00:00",
-      "priceOrig": {
-        "amount": 486,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Ryanair: Praha - Palermo - 978 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-12-13T11:00:00+00:00",
-      "dateLabel": "13. 12. 2026",
-      "price": 978,
-      "image": "",
-      "id": "812",
-      "firstSeen": "2026-12-13T12:00:44.917669+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Keňa přes Vánoce z Ostravy do 4* hotelu u pláže s polopenzí za 21 990 Kč",
-      "summary": "Oslavte Vánoce u Indického oceánu. Týden v Keni (Bamburi Beach) z Ostravy ve 4* resortu Travellers Beach s polopenzí za 21 990 Kč. Bazény i pláž.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/kena-pres-vanoce-z-ostravy-do-4-hotelu-u-plaze-s-polopenzi-za-21-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-13T10:30:01+00:00",
-      "dateLabel": "13. 12. 2026",
-      "price": 21990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/kena-pres-vanoce-z-ostravy-do-4-hotelu-u-plaze-s-polopenzi-za-21-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-13T12:00:44.917669+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Full-service flights from Frankfurt to Vietnam for €512",
-      "summary": "Dreaming of exploring Vietnam? This China Southern Airlines flight deal to Ho Chi Minh and Hanoi starts at just €512 round trip, offering an excellent opportunity to discover one of Southeast Asia’s most fascinating capitals without paying",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-vietnam-e512/",
-      "source": "Fly4free.com",
-      "date": "2026-12-13T10:00:49+00:00",
-      "dateLabel": "13. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-vietnam-e512/",
-      "firstSeen": "2026-12-13T10:00:45.887701+00:00",
-      "priceOrig": {
-        "amount": 512,
-        "cur": "EUR"
-      }
     }
   ]
 }
