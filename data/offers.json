@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:00:29.468856+00:00",
+  "updated": "2026-12-20T12:26:47.997138+00:00",
   "offers": [
     {
       "title": "ŠPANĚLSKO za bezkonkurenční cenu - od 556 Kč",
@@ -13,6 +13,22 @@
       "id": "https://honzovyletenky.cz/spanelsko-za-bezkonkurencni-cenu/",
       "firstSeen": "2026-12-20T12:00:29.468856+00:00",
       "priceOrig": null
+    },
+    {
+      "title": "B&B stay at the luxurious 5✨ Hilton Prague Atrium for €70/double",
+      "summary": "Discover Prague in style with an exceptional stay at the luxurious 5-star Hilton Prague Atrium for just €70 per double room. This fantastic B&B deal combines premium comfort, an excellent city-centre location and the high standards you woul",
+      "url": "https://www.fly4free.com/flight-deals/europe/5-star-hilton-hotel-in-prague-e70/",
+      "source": "Fly4free.com",
+      "date": "2026-12-20T12:00:41+00:00",
+      "dateLabel": "20. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/5-star-hilton-hotel-in-prague-e70/",
+      "firstSeen": "2026-12-20T12:26:47.997138+00:00",
+      "priceOrig": {
+        "amount": 70,
+        "cur": "EUR"
+      }
     },
     {
       "title": "Týden v Egyptě s All Inclusive za 10 990 Kč: Oblast Abu Soma s odletem z Prahy",
