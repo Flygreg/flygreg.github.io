@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-20T08:00:32.123289+00:00",
+  "updated": "2026-12-20T10:00:31.371688+00:00",
   "offers": [
+    {
+      "title": "Letenky do Budapešti z Prahy za 948 Kč",
+      "summary": "Budapešť patří mezi evropská města, která zaujmou už při prvním pohledu z ulice – secesní fasády, kamenné mosty přes Dunaj a nábřeží s Parlamentem, které vypadá jako kulisa z jiného světa. Procházka po Budínském hradě nebo přes Řetězový mos",
+      "url": "https://www.levneletenkyzprahy.cz/2794_letenky-do-budapesti-z-prahy-za-948-kc",
+      "source": "Levné letenky z Prahy",
+      "date": "2026-12-20T09:33:13+00:00",
+      "dateLabel": "20. 12. 2026",
+      "price": 948,
+      "image": "",
+      "id": "https://www.levneletenkyzprahy.cz/2794_letenky-do-budapesti-z-prahy-za-948-kc",
+      "firstSeen": "2026-12-20T10:00:31.371688+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Full-service flights from many European cities to Sri Lanka 🌴 from £480/€529",
+      "summary": "It’s your moment to discover paradise! Take advantage of discounted Gulf Air flights to Colombo starting at just €529 return. Step into a world of adventure, history, and natural beauty.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-europe-to-sri-lanka-e529/",
+      "source": "Fly4free.com",
+      "date": "2026-12-20T09:00:47+00:00",
+      "dateLabel": "20. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-europe-to-sri-lanka-e529/",
+      "firstSeen": "2026-12-20T10:00:31.371688+00:00",
+      "priceOrig": {
+        "amount": 480,
+        "cur": "GBP"
+      }
+    },
     {
       "title": "HIGH SEASON ☀️ Full-service flights from Paris to Bangkok, Thailand for €570",
       "summary": "China Eastern Airlines are offering discounted fares from France to the capital of Thailand! Book tickets starting at only €570 for a round trip.",
@@ -3847,35 +3876,6 @@
         "amount": 512,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Discover the amazing Banff National Park! 🏔️ 🌲 Cheap non-stop flights from Paris to Calgary, Canada for €342",
-      "summary": "Swap the usual NYE celebrations for an unforgettable Canadian adventure and kick off the new year surrounded by nature! Westjet is offering discounted direct flights to Calgary for just €342 return. Calgary is the perfect gateway to the spe",
-      "url": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-paris-to-calgary-e342-3/",
-      "source": "Fly4free.com",
-      "date": "2026-12-13T09:00:14+00:00",
-      "dateLabel": "13. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-paris-to-calgary-e342-3/",
-      "firstSeen": "2026-12-13T10:00:45.887701+00:00",
-      "priceOrig": {
-        "amount": 342,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Letenky Dublin v UK, Anglie z Prahy za 1422 Kč",
-      "summary": "Dublin má pověst města, kde se dobře žije – a taky dobře pije. Templebarská čtvrť s hospodami plnými živé muziky, Trinity College s legendárním Book of Kells, červené dvoupatrové autobusy a ten nenapodobitelný irský přízvuk, který uslyšíte",
-      "url": "https://www.levneletenkyzprahy.cz/2787_letenky-dublin-v-uk,-anglie-z-prahy-za-1422-kc",
-      "source": "Levné letenky z Prahy",
-      "date": "2026-12-13T08:39:14+00:00",
-      "dateLabel": "13. 12. 2026",
-      "price": 1422,
-      "image": "",
-      "id": "https://www.levneletenkyzprahy.cz/2787_letenky-dublin-v-uk,-anglie-z-prahy-za-1422-kc",
-      "firstSeen": "2026-12-13T08:00:45.277125+00:00",
-      "priceOrig": null
     }
   ]
 }
