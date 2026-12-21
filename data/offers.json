@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-21T20:00:32.648074+00:00",
+  "updated": "2026-12-21T22:00:30.958093+00:00",
   "offers": [
+    {
+      "title": "PRICE DROP 💥 Full-service flights from Paris & Amsterdam to Bali, Indonesia 🌴 for €547",
+      "summary": "Dreaming of the ultimate tropical getaway? Xiamen Airlines are offering discounted flights to Denpasar, with roundtrip fares starting from just €547 - a superb value for travel to Indonesia’s premier island escape!",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-amsterdam-to-bali-e547/",
+      "source": "Fly4free.com",
+      "date": "2026-12-21T21:00:03+00:00",
+      "dateLabel": "21. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-amsterdam-to-bali-e547/",
+      "firstSeen": "2026-12-21T22:00:30.958093+00:00",
+      "priceOrig": {
+        "amount": 547,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "HIGH SEASON ☀️ Full-service flights from Warsaw to Kuala Lumpur, Malaysia for €586",
+      "summary": "Pack your bags for an unforgettable adventure! Fly Air China to Kuala Lumpur starting at €586 roundtrip. Delicious cuisine, lush rainforests, tropical beaches, and vibrant culture are just a flight away.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-kuala-lumpur-e586-2/",
+      "source": "Fly4free.com",
+      "date": "2026-12-21T20:00:41+00:00",
+      "dateLabel": "21. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-kuala-lumpur-e586-2/",
+      "firstSeen": "2026-12-21T22:00:30.958093+00:00",
+      "priceOrig": {
+        "amount": 586,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Full-service flights from Paris to exotic Seychelles 🏝️ for €587",
       "summary": "The Seychelles are the kind of place that rarely disappoints expectations. Think powder-white beaches framed by giant granite boulders, crystal-clear turquoise water, lush tropical hills, and an atmosphere that feels wonderfully removed fro",
@@ -3762,35 +3794,6 @@
       "image": "",
       "id": "819",
       "firstSeen": "2026-12-15T08:00:24.746448+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "First minute direct flights from Amsterdam to Cancun, Mexico 🏖️ for €564",
-      "summary": "Take advantage of these discounted fares and explore the Mexican Riviera! TUI is offering direct flights from Amsterdam to Cancun starting at only €564 for a round trip.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-cancun-e564/",
-      "source": "Fly4free.com",
-      "date": "2026-12-14T21:00:41+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-cancun-e564/",
-      "firstSeen": "2026-12-14T22:00:25.834786+00:00",
-      "priceOrig": {
-        "amount": 564,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Last minute Lanzarote z Prahy už zítra: Týden ve 4* hotelu s All Inclusive za 18 590 Kč",
-      "summary": "Odleťte z Prahy už zítra na slunečné Lanzarote! Týdenní last minute zájezd do 4hvězdičkového hotelu Aequora s all inclusive pořídíte za 18 590 Kč.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/last-minute-lanzarote-z-prahy-uz-zitra-tyden-ve-4-hotelu-s-all-inclusive-za-18-590-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-14T20:41:19+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": 18590,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/last-minute-lanzarote-z-prahy-uz-zitra-tyden-ve-4-hotelu-s-all-inclusive-za-18-590-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-14T22:00:25.834786+00:00",
       "priceOrig": null
     }
   ]
