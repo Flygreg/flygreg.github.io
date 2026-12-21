@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-21T16:00:32.180217+00:00",
+  "updated": "2026-12-21T18:00:33.194057+00:00",
   "offers": [
+    {
+      "title": "Highly rated and stylish 4* hotel in Krakow for €54/double",
+      "summary": "Visit the beautiful city of Krakow! Book a double room at the highly rated 4* hotel for only €54/night.",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krakow-e54/",
+      "source": "Fly4free.com",
+      "date": "2026-12-21T17:00:14+00:00",
+      "dateLabel": "21. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krakow-e54/",
+      "firstSeen": "2026-12-21T18:00:33.194057+00:00",
+      "priceOrig": {
+        "amount": 54,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Akční letenky do TORONTA - 8 507 Kč",
       "summary": "Levné letenky do Toronta najdeme u Condora. U aerolinky Condor najdeme v aktuální akci letenky z Prahy do Toronta za 8 507 Kč. Po cestě máme jeden přestup ve Frankfurtu. Za tuto cenu najdeme buď krátké a nebo delší termíny v lednu. V ceně l",
@@ -12,6 +28,19 @@
       "image": "",
       "id": "https://honzovyletenky.cz/akcni-letenky-do-toronta-2/",
       "firstSeen": "2026-12-21T16:00:32.180217+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Z Prahy do Egypta přes silvestra na 15 dní do 5* resortu s All Inclusive za 21 090 Kč",
+      "summary": "Užijte si silvestra v Egyptě! Pobyt na 15 dní v resortu s aquaparkem, all inclusive a odletem z Prahy pořídíte za 21 090 Kč. Přes Fischer nebo EXIM tours.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/z-prahy-do-egypta-pres-silvestra-na-15-dni-do-5-resortu-s-all-inclusive-za-21-090-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-21T16:08:57+00:00",
+      "dateLabel": "21. 12. 2026",
+      "price": 21090,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/z-prahy-do-egypta-pres-silvestra-na-15-dni-do-5-resortu-s-all-inclusive-za-21-090-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-21T18:00:33.194057+00:00",
       "priceOrig": null
     },
     {
@@ -29,6 +58,19 @@
         "amount": 296,
         "cur": "EUR"
       }
+    },
+    {
+      "title": "Air China: Vídeň - Phuket - 12 990 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-21T16:00:00+00:00",
+      "dateLabel": "21. 12. 2026",
+      "price": 12990,
+      "image": "",
+      "id": "843",
+      "firstSeen": "2026-12-21T18:00:33.194057+00:00",
+      "priceOrig": null
     },
     {
       "title": "Tuscany getaway 💕🍷 Well-rated hotel & spa in lovely Val d’Orcia for €57/double",
@@ -3763,64 +3805,6 @@
         "amount": 440,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "PRICE DROP 💥 Cheap full-service flights from London to Bali, Indonesia 🌸 for £459",
-      "summary": "Incredible value for a tropical escape! China Southern Airlines are offering discounted flights to Denpasar from just £459 return, making this a great opportunity to discover Indonesia's island paradise. Spend your days exploring emerald-gr",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-bali-p459-2/",
-      "source": "Fly4free.com",
-      "date": "2026-12-14T18:00:24+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-bali-p459-2/",
-      "firstSeen": "2026-12-14T20:00:27.789446+00:00",
-      "priceOrig": {
-        "amount": 459,
-        "cur": "GBP"
-      }
-    },
-    {
-      "title": "Konec roku u Rudého moře – 14 dní v Egyptě s All Inclusive za 27 190 Kč",
-      "summary": "Čtrnáct dní slunce, šnorchlování a odpočinku v Marsa Alam. Sváteční pobyt ve 4* resortu Protels Crystal Beach s odletem z Prahy a all inclusive za 27 190 Kč.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/konec-roku-u-rudeho-more-14-dni-v-egypte-s-all-inclusive-za-27-190-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-14T17:53:44+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": 27190,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/konec-roku-u-rudeho-more-14-dni-v-egypte-s-all-inclusive-za-27-190-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-14T18:00:27.197380+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "HIGH SEASON 🌴 🥥 B&B stay at 4* Krabi Maritime Resort in Thailand for €62/double",
-      "summary": "Hotel bargain for your tropical escape! Book a bed and breakfast stay at the 4* resort starting at only €62 per night.",
-      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krabi-e62/",
-      "source": "Fly4free.com",
-      "date": "2026-12-14T17:00:39+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krabi-e62/",
-      "firstSeen": "2026-12-14T18:00:27.197380+00:00",
-      "priceOrig": {
-        "amount": 62,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Týdenní Madeira přes Vánoční svátky z Prahy: 4* hotel se snídaní za 11 990 Kč",
-      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 18. – 25. prosinec 2026 Hotely: 4* Hotel Vila Gale Santa Cruz – snídaně | 11 990 Kč O akci Štědrý den v příjemném jarním počasí, uprostřed zelené příro",
-      "url": "https://zaletsi.cz/zajezdy/tydenni-madeira-pres-vanocni-svatky-z-prahy-4-hotel-se-snidani/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-14T16:03:36+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": 11990,
-      "image": "",
-      "id": "https://zaletsi.cz/zajezdy/tydenni-madeira-pres-vanocni-svatky-z-prahy-4-hotel-se-snidani/",
-      "firstSeen": "2026-12-14T18:00:27.197380+00:00",
-      "priceOrig": null
     }
   ]
 }
