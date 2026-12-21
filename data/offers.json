@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-21T14:00:33.435878+00:00",
+  "updated": "2026-12-21T15:33:59.559123+00:00",
   "offers": [
+    {
+      "title": "Tuscany getaway 💕🍷 Well-rated hotel & spa in lovely Val d’Orcia for €57/double",
+      "summary": "Rolling hills, charming villages, excellent wine and a relaxing spa break: Tuscany has everything you need for a memorable getaway! Head to Montepulciano and enjoy a stay at this well-rated hotel with spa facilities, perfect for unwinding a",
+      "url": "https://www.fly4free.com/hotel/cheap-hotel-in-tuscany-e57/",
+      "source": "Fly4free.com",
+      "date": "2026-12-21T15:00:35+00:00",
+      "dateLabel": "21. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/hotel/cheap-hotel-in-tuscany-e57/",
+      "firstSeen": "2026-12-21T15:33:59.559123+00:00",
+      "priceOrig": {
+        "amount": 57,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Vánoce pod palmami na Zanzibaru s All Inclusive a odletem z Prahy za 28 990 Kč",
+      "summary": "Prožijte Vánoce na Zanzibaru! Týden ve 4* resortu Pearl Beach by Sansi s all inclusive a odletem z Prahy pořídíte za 28 990 Kč. Rezervujte přes Čedok!",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/vanoce-pod-palmami-na-zanzibaru-s-all-inclusive-a-odletem-z-prahy-za-28-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-21T14:40:02+00:00",
+      "dateLabel": "21. 12. 2026",
+      "price": 28990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/vanoce-pod-palmami-na-zanzibaru-s-all-inclusive-a-odletem-z-prahy-za-28-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-21T15:33:59.559123+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Tyrkysové laguny a fascinující podmořský svět! Lednové Maledivy z Prahy vč. odbaveného zavazadla. Letenky od 13 663 Kč",
+      "summary": "Do maledivského ráje se v lednu dostanete za akční cenu s německou aerolinkou Condor. Zpáteční letenky z Prahy pořídíte už za 13 663 Kč včetně odbaveného zavazadla.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/tyrkysove-laguny-a-fascinujici-podmorsky-svet-lednove-maledivy-z-prahy-vc-odbaveneho-zavazadla",
+      "source": "CestujLevne.com",
+      "date": "2026-12-21T14:17:07+00:00",
+      "dateLabel": "21. 12. 2026",
+      "price": 13663,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/tyrkysove-laguny-a-fascinujici-podmorsky-svet-lednove-maledivy-z-prahy-vc-odbaveneho-zavazadla",
+      "firstSeen": "2026-12-21T15:33:59.559123+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Akční letenky do ráje: Maledivy z Prahy během ledna od 12 552 Kč",
+      "summary": "Rezervuj: přes náš vyhledávač Aerolinka: Condor Zavazadla: příruční zavazadlo do 40 × 30 × 15 cm, 8 kg Dostupnost: leden 2027 Termíny od 12 552 Kč: 7. 1. – 19. 1. → Zobrazit let 7. 1. – 21. 1. → Zobrazit let 8. 1. – 19. 1. → Zobrazit let 8.",
+      "url": "https://zaletsi.cz/akce/akcni-letenky-do-raje-maledivy-z-prahy-behem-ledna/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-21T14:13:19+00:00",
+      "dateLabel": "21. 12. 2026",
+      "price": 12552,
+      "image": "",
+      "id": "https://zaletsi.cz/akce/akcni-letenky-do-raje-maledivy-z-prahy-behem-ledna/",
+      "firstSeen": "2026-12-21T15:33:59.559123+00:00",
+      "priceOrig": null
+    },
     {
       "title": "SUMMER ☀️ 🏄 Cheap flights from Dusseldorf to San Francisco for €391",
       "summary": "Dreaming of California? Now’s your chance to make it happen with this flight deal starting at only €391 return. This limited-time Aer Lingus offer opens the door to one of the most iconic destinations in the United States, known for its bre",
@@ -3779,103 +3834,6 @@
       "id": "https://levnocestovani.cz/akcni-zajezdy/novy-rok-u-oceanu-za-17-490-kc-tyden-ve-4-hotelu-na-tenerife-s-all-inclusive?utm_source=rss&utm_medium=feed",
       "firstSeen": "2026-12-14T16:00:29.172143+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "Letenky na MAURICIUS přes celé vánoční svátky včetně Silvestra a Nového roku - 12 075 Kč",
-      "summary": "Ve výprodeji od CK Rainbow koupíme levné letenky na Mauricius. CK Rainbow nabízí levné last minute letenky z Krakowa na Mauricius. Za zpáteční letenky s odletem v sobotu 19.12. a návratem 3.1. zaplatíme 2 149 PLN, což je v přepočtu asi 12 0",
-      "url": "https://honzovyletenky.cz/letenky-na-mauricius-pres-cele-vanocni-svatky-vcetne-silvestra-a-noveho-roku/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-14T15:09:14+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": 12075,
-      "image": "",
-      "id": "https://honzovyletenky.cz/letenky-na-mauricius-pres-cele-vanocni-svatky-vcetne-silvestra-a-noveho-roku/",
-      "firstSeen": "2026-12-14T14:17:32.969043+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "HIGH SEASON ☀️ 🏖️ B&B stay at sea view 5* hotel in Nha Trang, Vietnam for €27/double",
-      "summary": "Planning a trip to Vietnam? We've got a great hotel deal for you! Book a double room at the well-rated 5* Green Beach Hotel Nha Trang with an infinity pool for just €27 per night.",
-      "url": "https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-nha-trang-e27-2/",
-      "source": "Fly4free.com",
-      "date": "2026-12-14T15:00:35+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-nha-trang-e27-2/",
-      "firstSeen": "2026-12-14T16:00:29.172143+00:00",
-      "priceOrig": {
-        "amount": 27,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Západní Francie z Prahy v květnu a v červnu. Od 1 743 Kč.",
-      "summary": "Západní Francie z Prahy v květnu a v červnu od 1 743 Kč.",
-      "url": "https://www.obletsvet.cz/akcni-letenka/zapadni-francie-z-prahy-v-kvetnu-a-v-cervnu",
-      "source": "Obletsvet.cz",
-      "date": "2026-12-14T14:38:11+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": 1743,
-      "image": "",
-      "id": "https://www.obletsvet.cz/akcni-letenka/zapadni-francie-z-prahy-v-kvetnu-a-v-cervnu",
-      "firstSeen": "2026-12-14T16:00:29.172143+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "It planned 100 planes, now it wants 36: How airBaltic ended up fighting for survival",
-      "summary": "As recently as spring 2026, Latvia’s airBaltic was planning to expand its fleet to nearly 100 modern Airbus A220-300 aircraft. Now, the airline intends to reduce its fleet to around 36 aircraft, review its route network and cut its workforc",
-      "url": "https://www.fly4free.com/flight-deals/europe/it-planned-100-planes-now-it-wants-36-how-airbaltic-ended-up-fighting-for-survival/",
-      "source": "Fly4free.com",
-      "date": "2026-12-14T14:16:06+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/it-planned-100-planes-now-it-wants-36-how-airbaltic-ended-up-fighting-for-survival/",
-      "firstSeen": "2026-12-14T16:00:29.172143+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Exotické Vánoce v Thajsku (Krabi) přímým letem z Prahy: 8 dní ve 4* resortu s polopenzí za 29 980 Kč",
-      "summary": "Vyměňte zimní kabát za plavky! Týden v Thajsku přes Vánoce přímým letem z Prahy do 4* Chada Thai Village Resort s polopenzí za 29 980 Kč. Slunce a moře čekají!",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/exoticke-vanoce-v-thajsku-krabi-primym-letem-z-prahy-8-dni-ve-4-resortu-s-polopenzi-za-29-980-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-14T14:03:00+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": 29980,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/exoticke-vanoce-v-thajsku-krabi-primym-letem-z-prahy-8-dni-ve-4-resortu-s-polopenzi-za-29-980-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-14T14:17:32.969043+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Letenky s předstihem na konec léta do PAŘÍŽE - 1 930 Kč",
-      "summary": "Pod dva tisíce pořídíme letenky do Paříže s Transavii. Zpáteční letenky z Prahy do Paříže (Orly) pořídíme už za 77 €, tedy asi 1 930 Kč. Nejlevnější letenky jsou dostupné na různě dlouhé termíny v září a říjnu příštího roku a to i na prodlo",
-      "url": "https://honzovyletenky.cz/letenky-s-predstihem-na-konec-leta-do-parize/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-14T14:02:20+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": 1930,
-      "image": "",
-      "id": "https://honzovyletenky.cz/letenky-s-predstihem-na-konec-leta-do-parize/",
-      "firstSeen": "2026-12-14T14:00:31.528757+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "PEAK SEASON 🌴 🥥 Full-service flights from Frankfurt to the Philippines for €493",
-      "summary": "A tropical holiday in the Philippines doesn’t have to cost a fortune! Air China & Juneyao Airlines are offering discounted return flights to Manila starting at €493, offering an excellent opportunity to visit one of Asia’s most beautiful de",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-the-philippines-e493/",
-      "source": "Fly4free.com",
-      "date": "2026-12-14T14:00:58+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-the-philippines-e493/",
-      "firstSeen": "2026-12-14T14:17:32.969043+00:00",
-      "priceOrig": {
-        "amount": 493,
-        "cur": "EUR"
-      }
     }
   ]
 }
