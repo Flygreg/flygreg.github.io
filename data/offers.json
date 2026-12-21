@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:47:18.057588+00:00",
+  "updated": "2026-12-21T06:00:31.658981+00:00",
   "offers": [
     {
       "title": "BEST SEASON 🌴 British Airways direct flights from London to exotic Saint Lucia 🏝️ for £527",
@@ -3834,19 +3834,6 @@
         "amount": 417,
         "cur": "GBP"
       }
-    },
-    {
-      "title": "Lauda: Vídeň - Kypr - 900 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-12-14T06:00:00+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": 900,
-      "image": "",
-      "id": "814",
-      "firstSeen": "2026-12-14T08:00:46.684701+00:00",
-      "priceOrig": null
     }
   ]
 }
