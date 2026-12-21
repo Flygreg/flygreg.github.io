@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-21T15:33:59.559123+00:00",
+  "updated": "2026-12-21T16:00:32.180217+00:00",
   "offers": [
+    {
+      "title": "Akční letenky do TORONTA - 8 507 Kč",
+      "summary": "Levné letenky do Toronta najdeme u Condora. U aerolinky Condor najdeme v aktuální akci letenky z Prahy do Toronta za 8 507 Kč. Po cestě máme jeden přestup ve Frankfurtu. Za tuto cenu najdeme buď krátké a nebo delší termíny v lednu. V ceně l",
+      "url": "https://honzovyletenky.cz/akcni-letenky-do-toronta-2/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-21T16:47:53+00:00",
+      "dateLabel": "21. 12. 2026",
+      "price": 8507,
+      "image": "",
+      "id": "https://honzovyletenky.cz/akcni-letenky-do-toronta-2/",
+      "firstSeen": "2026-12-21T16:00:32.180217+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "CHEAP 💥 Non-stop flights from Barcelona to Calgary, Canada for €296",
+      "summary": "Plan an unforgettable Canadian adventure! Westjet is offering discounted direct flights to Calgary for just €296 return! Calgary is the perfect gateway to the spectacular Canadian Rockies and world-famous Banff National Park, where snow-cov",
+      "url": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-barcelona-to-calgary-e296/",
+      "source": "Fly4free.com",
+      "date": "2026-12-21T16:00:32+00:00",
+      "dateLabel": "21. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-barcelona-to-calgary-e296/",
+      "firstSeen": "2026-12-21T16:00:32.180217+00:00",
+      "priceOrig": {
+        "amount": 296,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Tuscany getaway 💕🍷 Well-rated hotel & spa in lovely Val d’Orcia for €57/double",
       "summary": "Rolling hills, charming villages, excellent wine and a relaxing spa break: Tuscany has everything you need for a memorable getaway! Head to Montepulciano and enjoy a stay at this well-rated hotel with spa facilities, perfect for unwinding a",
@@ -3791,48 +3820,6 @@
       "image": "",
       "id": "https://zaletsi.cz/zajezdy/tydenni-madeira-pres-vanocni-svatky-z-prahy-4-hotel-se-snidani/",
       "firstSeen": "2026-12-14T18:00:27.197380+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Brazilian Summer 😎 🍹 Flights from many European cities to Sao Paulo from €565",
-      "summary": "Discover the vibrant culture and stunning landscapes of Brazil! Book discounted flights to Sao Paulo with Iberia or Latam (available only from Madrid) starting at only €565 for a round trip.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-sao-paulo-e565/",
-      "source": "Fly4free.com",
-      "date": "2026-12-14T16:00:26+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-sao-paulo-e565/",
-      "firstSeen": "2026-12-14T18:00:27.197380+00:00",
-      "priceOrig": {
-        "amount": 565,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Smartwings: Praha - Hurghada - 5 490 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-12-14T16:00:00+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": 5490,
-      "image": "",
-      "id": "817",
-      "firstSeen": "2026-12-14T18:00:27.197380+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Nový rok u oceánu za 17 490 Kč: Týden ve 4* hotelu na Tenerife s All Inclusive",
-      "summary": "Oslavte Nový rok u oceánu! Týdenní silvestrovský zájezd na Tenerife z Prahy do 4* hotelu Fergus s all inclusive nyní jen za 17 490 Kč. Rezervujte včas!",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/novy-rok-u-oceanu-za-17-490-kc-tyden-ve-4-hotelu-na-tenerife-s-all-inclusive?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-14T15:50:16+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": 17490,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/novy-rok-u-oceanu-za-17-490-kc-tyden-ve-4-hotelu-na-tenerife-s-all-inclusive?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-14T16:00:29.172143+00:00",
       "priceOrig": null
     }
   ]
