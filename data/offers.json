@@ -1,6 +1,90 @@
 {
-  "updated": "2026-12-21T06:00:31.658981+00:00",
+  "updated": "2026-12-21T08:00:37.317856+00:00",
   "offers": [
+    {
+      "title": "Itálie: Treviso - Benátky – letenky za 1098 Kč",
+      "summary": "Benátky jsou město, které si člověk nejlíp osahá tak, že prostě vyjde z hotelu a nechá se unést – žádné auto, žádná tramvaj, jen kanály, kamenné mostky a gotické paláce odrážející se ve vodě. Tohle město nemá v Evropě obdoby a myslíme si, ž",
+      "url": "https://www.levneletenkyzprahy.cz/2795_italie:-treviso-benatky-–-letenky-za-1098-kc",
+      "source": "Levné letenky z Prahy",
+      "date": "2026-12-21T08:56:14+00:00",
+      "dateLabel": "21. 12. 2026",
+      "price": 1098,
+      "image": "",
+      "id": "https://www.levneletenkyzprahy.cz/2795_italie:-treviso-benatky-–-letenky-za-1098-kc",
+      "firstSeen": "2026-12-21T08:00:37.317856+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "MALAGA za tisícovku - 1 077 Kč",
+      "summary": "Nejlevnější letenky do Malagy pořídíme s odletem z Ostravy. Zpáteční letenky z Ostravy do Malagy jsou v nabídce aerolinky Ryanair dostupné už za 1 077 Kč. Nejelvnější letenky pořídíme na lednové termíny 2027. V ceně nejlevnějšího tarifu od",
+      "url": "https://honzovyletenky.cz/malaga-za-tisicovku-4/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-21T08:06:33+00:00",
+      "dateLabel": "21. 12. 2026",
+      "price": 1077,
+      "image": "",
+      "id": "https://honzovyletenky.cz/malaga-za-tisicovku-4/",
+      "firstSeen": "2026-12-21T08:00:37.317856+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Cheap British Airways non-stop flights from London to Seattle for £398",
+      "summary": "Quick escape or epic adventure? Your Seattle story starts now! Explore the vibrant streets of Pike Place, get lost in the rhythm of the Emerald City, and sip coffee where it all began — book discounted Delta flights starting at only £398 re",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-seattle-p398/",
+      "source": "Fly4free.com",
+      "date": "2026-12-21T08:00:15+00:00",
+      "dateLabel": "21. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-seattle-p398/",
+      "firstSeen": "2026-12-21T08:00:37.317856+00:00",
+      "priceOrig": {
+        "amount": 398,
+        "cur": "GBP"
+      }
+    },
+    {
+      "title": "Objevte zimní Pobaltí! Z Prahy na prodloužený víkend do Rigy. Letenky od 1 273 Kč",
+      "summary": "V lednu můžete vyrazit na víkend do Rigy a poznat i něco z jejího okolí. Zpáteční letenky z Prahy s Ryanairem pořídíte za 1 273 Kč, navíc s parádními časy letů.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/objevte-zimni-pobalti-z-prahy-na-prodlouzeny-vikend-do-rigy",
+      "source": "CestujLevne.com",
+      "date": "2026-12-21T07:15:05+00:00",
+      "dateLabel": "21. 12. 2026",
+      "price": 1273,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/objevte-zimni-pobalti-z-prahy-na-prodlouzeny-vikend-do-rigy",
+      "firstSeen": "2026-12-21T08:00:37.317856+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "PEAK SEASON 🌴 🥥 2-in-1 flights from Vienna, Prague & Bucharest to Abu Dhabi & Sri Lanka from €562",
+      "summary": "Here's a fantastic opportunity to combine two very different travel experiences in one trip! Start your journey in Abu Dhabi, exploring its iconic skyline, impressive mosques and Arabian desert, before flying onwards to Sri Lanka for tropic",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-prague-bucharest-to-abu-dhabi-and-sri-lanka-e572/",
+      "source": "Fly4free.com",
+      "date": "2026-12-21T07:00:43+00:00",
+      "dateLabel": "21. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-prague-bucharest-to-abu-dhabi-and-sri-lanka-e572/",
+      "firstSeen": "2026-12-21T08:00:37.317856+00:00",
+      "priceOrig": {
+        "amount": 562,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Lauda: Norimberk - Mallorca - 860 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-21T06:00:00+00:00",
+      "dateLabel": "21. 12. 2026",
+      "price": 860,
+      "image": "",
+      "id": "840",
+      "firstSeen": "2026-12-21T08:00:37.317856+00:00",
+      "priceOrig": null
+    },
     {
       "title": "BEST SEASON 🌴 British Airways direct flights from London to exotic Saint Lucia 🏝️ for £527",
       "summary": "A beautiful Caribbean deal for anyone dreaming about something more scenic than a standard beach holiday: British Airways is showing direct flights from London to Saint Lucia from just £527 return.",
@@ -3763,77 +3847,6 @@
       "id": "https://www.cestujlevne.com/akcni-letenky/lednovy-relax-na-kapverdskem-ostrove-boa-vista-s-all-inclusive-a-vanocni-slevou",
       "firstSeen": "2026-12-14T10:00:49.167686+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "THAILAND’S PEAK SEASON 🌴 Cheap full-service flights from Brussels to Phuket & Bangkok from €508. Open-jaw for €526",
-      "summary": "Escape to the tropical wonders of Thailand with these discounted Juneyao Airlines flights from Belgium from €508 for a round trip!",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-thailand-e508/",
-      "source": "Fly4free.com",
-      "date": "2026-12-14T08:00:13+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-thailand-e508/",
-      "firstSeen": "2026-12-14T08:00:46.684701+00:00",
-      "priceOrig": {
-        "amount": 508,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "SICÍLIE za pár stovek - 750 Kč",
-      "summary": "Levné letenky na Sicílii pořídíme také z Bratislavy a to na menší letiště na západě ostrova. Zpáteční letenky z Bratislavy do Trapani pořídíme už za 30 €, tedy asi 750 Kč. Za nejnižší cenu pořídíme letenky s odletem ve čtvrtek pozdě večer a",
-      "url": "https://honzovyletenky.cz/sicilie-za-par-stovek-3/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-14T07:52:51+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": 750,
-      "image": "",
-      "id": "https://honzovyletenky.cz/sicilie-za-par-stovek-3/",
-      "firstSeen": "2026-12-14T08:00:46.684701+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Levné letenky do Rigy, Lotyšsko – 1490 Kč z Prahy",
-      "summary": "Riga si v Pobaltí drží pověst města, které lidi překvapí způsobem, na který nebyli připraveni. Mluví se o secesní architektuře – a právem, protože taková hustota zdobených fasád na jednom místě se v Evropě hledá těžko. Staré město má razítk",
-      "url": "https://www.levneletenkyzprahy.cz/2788_levne-letenky-do-rigy,-lotyssko-–-1490-kc-z-prahy",
-      "source": "Levné letenky z Prahy",
-      "date": "2026-12-14T07:44:12+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": 1490,
-      "image": "",
-      "id": "https://www.levneletenkyzprahy.cz/2788_levne-letenky-do-rigy,-lotyssko-–-1490-kc-z-prahy",
-      "firstSeen": "2026-12-14T08:00:46.684701+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Z Mnichova na Tchaj-wan: akční letenky v zimě i na jaře (vč. odbaveného zavazadla) za 12 240 Kč",
-      "summary": "Rezervuj: přes náš vyhledávač Aerolinka: poletíš s Air China Zavazadla: odbavený bágl do 23 kg + příručák Dostupnost: leden a únor + květen a červen 2027 Termíny v lednu od 12 240 Kč → Zobrazit kalendář v květnu a červnu od 12 974 Kč → Zobr",
-      "url": "https://zaletsi.cz/akce/z-mnichova-na-tchaj-wan-akcni-letenky-v-zime-i-na-jare-vc-odbaveneho-zavazadla/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-14T07:05:11+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": 12240,
-      "image": "",
-      "id": "https://zaletsi.cz/akce/z-mnichova-na-tchaj-wan-akcni-letenky-v-zime-i-na-jare-vc-odbaveneho-zavazadla/",
-      "firstSeen": "2026-12-14T08:00:46.684701+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Full-service flights from many European cities to the Philippines 🏝️ from £417/€510",
-      "summary": "Fancy an adventure in Southeast Asia? Fly to Manila with these China Southern Airlines flights starting at only £417/€510 return. Explore one of the world's most beautiful tropical destinations, home to more than 7,000 islands, pristine bea",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-philippines-p417/",
-      "source": "Fly4free.com",
-      "date": "2026-12-14T07:00:11+00:00",
-      "dateLabel": "14. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-philippines-p417/",
-      "firstSeen": "2026-12-14T08:00:46.684701+00:00",
-      "priceOrig": {
-        "amount": 417,
-        "cur": "GBP"
-      }
     }
   ]
 }
