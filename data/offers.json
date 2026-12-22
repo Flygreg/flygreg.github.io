@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-22T06:47:42.487328+00:00",
+  "updated": "2026-12-22T08:00:31.117771+00:00",
   "offers": [
+    {
+      "title": "Do NEAPOLE z Prahy - 1 338 Kč",
+      "summary": "Za výhodnou cenu se můžeme vydat do Neapole. Zpáteční letenky z Prahy do Neapole jsou dostupné už za 1 338 Kč. Nejlevnější letenky pořídíme na lednové termíny 2026 a to třeba i na prodloužený víkend. V ceně základního tarifu máme malé příru",
+      "url": "https://honzovyletenky.cz/do-neapole-z-prahy-3/",
+      "source": "Honzovy letenky",
+      "date": "2026-12-22T08:06:11+00:00",
+      "dateLabel": "22. 12. 2026",
+      "price": 1338,
+      "image": "",
+      "id": "https://honzovyletenky.cz/do-neapole-z-prahy-3/",
+      "firstSeen": "2026-12-22T08:00:31.117771+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "HIGH SEASON ☀️ Cheap full-service flights from Amsterdam to Malaysia & Thailand from €515",
+      "summary": "Experience the convenience of China Southern Airlines flights to South East Asia from just €515 for a round trip. Whether it's the enchanting local culture, tropical adventures, or fabulous cuisine you crave, Malaysia and Thailand offer it",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-kuala-lumpur-e515/",
+      "source": "Fly4free.com",
+      "date": "2026-12-22T07:12:38+00:00",
+      "dateLabel": "22. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-kuala-lumpur-e515/",
+      "firstSeen": "2026-12-22T08:00:31.117771+00:00",
+      "priceOrig": {
+        "amount": 515,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Ryanair: Norimberk - Valencie - 810 Kč",
       "summary": "",
@@ -3753,48 +3782,6 @@
       "id": "https://honzovyletenky.cz/nejlevnejsi-sicilie-z-prahy-2/",
       "firstSeen": "2026-12-15T08:00:24.746448+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "Kolumbie: Bogota i Medellín z Prahy / návrat do Mnichova za 13 103 Kč",
-      "summary": "Rezervuj: přes náš vyhledávač Aerolinka: United Airlines Zavazadla: Odbavené zavazadlo do 23 kg i příručák Dostupnost: leden – květen 2027 Termíny Bogota za 13 103 Kč → Zobrazit kalendář Bogota / Medellín za 13 838 Kč → Zobrazit kalendář Uv",
-      "url": "https://zaletsi.cz/akce/kolumbie-bogota-i-medellin-z-prahy-navrat-do-mnichova/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-15T07:38:10+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": 13103,
-      "image": "",
-      "id": "https://zaletsi.cz/akce/kolumbie-bogota-i-medellin-z-prahy-navrat-do-mnichova/",
-      "firstSeen": "2026-12-15T08:00:24.746448+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Řím (Itálie) – letenky z Prahy za 1222 Kč",
-      "summary": "Řím je město, kde se na jednom náměstí vejde dvě tisíciletí dějin – Koloseum, Foro Romano, Pantheon ani Vatikán tu nejsou výjimky, ale každodenní scenérie. Projdete kolem Andělského hradu, zahnete do bočních uliček a najednou se ocitnete ta",
-      "url": "https://www.levneletenkyzprahy.cz/2789_rim-italie-–-letenky-z-prahy-za-1222-kc",
-      "source": "Levné letenky z Prahy",
-      "date": "2026-12-15T07:07:13+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": 1222,
-      "image": "",
-      "id": "https://www.levneletenkyzprahy.cz/2789_rim-italie-–-letenky-z-prahy-za-1222-kc",
-      "firstSeen": "2026-12-15T08:00:24.746448+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "HIGH SEASON 🌴 🥥 Full-service flights from Budapest to the Philippines for €559",
-      "summary": "Explore the breathtaking beauty of the Philippines with disocunted Air China flights to Manila starting at €559 for a round trip! Whether it’s a beach escape, cultural adventure, or nature exploration you're after, this deal opens the door",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-the-philippines-e559/",
-      "source": "Fly4free.com",
-      "date": "2026-12-15T07:02:56+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-the-philippines-e559/",
-      "firstSeen": "2026-12-15T08:00:24.746448+00:00",
-      "priceOrig": {
-        "amount": 559,
-        "cur": "EUR"
-      }
     }
   ]
 }
