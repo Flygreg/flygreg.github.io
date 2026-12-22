@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-22T20:00:32.927941+00:00",
+  "updated": "2026-12-22T21:30:09.419691+00:00",
   "offers": [
+    {
+      "title": "Do Dominikány hned 1. ledna: Přímý let z Prahy a 7 dní s All Inclusive za 34 990 Kč",
+      "summary": "Začněte nový rok v Karibiku! Čedok nabízí 7 dní ve 4* Vista Sol Punta Cana u soukromé pláže s All Inclusive. Prohlédněte si zájezd a zjistěte podrobnosti.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/do-dominikany-hned-1-ledna-primy-let-z-prahy-a-7-dni-s-all-inclusive-za-34-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-22T21:22:11+00:00",
+      "dateLabel": "22. 12. 2026",
+      "price": 34990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/do-dominikany-hned-1-ledna-primy-let-z-prahy-a-7-dni-s-all-inclusive-za-34-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-22T21:30:09.419691+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "🇪🇸 Well-rated 4* Eurostars hotel in Seville with huge outdoor pool and gardens for €56/double",
+      "summary": "If you want a Seville hotel that feels a little more like a resort than a traditional city stay, this is a strong option. Set in the quieter Heliópolis area in the south of the city, it combines spacious rooms, palm-filled gardens and a lar",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-seville-e80/",
+      "source": "Fly4free.com",
+      "date": "2026-12-22T21:00:05+00:00",
+      "dateLabel": "22. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-seville-e80/",
+      "firstSeen": "2026-12-22T21:30:09.419691+00:00",
+      "priceOrig": {
+        "amount": 56,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Africa is calling! 🐘 Cheap flights from Italy to Kenya from €449",
+      "summary": "If you’ve been dreaming about a proper East African adventure, this is a very tempting fare. Air Cairo flights from Italy to Nairobi start from around €449 return, opening the door to a trip that can combine safari, mountains, lakes and Ind",
+      "url": "https://www.fly4free.com/flight-deals/europe/italy-to-kenya-e449/",
+      "source": "Fly4free.com",
+      "date": "2026-12-22T20:00:34+00:00",
+      "dateLabel": "22. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/italy-to-kenya-e449/",
+      "firstSeen": "2026-12-22T21:30:09.419691+00:00",
+      "priceOrig": {
+        "amount": 449,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "🌍✈️ Around the world for €1218 from Berlin! United States + Asia + Europe in one trip",
       "summary": "This one is a real round-the-world itinerary: start in Berlin, fly west across the Atlantic, cross North America, continue over the Pacific into Asia and then gradually make your way back to Europe through China, Kazakhstan and Bulgaria. Fo",
@@ -3656,38 +3701,6 @@
       "id": "822",
       "firstSeen": "2026-12-16T08:00:27.606103+00:00",
       "priceOrig": null
-    },
-    {
-      "title": "🌊 4-star Malta stay with infinity pool, spa & panoramic Mellieħa views for €36/double",
-      "summary": "If you want a Malta hotel that combines resort-style facilities with a more atmospheric village setting, this is a particularly nice option. Set on the hillside in Mellieħa, the hotel overlooks the village, Mellieħa Bay and, in the distance",
-      "url": "https://www.fly4free.com/flight-deals/europe/4-star-spa-hotel-in-malta-e36/",
-      "source": "Fly4free.com",
-      "date": "2026-12-15T21:00:37+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/4-star-spa-hotel-in-malta-e36/",
-      "firstSeen": "2026-12-15T22:00:26.486848+00:00",
-      "priceOrig": {
-        "amount": 36,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "🇹🇭 Cheap full-service flights from Dublin to Bangkok, Thailand for €454",
-      "summary": "Hainan Airlines are offering great fares on flights to Thailand from Dublin! Book your tickets starting at only €454 for a round trip.",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-bangkok-e454/",
-      "source": "Fly4free.com",
-      "date": "2026-12-15T20:00:56+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-bangkok-e454/",
-      "firstSeen": "2026-12-15T22:00:26.486848+00:00",
-      "priceOrig": {
-        "amount": 454,
-        "cur": "EUR"
-      }
     }
   ]
 }
