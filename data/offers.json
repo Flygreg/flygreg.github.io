@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-22T18:00:32.311193+00:00",
+  "updated": "2026-12-22T20:00:32.927941+00:00",
   "offers": [
+    {
+      "title": "🌍✈️ Around the world for €1218 from Berlin! United States + Asia + Europe in one trip",
+      "summary": "This one is a real round-the-world itinerary: start in Berlin, fly west across the Atlantic, cross North America, continue over the Pacific into Asia and then gradually make your way back to Europe through China, Kazakhstan and Bulgaria. Fo",
+      "url": "https://www.fly4free.com/flight-deals/europe/round-the-world-trip-from-berlin-for-e1218/",
+      "source": "Fly4free.com",
+      "date": "2026-12-22T18:50:19+00:00",
+      "dateLabel": "22. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/round-the-world-trip-from-berlin-for-e1218/",
+      "firstSeen": "2026-12-22T20:00:32.927941+00:00",
+      "priceOrig": {
+        "amount": 1218,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Týden na Zanzibaru za 27 990 Kč v 5* resortu u soukromé pláže",
       "summary": "Zanzibar v lednu za necelých 28 tisíc Kč. Užijte si týden v 5* Matemwe Sands Beach Resortu s All Inclusive a soukromou pláží. Odlet z Prahy 6. ledna.",
@@ -3670,48 +3686,6 @@
       "firstSeen": "2026-12-15T22:00:26.486848+00:00",
       "priceOrig": {
         "amount": 454,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Akční NEW YORK z Prahy - 7 975 Kč",
-      "summary": "V nabídce Condora najdeme opět ty nejlevnější letenky do New Yorku. Zpáteční letenky z Prahy do New Yorku pořídíme už za 7 975 Kč. Nejlevnější letenky jsou dostupné na delší termín vhodný na procestování východního pobřeží od 15.1.2027 do 2",
-      "url": "https://honzovyletenky.cz/akcni-new-york-z-prahy-2/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-15T19:58:46+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": 7975,
-      "image": "",
-      "id": "https://honzovyletenky.cz/akcni-new-york-z-prahy-2/",
-      "firstSeen": "2026-12-15T20:00:25.928095+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Týden na Maledivách za 35 990 Kč v nadvodní vile s plnou penzí a přímým letem z Prahy",
-      "summary": "Poslední volná vila na Maledivách! Čedok nabízí týden v úžasně hodnoceném 4* resortu Gangehi s přímým letem z Prahy a plnou penzí. Prohlédněte si nabídku.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-na-maledivach-za-35-990-kc-v-nadvodni-vile-s-plnou-penzi-a-primym-letem-z-prahy?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-15T19:32:41+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": 35990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-na-maledivach-za-35-990-kc-v-nadvodni-vile-s-plnou-penzi-a-primym-letem-z-prahy?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-15T20:00:25.928095+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "🌴☀️ 2-in-1 trip from Rome to the edge of the world 😍 Mega exotic French Polynesia and San Francisco from €909",
-      "summary": "This is the kind of itinerary that feels much bigger than a simple flight deal. Start with British Airways from Rome to San Francisco, spend a couple of days in California, then continue non-stop to Tahiti with French Bee. For around €909 f",
-      "url": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-rome-to-french-polynesia-with-san-francisco/",
-      "source": "Fly4free.com",
-      "date": "2026-12-15T19:00:11+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-rome-to-french-polynesia-with-san-francisco/",
-      "firstSeen": "2026-12-15T20:00:25.928095+00:00",
-      "priceOrig": {
-        "amount": 909,
         "cur": "EUR"
       }
     }
