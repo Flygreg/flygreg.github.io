@@ -1,6 +1,87 @@
 {
-  "updated": "2026-12-22T14:00:34.850261+00:00",
+  "updated": "2026-12-22T15:55:16.230175+00:00",
   "offers": [
+    {
+      "title": "Croatia Airlnes: Praha - Dubrovník - 4 290 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2026-12-22T16:00:00+00:00",
+      "dateLabel": "22. 12. 2026",
+      "price": 4290,
+      "image": "",
+      "id": "847",
+      "firstSeen": "2026-12-22T15:55:16.230175+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "SPRING 2027🚢 Cheap Mediterranean cruise aboard MSC Euribia from just €218 p.p.",
+      "summary": "A perfect little cruise if you want to try one of MSC’s newest ships without committing to a full week at sea. This 3-night/4-day Mediterranean sailing on April 11-14, 2027 starts in Marseille, gives you a full day in Genoa, then a whole se",
+      "url": "https://www.fly4free.com/flight-deals/europe/cruise-msc-euribia-e218/",
+      "source": "Fly4free.com",
+      "date": "2026-12-22T15:30:50+00:00",
+      "dateLabel": "22. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/cruise-msc-euribia-e218/",
+      "firstSeen": "2026-12-22T15:55:16.230175+00:00",
+      "priceOrig": {
+        "amount": 218,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Týden u Rudého moře v Egyptě ve 4* resortu v Marsa Alam s All Inclusive a letem z Prahy za 9 290 Kč",
+      "summary": "Dopřejte si týden v Marsa Alam ve 4* hotelu Alexander the Great s all inclusive a odletem z Prahy za 9 290 Kč. Rezervujte u CK Čedok nebo na Invii.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-u-rudeho-more-v-egypte-ve-4-resortu-v-marsa-alam-s-all-inclusive-a-letem-z-prahy-za-9-290-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-22T15:12:05+00:00",
+      "dateLabel": "22. 12. 2026",
+      "price": 9290,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-u-rudeho-more-v-egypte-ve-4-resortu-v-marsa-alam-s-all-inclusive-a-letem-z-prahy-za-9-290-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-22T15:55:16.230175+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Wizz Air launches six routes from Moldova to Portugal, Spain, Italy, and France",
+      "summary": "Strolling through the historic streets of Lisbon, relaxing on Spain’s Mediterranean coast and embarking on culinary adventures in France and Italy. Wizz Air is expanding its route network from Moldova. In spring 2027, the Hungarian low-cost",
+      "url": "https://www.fly4free.com/flight-deals/europe/wizz-air-adds-six-routes-from-chisinau/",
+      "source": "Fly4free.com",
+      "date": "2026-12-22T14:29:30+00:00",
+      "dateLabel": "22. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/wizz-air-adds-six-routes-from-chisinau/",
+      "firstSeen": "2026-12-22T15:55:16.230175+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Las Vegas z Prahy během května a června za 14 742 Kč",
+      "summary": "Rezervuj: přes náš vyhledávač Aerolinka: Condor Zavazadla: příruční zavazadlo do 40 × 30 × 15 cm Dostupnost: květen – červen 2027 Termíny od 14 742 Kč: 2. 5. – 11. 5. → Zobrazit let 6. 5. – 16. 5. → Zobrazit let 9. 5. – 18. 5. → Zobrazit le",
+      "url": "https://zaletsi.cz/akce/las-vegas-z-prahy-behem-kvetna-a-cervna/",
+      "source": "Zaleťsi.cz",
+      "date": "2026-12-22T14:16:53+00:00",
+      "dateLabel": "22. 12. 2026",
+      "price": 14742,
+      "image": "",
+      "id": "https://zaletsi.cz/akce/las-vegas-z-prahy-behem-kvetna-a-cervna/",
+      "firstSeen": "2026-12-22T15:55:16.230175+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Za norskými fjordy i během letních prázdnin! Přímé lety z Prahy do Bergenu. Letenky od 4 707 Kč",
+      "summary": "Letní dovolenou v Norsku si můžete naplánovat už teď. Se Smartwings pořídíte přímé zpáteční letenky z Prahy do Bergenu za 4 707 Kč.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/za-norskymi-fjordy-i-behem-letnich-prazdnin-prime-lety-z-prahy-do-bergenu",
+      "source": "CestujLevne.com",
+      "date": "2026-12-22T14:09:37+00:00",
+      "dateLabel": "22. 12. 2026",
+      "price": 4707,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/za-norskymi-fjordy-i-behem-letnich-prazdnin-prime-lety-z-prahy-do-bergenu",
+      "firstSeen": "2026-12-22T15:55:16.230175+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Cheap flights from Spain to San Francisco ☀️ 🏄 from €325",
       "summary": "Dreaming of California? Now’s your chance to make it happen with this flight deal starting at only €391 return. This limited-time Iberia offer opens the door to one of the most iconic destinations in the United States, known for its breatht",
@@ -3648,113 +3729,6 @@
       "image": "",
       "id": "https://honzovyletenky.cz/zimni-ateny-za-poznavackou-na-prodlouzene-vikendy/",
       "firstSeen": "2026-12-15T16:00:32.037231+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Z Ostravy na Vánoce do Keni za 24 990 Kč. Týden v 5* resortu s All Inclusive",
-      "summary": "Vánoce letos můžete strávit na pláži v Keni. Z Ostravy se s Čedokem vydáte do 5* resortu Sarova Whitesands s All Inclusive. Podrobnosti najdete v článku.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/z-ostravy-na-vanoce-do-keni-za-24-990-kc-tyden-v-5-resortu-s-all-inclusive?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-15T15:50:07+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": 24990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/z-ostravy-na-vanoce-do-keni-za-24-990-kc-tyden-v-5-resortu-s-all-inclusive?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-15T16:00:32.037231+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Vánoce v Egyptě pro sólo cestovatele: zájezdy z Prahy s all inclusive od 15 967 Kč",
-      "summary": "Zajisti si dovolenou: REZERVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 18. – 25. prosinec 2026 Hotely: 4* Alexander the Great – all inclusive | 15 967 Kč 4* Marina Beach Resort (ex. Abo Nawas Marsa Alam Resort) – all inclu",
-      "url": "https://zaletsi.cz/zajezdy/vanoce-v-egypte-pro-solo-cestovatele-zajezdy-z-prahy-s-all-inclusive/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-15T15:46:51+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": 15967,
-      "image": "",
-      "id": "https://zaletsi.cz/zajezdy/vanoce-v-egypte-pro-solo-cestovatele-zajezdy-z-prahy-s-all-inclusive/",
-      "firstSeen": "2026-12-15T16:00:32.037231+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Jarní prodloužený víkend v Bukurešti. Od 1 455 Kč.",
-      "summary": "Jarní rodloužený vákend v Bukurešti od 1 455 Kč.",
-      "url": "https://www.obletsvet.cz/akcni-letenka/prodlouzeny-vikend-v-bukuresti-jaro",
-      "source": "Obletsvet.cz",
-      "date": "2026-12-15T15:36:08+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": 1455,
-      "image": "",
-      "id": "https://www.obletsvet.cz/akcni-letenka/prodlouzeny-vikend-v-bukuresti-jaro",
-      "firstSeen": "2026-12-15T16:00:32.037231+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "🏙️ Kraków city stay with indoor pool: 4* Qubus hotel with wellness facilities for €67/double",
-      "summary": "This hotel deal works especially well if you want a reliable city hotel with extra comfort: good location, river views, wellness facilities, and easy access to both Kazimierz and the Old Town - all for less than €70 per night.",
-      "url": "https://www.fly4free.com/flight-deals/europe/4-star-qubus-hotel-in-krakow/",
-      "source": "Fly4free.com",
-      "date": "2026-12-15T15:00:21+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/4-star-qubus-hotel-in-krakow/",
-      "firstSeen": "2026-12-15T16:00:32.037231+00:00",
-      "priceOrig": {
-        "amount": 67,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Last minute Maledivy za 31 990 Kč – 4* plážový resort, plná penze a přímé lety",
-      "summary": "Maledivy ještě výhodněji! Čedok nabízí last minute zájezd do resortu Fihalhohi s přímým letem z Prahy, plnou penzí a pokojem přímo u pláže. Více v článku.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/last-minute-maledivy-za-31-990-kc-4-plazovy-resort-plna-penze-a-prime-lety?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-15T14:46:29+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": 31990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/last-minute-maledivy-za-31-990-kc-4-plazovy-resort-plna-penze-a-prime-lety?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-15T16:00:32.037231+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Silvestrovské zájezdy na Zanzibar z Prahy vč. all inclusive od 28 490 Kč",
-      "summary": "Zajisti si dovolenou: REZEkRVUJ ONLINE nebo telefonicky na čísle +420 770 104 598 Termín: 30. prosinec 2026 – 6. leden 2027 Hotely: 4* Hotel Pearl Beach by Sansi – all inclusive | 28 490 Kč 5* Hotel Fruit & Spice Wellness Resort – all inclu",
-      "url": "https://zaletsi.cz/zajezdy/silvestrovske-zajezdy-na-zanzibar-z-prahy-vc-all-inclusive/",
-      "source": "Zaleťsi.cz",
-      "date": "2026-12-15T14:43:27+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": 28490,
-      "image": "",
-      "id": "https://zaletsi.cz/zajezdy/silvestrovske-zajezdy-na-zanzibar-z-prahy-vc-all-inclusive/",
-      "firstSeen": "2026-12-15T16:00:32.037231+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Levně z Prahy do Kataru mezi mrakodrapy a písečné duny. Letenky od 3 846 Kč",
-      "summary": "U turecké aerolinky Pegasus Airlines se objevily akční letenky z Prahy do Kataru. Zpáteční letenky do Dauhá pořídíte už za 157 EUR s přestupem v Istanbulu.",
-      "url": "https://www.cestujlevne.com/akcni-letenky/levne-z-prahy-do-kataru-mezi-mrakodrapy-a-pisecne-duny",
-      "source": "CestujLevne.com",
-      "date": "2026-12-15T14:19:46+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": 3846,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/levne-z-prahy-do-kataru-mezi-mrakodrapy-a-pisecne-duny",
-      "firstSeen": "2026-12-15T16:00:32.037231+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Levné letenky do KATARU z Prahy - 3 945 Kč",
-      "summary": "V dnešní akci pořídíme levné letenky do Dauhá. V nabídce aerolinky Pegasus najdeme levné letenky z Prahy do Dauhá v Kataru. Za zpáteční letenky zaplatíme 157 EUR, tedy asi 3 945 Kč. Po cestě nás čeká jeden přestup v Istanbule. Nejvýhodnější",
-      "url": "https://honzovyletenky.cz/levne-letenky-do-kataru-z-prahy/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-15T14:07:12+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": 3945,
-      "image": "",
-      "id": "https://honzovyletenky.cz/levne-letenky-do-kataru-z-prahy/",
-      "firstSeen": "2026-12-15T14:00:28.820880+00:00",
       "priceOrig": null
     }
   ]
