@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-22T16:00:32.831878+00:00",
+  "updated": "2026-12-22T18:00:32.311193+00:00",
   "offers": [
+    {
+      "title": "Týden na Zanzibaru za 27 990 Kč v 5* resortu u soukromé pláže",
+      "summary": "Zanzibar v lednu za necelých 28 tisíc Kč. Užijte si týden v 5* Matemwe Sands Beach Resortu s All Inclusive a soukromou pláží. Odlet z Prahy 6. ledna.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-na-zanzibaru-za-27-990-kc-v-5-resortu-u-soukrome-plaze?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2026-12-22T17:19:48+00:00",
+      "dateLabel": "22. 12. 2026",
+      "price": 27990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-na-zanzibaru-za-27-990-kc-v-5-resortu-u-soukrome-plaze?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2026-12-22T18:00:32.311193+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Cheap non-stop flights from Prague to Dubai 😎 from €271",
+      "summary": "Swap the clouds for sunshine, souks, and skyscrapers — book your getaway to Dubai now and fly direct with Smartwings starting at €177 for a round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-dubai-e271/",
+      "source": "Fly4free.com",
+      "date": "2026-12-22T17:00:40+00:00",
+      "dateLabel": "22. 12. 2026",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-dubai-e271/",
+      "firstSeen": "2026-12-22T18:00:32.311193+00:00",
+      "priceOrig": {
+        "amount": 271,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Italské dolce vita i v zimě! Na prodloužené víkendy do Říma z Bratislavy. Letenky od 1 002 Kč",
+      "summary": "V rámci aktuální akce Wizz Airu pořídíte přímé zpáteční letenky z Bratislavy do Říma za 41 EUR, členové WDC pak za 32 EUR.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/italske-dolce-vita-i-v-zime-na-prodlouzene-vikendy-do-rima-z-bratislavy",
+      "source": "CestujLevne.com",
+      "date": "2026-12-22T16:33:18+00:00",
+      "dateLabel": "22. 12. 2026",
+      "price": 1002,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/italske-dolce-vita-i-v-zime-na-prodlouzene-vikendy-do-rima-z-bratislavy",
+      "firstSeen": "2026-12-22T18:00:32.311193+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Croatia Airlnes: Praha - Dubrovník - 4 290 Kč",
       "summary": "",
@@ -3672,64 +3714,6 @@
         "amount": 909,
         "cur": "EUR"
       }
-    },
-    {
-      "title": "Winter holiday in the UAE 🌴 Flights from Dusseldorf to Dubai + 8-night hotel stay for €470 per person",
-      "summary": "Don't miss out on this fantastic opportunity to explore the United Arab Emirates! Eurowings is offering discounted non-stop flights to vibrant Dubai starting at only €246 for a round trip.",
-      "url": "https://www.fly4free.com/flight-deals/europe/holiday-in-uae-from-dusseldorf/",
-      "source": "Fly4free.com",
-      "date": "2026-12-15T18:00:27+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-uae-from-dusseldorf/",
-      "firstSeen": "2026-12-15T20:00:25.928095+00:00",
-      "priceOrig": {
-        "amount": 470,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Na týden na Madeiru přes Vánoce za 10 590 Kč se snídaní ve skvěle hodnoceném 4* hotelu",
-      "summary": "Vánoční zájezd na Madeiru z Prahy za 10 590 Kč. Čedok nabízí týden ve 4* hotelu Vila Galé Santa Cruz se snídaní a možnostmi výletů po ostrově – více v článku.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/na-tyden-na-madeiru-pres-vanoce-za-10-590-kc-se-snidani-ve-skvele-hodnocenem-4-hotelu?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-15T17:13:32+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": 10590,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/na-tyden-na-madeiru-pres-vanoce-za-10-590-kc-se-snidani-ve-skvele-hodnocenem-4-hotelu?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2026-12-15T18:00:29.091566+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "🔥 Japan & South Korea from €425 return! Full-service flights from Athens",
-      "summary": "This is a seriously attractive fare for a long-haul Asia trip. Full-service return flights from Athens to Japan and South Korea start from just €425, making both destinations surprisingly accessible — whether you want to focus on one countr",
-      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-athens-to-japan-south-korea-e425/",
-      "source": "Fly4free.com",
-      "date": "2026-12-15T16:30:12+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": null,
-      "image": "",
-      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-athens-to-japan-south-korea-e425/",
-      "firstSeen": "2026-12-15T18:00:29.091566+00:00",
-      "priceOrig": {
-        "amount": 425,
-        "cur": "EUR"
-      }
-    },
-    {
-      "title": "Zimní ATÉNY za poznávačkou na prodloužené víkendy - 1 130 Kč",
-      "summary": "Za výhodnou cenu pořídíme letenky do řeckého hlavního města. Akční letenky z Bratislavy do Atén pořídíme za 45 EUR, tedy asi 1 130 Kč. Cena je navíc stejná pro všechny i bez klubu. Tuto nebo mírně vyšší cenu najdeme u termínů v lednu a únor",
-      "url": "https://honzovyletenky.cz/zimni-ateny-za-poznavackou-na-prodlouzene-vikendy/",
-      "source": "Honzovy letenky",
-      "date": "2026-12-15T16:14:43+00:00",
-      "dateLabel": "15. 12. 2026",
-      "price": 1130,
-      "image": "",
-      "id": "https://honzovyletenky.cz/zimni-ateny-za-poznavackou-na-prodlouzene-vikendy/",
-      "firstSeen": "2026-12-15T16:00:32.037231+00:00",
-      "priceOrig": null
     }
   ]
 }
