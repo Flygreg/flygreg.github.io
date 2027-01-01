@@ -1,6 +1,74 @@
 {
-  "updated": "2027-01-01T16:00:24.331287+00:00",
+  "updated": "2027-01-01T18:00:26.342652+00:00",
   "offers": [
+    {
+      "title": "Zájezd do 5-ti hvězdičkového hotelu v Marsa Alam. Od 12 390 Kč.",
+      "summary": "Marsa Alam na týden v lednu s all inclusive za 12 390 Kč.",
+      "url": "https://www.obletsvet.cz/akcni-letenka/marsa-alam-na-tyden-v-lednu",
+      "source": "Obletsvet.cz",
+      "date": "2027-01-01T17:24:43+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": 12390,
+      "image": "",
+      "id": "https://www.obletsvet.cz/akcni-letenka/marsa-alam-na-tyden-v-lednu",
+      "firstSeen": "2027-01-01T18:00:26.342652+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "🇯🇵 A journey into another world! Full-service flights from Frankfurt to Tokyo from €583 return",
+      "summary": "From neon-lit streets and centuries-old temples to extraordinary food and peaceful Japanese gardens — Japan is a destination that lives up to the hype. China Southern Airlines is offering discounted full-service flights from Frankfurt to To",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-tokyo-e583/",
+      "source": "Fly4free.com",
+      "date": "2027-01-01T17:00:17+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-tokyo-e583/",
+      "firstSeen": "2027-01-01T18:00:26.342652+00:00",
+      "priceOrig": {
+        "amount": 583,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Pegasus Airlines: Praha - Kuwait City - 5 390 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2027-01-01T17:00:00+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": 5390,
+      "image": "",
+      "id": "3",
+      "firstSeen": "2027-01-01T18:00:26.342652+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Exotická Keňa z Ostravy za 19 990 Kč na celý týden s All Inclusive",
+      "summary": "Objevte krásy Keni s Čedokem. Týden v resortu AHG Lion Beach s All Inclusive a letenkami z Ostravy v ceně, odlet 8. ledna. Nechte se inspirovat tipy na výlety.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/exoticka-kena-z-ostravy-za-19-990-kc-na-cely-tyden-s-all-inclusive?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2027-01-01T16:49:13+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": 19990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/exoticka-kena-z-ostravy-za-19-990-kc-na-cely-tyden-s-all-inclusive?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2027-01-01T18:00:26.342652+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Za polární září na Island: přímé lety z Katovic i přes Velikonoce od 1 909 Kč",
+      "summary": "Rezervuj: přes náš vyhledávač nebo přímo na webu aerolinky Aerolinka: Wizz Air Zavazadla: příruční zavazadlo 40 × 30 × 20 cm, 10 kg Dostupnost: leden – březen 2027 Termíny od 1 909 Kč: 12. 1. – 19. 1. → Zobrazit let 21. 1. – 26. 1. → Zobraz",
+      "url": "https://zaletsi.cz/akce/za-polarni-zari-na-island-prime-lety-z-katovic-i-pres-velikonoce/",
+      "source": "Zaleťsi.cz",
+      "date": "2027-01-01T16:40:16+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": 1909,
+      "image": "",
+      "id": "https://zaletsi.cz/akce/za-polarni-zari-na-island-prime-lety-z-katovic-i-pres-velikonoce/",
+      "firstSeen": "2027-01-01T18:00:26.342652+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Rwanda cuts gorilla trekking permit prices by 30%. Where is the best place to see mountain gorillas in Africa?",
       "summary": "Travellers dreaming of seeing mountain gorillas in the wild will be able to save $450 on a trekking permit in Rwanda. The discount will apply during the low seasons of 2027 and 2028. Even with the reduced price, however, the experience will",
@@ -89,7 +157,7 @@
       "priceOrig": null
     },
     {
-      "title": "🌴 Cheap flights from Athens to the exotic island of Goa, India from €407",
+      "title": "🌴 Cheap flights from Athens to exotic Goa, India from €407",
       "summary": "Discover a completely different side of India with this attractive offer from IndiGo. Return flights from Athens to Goa start at just €407, opening the door to palm-fringed beaches, colourful Portuguese heritage, lush tropical landscapes an",
       "url": "https://www.fly4free.com/flight-deals/europe/cheap-flights-to-goa/",
       "source": "Fly4free.com",
