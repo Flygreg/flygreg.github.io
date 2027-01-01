@@ -1,6 +1,48 @@
 {
-  "updated": "2027-01-01T08:00:41.460294+00:00",
+  "updated": "2027-01-01T10:00:25.537976+00:00",
   "offers": [
+    {
+      "title": "Z Prahy za krásami Ománu: Týden u moře s All Inclusive za 20 490 Kč",
+      "summary": "Odleťte z Prahy do Ománu a užijte si týden ve 4* resortu u písečné pláže. Dovolenou s all inclusive pořídíte za 20 490 Kč. Přes Čedok nebo Invii.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/z-prahy-za-krasami-omanu-tyden-u-more-s-all-inclusive-za-20-490-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2027-01-01T09:23:11+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": 20490,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/z-prahy-za-krasami-omanu-tyden-u-more-s-all-inclusive-za-20-490-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2027-01-01T10:00:25.537976+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Finnair flights from many European cities to Hong Kong from €496",
+      "summary": "Fly farther for less with this exceptional deal: Finnair flights to Hong Kong for just €496 return. If you’ve been dreaming of vibrant energy, world-class cuisine, and unforgettable skyline, this is your chance to make it happen without str",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-hong-kong-e496/",
+      "source": "Fly4free.com",
+      "date": "2027-01-01T09:00:40+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-hong-kong-e496/",
+      "firstSeen": "2027-01-01T10:00:25.537976+00:00",
+      "priceOrig": {
+        "amount": 496,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Buzz: Praha - Catania - 978 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2027-01-01T08:00:00+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": 978,
+      "image": "",
+      "id": "1",
+      "firstSeen": "2027-01-01T10:00:25.537976+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Letenky do Londýna z Prahy za 1395 Kč, z Brna za 1222 Kč",
       "summary": "Londýn má trhy, které jsou samy o sobě důvodem k návštěvě – Borough Market u řeky Temže je plný věcí, které jinde neseženenete, a Brixton Market nebo Maltby Street vám ukážou, jak tahle čtvrť vlastně žije. Přidejte k tomu muzea zdarma, čtvr",
@@ -2223,32 +2265,6 @@
       "price": 11990,
       "image": "",
       "id": "https://levnocestovani.cz/akcni-zajezdy/madeira-z-prahy-za-11-990-kc-ubytovani-nad-oceanem-a-polopenze-v-cene?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2027-01-01T06:00:24.994621+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Zanzibar na týden za 25 990 Kč – 4* hotel v Kendwě s All Inclusive a odletem z Prahy",
-      "summary": "Užijte si týden na Zanzibaru v 4* hotelu Palumbo Kendwa s all inclusive a odletem z Prahy za 25 990 Kč. Bílá pláž a Indický oceán jsou na dosah.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/zanzibar-na-tyden-za-25-990-kc-4-hotel-v-kendwe-s-all-inclusive-a-odletem-z-prahy?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-25T09:27:16+00:00",
-      "dateLabel": "25. 12. 2026",
-      "price": 25990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/zanzibar-na-tyden-za-25-990-kc-4-hotel-v-kendwe-s-all-inclusive-a-odletem-z-prahy?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2027-01-01T06:00:24.994621+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Itálie: Bergamo / Milán – letenky za 1048 Kč",
-      "summary": "Bergamo si lidé pamatují jinak než ostatní italská města – ne jako velkolepou metropoli, ale jako místo, kde na vás Itálie působí skoro fyzicky. Věžičky a střechy Città Alta, románská bazilika Santa Maria Maggiore a Cappella Colleoni – jedn",
-      "url": "https://www.levneletenkyzprahy.cz/2799_italie:-bergamo-milan-–-letenky-za-1048-kc",
-      "source": "Levné letenky z Prahy",
-      "date": "2026-12-25T08:27:15+00:00",
-      "dateLabel": "25. 12. 2026",
-      "price": 1048,
-      "image": "",
-      "id": "https://www.levneletenkyzprahy.cz/2799_italie:-bergamo-milan-–-letenky-za-1048-kc",
       "firstSeen": "2027-01-01T06:00:24.994621+00:00",
       "priceOrig": null
     }
