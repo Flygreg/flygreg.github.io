@@ -1,6 +1,54 @@
 {
-  "updated": "2027-01-01T20:00:28.059543+00:00",
+  "updated": "2027-01-01T21:41:18.876955+00:00",
   "offers": [
+    {
+      "title": "🇨🇭 Stylish Geneva getaway! Contemporary boutique hotel with sauna & excellent location from €123/double",
+      "summary": "Discover Geneva from a stylish and intimate boutique hotel combining contemporary interiors, wellness facilities and a convenient location close to the shores of Lake Geneva. It's an excellent choice for travellers who appreciate modern com",
+      "url": "https://www.fly4free.com/flight-deals/europe/boutique-hotel-geneva/",
+      "source": "Fly4free.com",
+      "date": "2027-01-01T21:00:03+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/boutique-hotel-geneva/",
+      "firstSeen": "2027-01-01T21:41:18.876955+00:00",
+      "priceOrig": {
+        "amount": 123,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "🔥CHEAP 🌵 Flights from many European cities to Baja California, Mexico from €390",
+      "summary": "Condor is offering fantastic return fares to San Jose del Cabo from numerous European cities starting at just €390 for a round trip. Think pristine beaches, dramatic desert landscapes, turquoise waters and incredible whale-watching opportun",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-mexico-e390/",
+      "source": "Fly4free.com",
+      "date": "2027-01-01T20:30:57+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-mexico-e390/",
+      "firstSeen": "2027-01-01T21:41:18.876955+00:00",
+      "priceOrig": {
+        "amount": 390,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "🌴 High-season bucket-list adventure! French Polynesia + San Francisco in one trip from Europe from €1052",
+      "summary": "Two extraordinary destinations, one unforgettable journey! Fly with Condor from several European cities to San Francisco, enjoy a few days in California, then continue across the Pacific to Tahiti with Air France. The entire flight combinat",
+      "url": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-europe-to-french-polynesia-with-san-francisco/",
+      "source": "Fly4free.com",
+      "date": "2027-01-01T20:00:47+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-europe-to-french-polynesia-with-san-francisco/",
+      "firstSeen": "2027-01-01T21:41:18.876955+00:00",
+      "priceOrig": {
+        "amount": 1052,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Týden v Thajsku za 28 780 Kč. Přímé lety z Prahy a skvěle hodnocený 4* resort",
       "summary": "Užijte si dovolenou na ostrově Koh Lanta ve 4* resortu Chada Lanta Beach přímo u písečné pláže. Čedok nabízí pobyt s polopenzí a přímými lety z Prahy v ceně.",
