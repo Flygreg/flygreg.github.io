@@ -1,6 +1,61 @@
 {
-  "updated": "2027-01-01T12:00:26.849515+00:00",
+  "updated": "2027-01-01T13:38:38.576758+00:00",
   "offers": [
+    {
+      "title": "Prodloužený víkend v MAROKU - 2 423 Kč",
+      "summary": "Za výhodnou cenu jsou dostupné letenky do Maroka. Zpáteční letenky z Prahy do Marrákeše pořídíme už za 2 423 Kč. Nejlevnější letenky jsou dostupné na květnové a červnové termíny 2026 a to na ideálně prodloužené víkendy. V ceně základního ta",
+      "url": "https://honzovyletenky.cz/prodlouzeny-vikend-v-maroku/",
+      "source": "Honzovy letenky",
+      "date": "2027-01-01T13:37:30+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": 2423,
+      "image": "",
+      "id": "https://honzovyletenky.cz/prodlouzeny-vikend-v-maroku/",
+      "firstSeen": "2027-01-01T13:38:38.576758+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Zanzibar za 23 490 Kč ve skvěle hodnoceném 4* resortu přímo u pláže",
+      "summary": "Objevte klidnější pobřeží Zanzibaru v resortu Nest Style Zanzibar. Čedok nabízí týden s All Inclusive a letenkami z Prahy v ceně. Prohlédněte si zájezd.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/zanzibar-za-23-490-kc-ve-skvele-hodnocenem-4-resortu-primo-u-plaze?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2027-01-01T13:34:44+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": 23490,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/zanzibar-za-23-490-kc-ve-skvele-hodnocenem-4-resortu-primo-u-plaze?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2027-01-01T13:38:38.576758+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "🌴 Cheap flights from Athens to the exotic island of Goa, India from €407",
+      "summary": "Discover a completely different side of India with this attractive offer from IndiGo. Return flights from Athens to Goa start at just €407, opening the door to palm-fringed beaches, colourful Portuguese heritage, lush tropical landscapes an",
+      "url": "https://www.fly4free.com/flight-deals/europe/cheap-flights-to-goa/",
+      "source": "Fly4free.com",
+      "date": "2027-01-01T12:30:33+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/cheap-flights-to-goa/",
+      "firstSeen": "2027-01-01T13:38:38.576758+00:00",
+      "priceOrig": {
+        "amount": 407,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Buzz: Bratislava - Kypr - 980 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2027-01-01T12:00:00+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": 980,
+      "image": "",
+      "id": "2",
+      "firstSeen": "2027-01-01T13:38:38.576758+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Dovolená na jihu Tenerife: Týden s All Inclusive z Prahy za 14 490 Kč",
       "summary": "Poznejte pláže, sopku Teide i další krásy Tenerife. Týdenní zájezd z Prahy s all inclusive pořídíte za 14 490 Kč přes Čedok nebo Invii.",
@@ -2271,32 +2326,6 @@
       "price": 740,
       "image": "",
       "id": "856",
-      "firstSeen": "2027-01-01T06:00:24.994621+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Barcelona, Mallorca, Řím i Marseille: 8 dní na lodi Costa Toscana s českým delegátem za 18 990 Kč",
-      "summary": "Vyplujte v lednu z Barcelony přes Mallorcu, Sicílii a Řím až do Marseille. Týden na lodi s plnou penzí, letenkou z Prahy a českým delegátem za 18 990 Kč.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/barcelona-mallorca-rim-i-marseille-8-dni-na-lodi-costa-toscana-s-ceskym-delegatem-za-18-990-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-25T13:19:48+00:00",
-      "dateLabel": "25. 12. 2026",
-      "price": 18990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/barcelona-mallorca-rim-i-marseille-8-dni-na-lodi-costa-toscana-s-ceskym-delegatem-za-18-990-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2027-01-01T06:00:24.994621+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "15 dní v lednu u Rudého moře: 4* resort v Egyptě s All Inclusive z Prahy za 15 090 Kč",
-      "summary": "Dva týdny u Rudého moře za cenu, která vychází zhruba na tisícovku na den. Lednový pobyt ve 4* hotelu s all inclusive a letenkou z Prahy za 15 090 Kč.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/15-dni-v-lednu-u-rudeho-more-4-resort-v-egypte-s-all-inclusive-z-prahy-za-15-090-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-25T12:59:55+00:00",
-      "dateLabel": "25. 12. 2026",
-      "price": 15090,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/15-dni-v-lednu-u-rudeho-more-4-resort-v-egypte-s-all-inclusive-z-prahy-za-15-090-kc?utm_source=rss&utm_medium=feed",
       "firstSeen": "2027-01-01T06:00:24.994621+00:00",
       "priceOrig": null
     }
