@@ -1,6 +1,51 @@
 {
-  "updated": "2027-01-01T10:00:25.537976+00:00",
+  "updated": "2027-01-01T12:00:26.849515+00:00",
   "offers": [
+    {
+      "title": "Dovolená na jihu Tenerife: Týden s All Inclusive z Prahy za 14 490 Kč",
+      "summary": "Poznejte pláže, sopku Teide i další krásy Tenerife. Týdenní zájezd z Prahy s all inclusive pořídíte za 14 490 Kč přes Čedok nebo Invii.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/dovolena-na-jihu-tenerife-tyden-s-all-inclusive-z-prahy-za-14-490-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2027-01-01T11:58:20+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": 14490,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/dovolena-na-jihu-tenerife-tyden-s-all-inclusive-z-prahy-za-14-490-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2027-01-01T12:00:26.849515+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "🌴 🚢 From the Caribbean to Europe! 14-day transatlantic cruise aboard the spectacular MSC World Europa for just €654 p.p",
+      "summary": "Start among the turquoise waters, tropical beaches and lush volcanic landscapes of the Caribbean, cross the Atlantic Ocean aboard one of MSC's most impressive ships, explore Tenerife and finish your adventure in Barcelona. This 14-day / 13-",
+      "url": "https://www.fly4free.com/flight-deals/europe/14-day-transatlantic-cruise-from-guadeloupe-to-barcelona-msc/",
+      "source": "Fly4free.com",
+      "date": "2027-01-01T11:00:16+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/14-day-transatlantic-cruise-from-guadeloupe-to-barcelona-msc/",
+      "firstSeen": "2027-01-01T12:00:26.849515+00:00",
+      "priceOrig": {
+        "amount": 654,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Cheap holiday in Phuket, Thailand for €603 p.p. 😎 🍹Flights from Prague + 10-night stay at well-rated 4* hotel",
+      "summary": "Jump at the chance to book a budget-friendly holiday in Thailand! The price includes discounted Air Arabia flights and accommodation at the highly rated 4* hotel for €603 per person (based on 2 people sharing).",
+      "url": "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e603/",
+      "source": "Fly4free.com",
+      "date": "2027-01-01T10:00:22+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e603/",
+      "firstSeen": "2027-01-01T12:00:26.849515+00:00",
+      "priceOrig": {
+        "amount": 603,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Z Prahy za krásami Ománu: Týden u moře s All Inclusive za 20 490 Kč",
       "summary": "Odleťte z Prahy do Ománu a užijte si týden ve 4* resortu u písečné pláže. Dovolenou s all inclusive pořídíte za 20 490 Kč. Přes Čedok nebo Invii.",
@@ -2252,19 +2297,6 @@
       "price": 15090,
       "image": "",
       "id": "https://levnocestovani.cz/akcni-zajezdy/15-dni-v-lednu-u-rudeho-more-4-resort-v-egypte-s-all-inclusive-z-prahy-za-15-090-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2027-01-01T06:00:24.994621+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Madeira z Prahy za 11 990 Kč: Ubytování nad oceánem a polopenze v ceně",
-      "summary": "Čedok nabízí týdenní zájezd na Madeiru s odletem z Prahy a polopenzí za 11 990 Kč. Hotel Jardim do Atlântico si můžete prohlédnout také na Invia.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/madeira-z-prahy-za-11-990-kc-ubytovani-nad-oceanem-a-polopenze-v-cene?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-25T11:29:13+00:00",
-      "dateLabel": "25. 12. 2026",
-      "price": 11990,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/madeira-z-prahy-za-11-990-kc-ubytovani-nad-oceanem-a-polopenze-v-cene?utm_source=rss&utm_medium=feed",
       "firstSeen": "2027-01-01T06:00:24.994621+00:00",
       "priceOrig": null
     }
