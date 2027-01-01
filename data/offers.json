@@ -1,6 +1,19 @@
 {
-  "updated": "2027-01-01T06:00:24.994621+00:00",
+  "updated": "2027-01-01T08:00:41.460294+00:00",
   "offers": [
+    {
+      "title": "Letenky do Londýna z Prahy za 1395 Kč, z Brna za 1222 Kč",
+      "summary": "Londýn má trhy, které jsou samy o sobě důvodem k návštěvě – Borough Market u řeky Temže je plný věcí, které jinde neseženenete, a Brixton Market nebo Maltby Street vám ukážou, jak tahle čtvrť vlastně žije. Přidejte k tomu muzea zdarma, čtvr",
+      "url": "https://www.levneletenkyzprahy.cz/2806_letenky-do-londyna-z-prahy-za-1395-kc,-z-brna-za-1222-kc",
+      "source": "Levné letenky z Prahy",
+      "date": "2027-01-01T07:44:13+00:00",
+      "dateLabel": "1. 1. 2027",
+      "price": 1395,
+      "image": "",
+      "id": "https://www.levneletenkyzprahy.cz/2806_letenky-do-londyna-z-prahy-za-1395-kc,-z-brna-za-1222-kc",
+      "firstSeen": "2027-01-01T08:00:41.460294+00:00",
+      "priceOrig": null
+    },
     {
       "title": "Smartwings: Praha - Madeira - 5 490 Kč",
       "summary": "",
@@ -2236,19 +2249,6 @@
       "price": 1048,
       "image": "",
       "id": "https://www.levneletenkyzprahy.cz/2799_italie:-bergamo-milan-–-letenky-za-1048-kc",
-      "firstSeen": "2027-01-01T06:00:24.994621+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Buzz: Praha - Catania - 977 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-12-25T08:00:00+00:00",
-      "dateLabel": "25. 12. 2026",
-      "price": 977,
-      "image": "",
-      "id": "855",
       "firstSeen": "2027-01-01T06:00:24.994621+00:00",
       "priceOrig": null
     }
