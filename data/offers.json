@@ -1,6 +1,74 @@
 {
-  "updated": "2027-01-02T10:00:26.435143+00:00",
+  "updated": "2027-01-02T12:00:26.560153+00:00",
   "offers": [
+    {
+      "title": "Do NEW YORKU za 10k - 10 326 Kč",
+      "summary": "Levné letenky do New Yorku jsou dostupné také v akci TAP Portugal. Zpáteční letenky z Prahy do New Yorku pořídíme už za 10 326 Kč. Nejvýhodnější letenky s kratším nebo i delším stopem v Lisabonu pořídíme od února do května 2027. Letenky s T",
+      "url": "https://honzovyletenky.cz/do-new-yorku-za-10k/",
+      "source": "Honzovy letenky",
+      "date": "2027-01-02T12:49:10+00:00",
+      "dateLabel": "2. 1. 2027",
+      "price": 10326,
+      "image": "",
+      "id": "https://honzovyletenky.cz/do-new-yorku-za-10k/",
+      "firstSeen": "2027-01-02T12:00:26.560153+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Pět ostrovů během jedné dovolené: Plavba za krásami Madeiry a Kanárských ostrovů s plnou penzí z Prahy za 19 990 Kč",
+      "summary": "Vydejte se z Prahy na plavbu za Madeirou a Kanárskými ostrovy. Týden s plnou penzí a českým delegátem pořídíte za 19 990 Kč. Rezervace přes Čedok.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/pet-ostrovu-behem-jedne-dovolene-plavba-za-krasami-madeiry-a-kanarskych-ostrovu-s-plnou-penzi-z-prahy-za-19-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2027-01-02T11:40:39+00:00",
+      "dateLabel": "2. 1. 2027",
+      "price": 19990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/pet-ostrovu-behem-jedne-dovolene-plavba-za-krasami-madeiry-a-kanarskych-ostrovu-s-plnou-penzi-z-prahy-za-19-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2027-01-02T12:00:26.560153+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Levně do CHORVATSKA - 1 247 Kč",
+      "summary": "Za akční cenu pořídíme letenky do Chorvatska. Zpáteční letenky z Prahy do Zadaru pořídíme už za 1 247 Kč. Nejlevnější letenky jsou dostupné na začátek letního letového řádu a to hlavně na delší termíny. V ceně základního tarifu máme malé př",
+      "url": "https://honzovyletenky.cz/levne-do-chorvatska-3/",
+      "source": "Honzovy letenky",
+      "date": "2027-01-02T11:07:09+00:00",
+      "dateLabel": "2. 1. 2027",
+      "price": 1247,
+      "image": "",
+      "id": "https://honzovyletenky.cz/levne-do-chorvatska-3/",
+      "firstSeen": "2027-01-02T12:00:26.560153+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Dovolená v Playa de las Américas: Týden u oceánu v hotelu Las Pirámides od 13 990 Kč",
+      "summary": "Dovolená v Playa de las Américas na Tenerife s all inclusive. Ubytování v hotelu Las Pirámides, odlet z Prahy a týdenní pobyt od 13 990 Kč za osobu.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/dovolena-v-playa-de-las-americas-tyden-u-oceanu-v-hotelu-las-piramides-od-13-990-kc?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2027-01-02T11:03:59+00:00",
+      "dateLabel": "2. 1. 2027",
+      "price": 13990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/dovolena-v-playa-de-las-americas-tyden-u-oceanu-v-hotelu-las-piramides-od-13-990-kc?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2027-01-02T12:00:26.560153+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "GREAT SALE 🤩 Cheap flights from Athens to many Asian destinations from €448",
+      "summary": "Perfect chance to embark on a budget-friendly trip! Pick one of the numerous destinations including Japan, Taiwan, Indonesia, Thailand, Malaysia, Vietnam, Singapore, and the Philippines starting at only €448 for a round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-athens-to-asia-e448/",
+      "source": "Fly4free.com",
+      "date": "2027-01-02T11:00:57+00:00",
+      "dateLabel": "2. 1. 2027",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-athens-to-asia-e448/",
+      "firstSeen": "2027-01-02T12:00:26.560153+00:00",
+      "priceOrig": {
+        "amount": 448,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Letenky Rhodos, Řecko z Prahy za 1872 Kč",
       "summary": "Z Prahy na Rhodos s Ryanairem od 1 872 Kč – a to je za letenku na jeden z nejproslulejších řeckých ostrovů víc než slušná cena. Rhodos má pověst, která ho předchází: středověké Staré město zapsané na seznamu UNESCO, rytíři Řádu sv. Jana, úz",
@@ -12,6 +80,35 @@
       "image": "",
       "id": "https://www.levneletenkyzprahy.cz/2807_letenky-rhodos,-recko-z-prahy-za-1872-kc",
       "firstSeen": "2027-01-02T10:00:26.435143+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Cheap full-service flights from Amsterdam to Melbourne & Sydney, Australia 🐨 from €655. Open-jaw for €667",
+      "summary": "This amazing deal makes it more affordable than ever to explore the land Down Under! Xiamen Airlines are offering discounted flights starting at €655 for a round trip.",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-australia-e655/",
+      "source": "Fly4free.com",
+      "date": "2027-01-02T10:00:10+00:00",
+      "dateLabel": "2. 1. 2027",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-australia-e655/",
+      "firstSeen": "2027-01-02T12:00:26.560153+00:00",
+      "priceOrig": {
+        "amount": 655,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "Ryanair: Linec - Alicante - 880 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2027-01-02T10:00:00+00:00",
+      "dateLabel": "2. 1. 2027",
+      "price": 880,
+      "image": "",
+      "id": "5",
+      "firstSeen": "2027-01-02T12:00:26.560153+00:00",
       "priceOrig": null
     },
     {
@@ -486,8 +583,8 @@
       "priceOrig": null
     },
     {
-      "title": "PEAK SEASON ☀️ 🏝️ Full-service flights from London to the Vietnamese island of Phu Quoc for £477",
-      "summary": "Plan your holiday in Vietnam and get advantage of these discounted China Eastern Airlines fares starting at only £477 return!",
+      "title": "PEAK SEASON ☀️ 🏝️ Full-service flights from London to the Vietnamese island of Phu Quoc for £439",
+      "summary": "Plan your holiday in Vietnam and get advantage of these discounted China Eastern Airlines fares starting at only £439 return!",
       "url": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-phu-quoc-p477/",
       "source": "Fly4free.com",
       "date": "2026-12-31T19:00:48+00:00",
@@ -497,7 +594,7 @@
       "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-phu-quoc-p477/",
       "firstSeen": "2027-01-01T06:00:24.994621+00:00",
       "priceOrig": {
-        "amount": 477,
+        "amount": 439,
         "cur": "GBP"
       }
     },
@@ -2499,32 +2596,6 @@
       "price": 9990,
       "image": "",
       "id": "858",
-      "firstSeen": "2027-01-01T06:00:24.994621+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Týden na ostrově věčného jara: 5* hotel na Madeiře s All Inclusive za 16 490 Kč",
-      "summary": "Čedok nabízí týdenní zájezd z Prahy na Madeiru do 5* hotelu Pestana Royal s all inclusive za 16 490 Kč. Další informace o hotelu najdete také na Invia.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-na-ostrove-vecneho-jara-5-hotel-na-madeire-s-all-inclusive-za-16-490-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-26T11:11:59+00:00",
-      "dateLabel": "26. 12. 2026",
-      "price": 16490,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-na-ostrove-vecneho-jara-5-hotel-na-madeire-s-all-inclusive-za-16-490-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2027-01-01T06:00:24.994621+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Turín z Prahy letecky na lyže: je výhodnější Ryanair nebo Wizz Air?. Letenky od 732 Kč",
-      "summary": "Letošní zimní sezonu vypravují Ryanair i Wizz Air lety z Prahy do Turína vždy 1x týdně (obě aerolinky v sobotu), čímž zjevně cílí hlavně na lyžařské pobyty.",
-      "url": "https://www.cestujlevne.com/akcni-letenky/turin-z-prahy-ryanair-nebo-wizz-air",
-      "source": "CestujLevne.com",
-      "date": "2026-12-26T10:50:28+00:00",
-      "dateLabel": "26. 12. 2026",
-      "price": 732,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/turin-z-prahy-ryanair-nebo-wizz-air",
       "firstSeen": "2027-01-01T06:00:24.994621+00:00",
       "priceOrig": null
     }
