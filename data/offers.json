@@ -1,6 +1,77 @@
 {
-  "updated": "2027-01-02T08:00:27.926222+00:00",
+  "updated": "2027-01-02T10:00:26.435143+00:00",
   "offers": [
+    {
+      "title": "Letenky Rhodos, Řecko z Prahy za 1872 Kč",
+      "summary": "Z Prahy na Rhodos s Ryanairem od 1 872 Kč – a to je za letenku na jeden z nejproslulejších řeckých ostrovů víc než slušná cena. Rhodos má pověst, která ho předchází: středověké Staré město zapsané na seznamu UNESCO, rytíři Řádu sv. Jana, úz",
+      "url": "https://www.levneletenkyzprahy.cz/2807_letenky-rhodos,-recko-z-prahy-za-1872-kc",
+      "source": "Levné letenky z Prahy",
+      "date": "2027-01-02T10:09:17+00:00",
+      "dateLabel": "2. 1. 2027",
+      "price": 1872,
+      "image": "",
+      "id": "https://www.levneletenkyzprahy.cz/2807_letenky-rhodos,-recko-z-prahy-za-1872-kc",
+      "firstSeen": "2027-01-02T10:00:26.435143+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Jarní letenky z Prahy do Hongkongu za 13 982 Kč",
+      "summary": "Rezervuj: přes náš vyhledávač Aerolinka: Finnair Zavazadla: příruční zavazadlo 55 × 40 × 23 cm + osobní věc Dostupnost: duben – květen 2027 Termíny od 13 982 Kč: 8. 4. – 15. 4. → Zobrazit let 15. 4. – 22. 4. → Zobrazit let 22. 4. – 5. 5. →",
+      "url": "https://zaletsi.cz/akce/jarni-letenky-z-prahy-do-hongkongu/",
+      "source": "Zaleťsi.cz",
+      "date": "2027-01-02T09:59:55+00:00",
+      "dateLabel": "2. 1. 2027",
+      "price": 13982,
+      "image": "",
+      "id": "https://zaletsi.cz/akce/jarni-letenky-z-prahy-do-hongkongu/",
+      "firstSeen": "2027-01-02T10:00:26.435143+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "Kambodžský ostrov Rong Sanloem s all-inclusive a přímým letem z Prahy. Zájezd od 33 790 Kč",
+      "summary": "Rok 2027 na poli akčních nabídek odstartujeme zlevněním last minute zájezdem od CK Fischer / EXIM Tours do Kambodži.",
+      "url": "https://www.cestujlevne.com/akcni-letenky/kambodzsky-ostrov-rong-sanloem-s-all-inclusive-a-primym-letem-z-prahy",
+      "source": "CestujLevne.com",
+      "date": "2027-01-02T09:08:53+00:00",
+      "dateLabel": "2. 1. 2027",
+      "price": 33790,
+      "image": "",
+      "id": "https://www.cestujlevne.com/akcni-letenky/kambodzsky-ostrov-rong-sanloem-s-all-inclusive-a-primym-letem-z-prahy",
+      "firstSeen": "2027-01-02T10:00:26.435143+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "BRAZILIAN SUMMER ☀️ 🇧🇷 Air France flights from Italy to Fortaleza from €509",
+      "summary": "New dates are available now! Escape the European cold with these cheap Air France flights to Fortaleza, one of Brazil’s most exciting beach destinations, from just €509 return. Fortaleza is famous for its long sandy beaches, warm temperatur",
+      "url": "https://www.fly4free.com/flight-deals/europe/air-france-flights-from-italy-to-fortaleza-e509/",
+      "source": "Fly4free.com",
+      "date": "2027-01-02T09:00:26+00:00",
+      "dateLabel": "2. 1. 2027",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/air-france-flights-from-italy-to-fortaleza-e509/",
+      "firstSeen": "2027-01-02T10:00:26.435143+00:00",
+      "priceOrig": {
+        "amount": 509,
+        "cur": "EUR"
+      }
+    },
+    {
+      "title": "PEAK SEASON 🌴 🥥 Non-stop flights from Frankfurt to exotic Maldives for €578",
+      "summary": "Take advantage of this Condor flight deal with non-stop connections from Frankfurt to one of the world's most sought-after tropical destinations. The Maldives are at their best during this time of year, making this direct-flight offer an ex",
+      "url": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-frankfurt-to-the-maldives-e578-2/",
+      "source": "Fly4free.com",
+      "date": "2027-01-02T08:00:08+00:00",
+      "dateLabel": "2. 1. 2027",
+      "price": null,
+      "image": "",
+      "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-frankfurt-to-the-maldives-e578-2/",
+      "firstSeen": "2027-01-02T10:00:26.435143+00:00",
+      "priceOrig": {
+        "amount": 578,
+        "cur": "EUR"
+      }
+    },
     {
       "title": "Buzz: Bratislava - Bari - 830 Kč",
       "summary": "",
@@ -2454,45 +2525,6 @@
       "price": 732,
       "image": "",
       "id": "https://www.cestujlevne.com/akcni-letenky/turin-z-prahy-ryanair-nebo-wizz-air",
-      "firstSeen": "2027-01-01T06:00:24.994621+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Z Prahy za exotikou na keňské pobřeží s all-inclusive. Zájezd od 21 990 Kč",
-      "summary": "Začít nový rok dovolenou v Africe za necelých 22 tisíc? V nabídce Čedoku se objevil parádní last minute do Keni. Za 21 990 Kč na osobu si hned začátkem ledna můžete užít týden u Indického oceánu s all-inclusive.",
-      "url": "https://www.cestujlevne.com/akcni-letenky/z-prahy-za-exotikou-na-kenske-pobrezi-s-all-inclusive",
-      "source": "CestujLevne.com",
-      "date": "2026-12-26T09:57:52+00:00",
-      "dateLabel": "26. 12. 2026",
-      "price": 21990,
-      "image": "",
-      "id": "https://www.cestujlevne.com/akcni-letenky/z-prahy-za-exotikou-na-kenske-pobrezi-s-all-inclusive",
-      "firstSeen": "2027-01-01T06:00:24.994621+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Týden u oceánu na Zanzibaru s All Inclusive a odletem z Prahy za 26 190 Kč",
-      "summary": "Utečte v lednu do tepla! Týden u oceánu na Zanzibaru v Matemwe Sands Beach Resort s all inclusive, odletem z Prahy a cenou od 26 190 Kč za osobu.",
-      "url": "https://levnocestovani.cz/akcni-zajezdy/tyden-u-oceanu-na-zanzibaru-s-all-inclusive-a-odletem-z-prahy-za-26-190-kc?utm_source=rss&utm_medium=feed",
-      "source": "Levnocestovani.cz",
-      "date": "2026-12-26T09:51:43+00:00",
-      "dateLabel": "26. 12. 2026",
-      "price": 26190,
-      "image": "",
-      "id": "https://levnocestovani.cz/akcni-zajezdy/tyden-u-oceanu-na-zanzibaru-s-all-inclusive-a-odletem-z-prahy-za-26-190-kc?utm_source=rss&utm_medium=feed",
-      "firstSeen": "2027-01-01T06:00:24.994621+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Akční letenky: Nantes, Francie za 1981 Kč",
-      "summary": "Nantes je město, kde se minulost setkává s čirou fantazií – a to doslova. Po bývalém průmyslovém ostrově uprostřed Loiry se tu prochází dvanáctimetrový mechanický slon. Les Machines de l'Île jsou zážitek, který si předem těžko představíte a",
-      "url": "https://www.levneletenkyzprahy.cz/2800_akcni-letenky:-nantes,-francie-za-1981-kc",
-      "source": "Levné letenky z Prahy",
-      "date": "2026-12-26T08:18:14+00:00",
-      "dateLabel": "26. 12. 2026",
-      "price": 1981,
-      "image": "",
-      "id": "https://www.levneletenkyzprahy.cz/2800_akcni-letenky:-nantes,-francie-za-1981-kc",
       "firstSeen": "2027-01-01T06:00:24.994621+00:00",
       "priceOrig": null
     }
