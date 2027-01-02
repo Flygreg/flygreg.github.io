@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T12:00:26.560153+00:00",
+  "updated": "2027-01-02T12:12:34.578378+00:00",
   "offers": [
     {
       "title": "Do NEW YORKU za 10k - 10 326 Kč",
@@ -12,6 +12,19 @@
       "image": "",
       "id": "https://honzovyletenky.cz/do-new-yorku-za-10k/",
       "firstSeen": "2027-01-02T12:00:26.560153+00:00",
+      "priceOrig": null
+    },
+    {
+      "title": "15 dní v Ománu za 29 990 Kč: Dovolená ve 4* resortu s All Inclusive a odletem z Prahy",
+      "summary": "Odleťte z Prahy na 15 dní do Ománu. Pobyt ve 4* resortu u písečné pláže s all inclusive pořídíte za 29 990 Kč. Pořídíte přes Čedok nebo Invii.",
+      "url": "https://levnocestovani.cz/akcni-zajezdy/15-dni-v-omanu-za-29-990-kc-dovolena-ve-4-resortu-s-all-inclusive-a-odletem-z-prahy?utm_source=rss&utm_medium=feed",
+      "source": "Levnocestovani.cz",
+      "date": "2027-01-02T12:01:30+00:00",
+      "dateLabel": "2. 1. 2027",
+      "price": 29990,
+      "image": "",
+      "id": "https://levnocestovani.cz/akcni-zajezdy/15-dni-v-omanu-za-29-990-kc-dovolena-ve-4-resortu-s-all-inclusive-a-odletem-z-prahy?utm_source=rss&utm_medium=feed",
+      "firstSeen": "2027-01-02T12:12:34.578378+00:00",
       "priceOrig": null
     },
     {
