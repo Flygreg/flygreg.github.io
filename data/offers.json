@@ -1,6 +1,19 @@
 {
-  "updated": "2027-01-02T06:00:34.882249+00:00",
+  "updated": "2027-01-02T08:00:27.926222+00:00",
   "offers": [
+    {
+      "title": "Buzz: Bratislava - Bari - 830 Kč",
+      "summary": "",
+      "url": "https://www.akcniletenky.com",
+      "source": "AkčníLetenky.com",
+      "date": "2027-01-02T07:00:00+00:00",
+      "dateLabel": "2. 1. 2027",
+      "price": 830,
+      "image": "",
+      "id": "4",
+      "firstSeen": "2027-01-02T08:00:27.926222+00:00",
+      "priceOrig": null
+    },
     {
       "title": "🇨🇭 Stylish Geneva getaway! Contemporary boutique hotel with sauna & excellent location from €123/double",
       "summary": "Discover Geneva from a stylish and intimate boutique hotel combining contemporary interiors, wellness facilities and a convenient location close to the shores of Lake Geneva. It's an excellent choice for travellers who appreciate modern com",
@@ -2480,19 +2493,6 @@
       "price": 1981,
       "image": "",
       "id": "https://www.levneletenkyzprahy.cz/2800_akcni-letenky:-nantes,-francie-za-1981-kc",
-      "firstSeen": "2027-01-01T06:00:24.994621+00:00",
-      "priceOrig": null
-    },
-    {
-      "title": "Lauda: Vídeň - Malta - 760 Kč",
-      "summary": "",
-      "url": "https://www.akcniletenky.com",
-      "source": "AkčníLetenky.com",
-      "date": "2026-12-26T08:00:00+00:00",
-      "dateLabel": "26. 12. 2026",
-      "price": 760,
-      "image": "",
-      "id": "857",
       "firstSeen": "2027-01-01T06:00:24.994621+00:00",
       "priceOrig": null
     }
